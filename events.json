@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T16:04:50.523325+00:00",
+  "updatedAt": "2026-12-04T18:09:07.746148+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -22,17 +22,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "viral agenda comédia-4909d1763ed7",
-      "title": "Marketing de Graça",
-      "dateTime": "2026-12-04T15:00:00+00:00",
-      "venue": "Cinema São Jorge",
-      "district": "Lisboa",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1889838-65442d8096c3e2770bb55fe92b3e5781.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1889838/marketing-de-graca",
-      "source": "Viral Agenda Comédia",
-      "featured": false
     },
     {
       "id": "lisboa comedy club-83e64ddceda7",
@@ -162,8 +151,8 @@
       "venue": "DeHouse Trindade",
       "district": "Porto",
       "imageUrl": "https://cdn.viralagenda.com/images/events/18b90c522b1953c61ab04c177bcd1355-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890148/stand-up-comedy-dehouse-trindade-porto-comedy-room",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-109942",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -635,8 +624,8 @@
       "venue": "Pinguim Café",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/stand-up-comedy-pinguim-cafe-porto-comedy-room-12/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1344,6 +1333,17 @@
       "featured": false
     },
     {
+      "id": "bol-8e4c03e158e2",
+      "title": "VILA NOVA DE GAIA | Namastê",
+      "dateTime": "2027-01-24T18:00:00+00:00",
+      "venue": "Centro Social de Olival",
+      "district": "Porto",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163778.jpg?v=2",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190345-vila_nova_de_gaia_namaste-centro_social_de_olival/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "bol-da80c1d4f73b",
       "title": "ANITA NO TINDER",
       "dateTime": "2027-01-27T21:30:00+00:00",
@@ -1509,9 +1509,9 @@
       "featured": false
     },
     {
-      "id": "bol-9163a553b382",
+      "id": "bol-d86b2fc595aa",
       "title": "RAPHAEL GHANEM - O RUGIDO DO LEÃO - STAND UP COMEDY",
-      "dateTime": "2027-02-14T20:00:00+00:00",
+      "dateTime": "2027-02-14T16:00:00+00:00",
       "venue": "EUROPARQUE",
       "district": "Aveiro",
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz155879.jpg?v=2",
@@ -1559,8 +1559,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1592,8 +1592,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1933,8 +1933,8 @@
       "venue": "Coliseu do Porto Ageas",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-10.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/bate-pe-regressa-ao-coliseu-do-porto-com-uma-noite-de-humor-conversas-inesperadas-e-um-after-dinner-ao-vivo/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/bate-pe-ao-vivo-110100",
+      "source": "Ticketline",
       "featured": false
     },
     {
