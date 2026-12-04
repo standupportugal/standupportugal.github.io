@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T13:20:45.315986+00:00",
+  "updatedAt": "2026-12-04T16:04:50.523325+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -145,17 +145,6 @@
       "featured": false
     },
     {
-      "id": "viral agenda comédia-7cf2250876ad",
-      "title": "Stand Up Comedy | Dehouse Trindade - Porto Comedy Room",
-      "dateTime": "2026-12-04T21:30:00+00:00",
-      "venue": "DeHouse Trindade",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/18b90c522b1953c61ab04c177bcd1355-md.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-109942",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "viral agenda comédia-fae3f40e7e39",
       "title": "Stand Up Comedy com os Azeitonas Comedy",
       "dateTime": "2026-12-04T21:30:00+00:00",
@@ -163,6 +152,17 @@
       "district": "Setúbal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/8c240678c18e3369d3125bea1698cd6c-md.jpg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1892258/stand-up-comedy-com-os-azeitonas-comedy",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-7cf2250876ad",
+      "title": "Stand Up Comedy | Dehouse Trindade - Porto Comedy Room",
+      "dateTime": "2026-12-04T21:30:00+00:00",
+      "venue": "DeHouse Trindade",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/18b90c522b1953c61ab04c177bcd1355-md.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890148/stand-up-comedy-dehouse-trindade-porto-comedy-room",
       "source": "Viral Agenda Comédia",
       "featured": false
     },
@@ -607,17 +607,6 @@
       "featured": false
     },
     {
-      "id": "agenda cultural porto-513719ca100b",
-      "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
-      "dateTime": "2026-12-10T21:30:00+00:00",
-      "venue": "Pinguim Café",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "bol-c0479bc898f1",
       "title": "ESPETÁCULO STAND UP PRAXIS - 46ª EDIÇÃO",
       "dateTime": "2026-12-10T21:30:00+00:00",
@@ -637,6 +626,17 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101126/cartaz.jpg?rev=20261203173720",
       "ticketUrl": "https://www.ticketline.pt/evento/grande-entre-os-assassinos-eduardo-madeira-101126?sessao=2026-12-10",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-513719ca100b",
+      "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
+      "dateTime": "2026-12-10T21:30:00+00:00",
+      "venue": "Pinguim Café",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/stand-up-comedy-pinguim-cafe-porto-comedy-room-12/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -970,17 +970,6 @@
       "featured": false
     },
     {
-      "id": "bol-7f49fb4d586d",
-      "title": "GUIMARÃES | HUGO SOUSA: AQUI ENTRE NÓS",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "São Mamede CAE",
-      "district": "Braga",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz154107.jpg?v=3",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/179444-guimaraes_hugo_sousa_aqui_entre_nos-sao_mamede_cae/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
       "id": "agenda cultural porto-27f39cfd7a13",
       "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
       "dateTime": "2026-12-17T21:30:00+00:00",
@@ -989,6 +978,17 @@
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1-1.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "bol-7f49fb4d586d",
+      "title": "GUIMARÃES | HUGO SOUSA: AQUI ENTRE NÓS",
+      "dateTime": "2026-12-17T21:30:00+00:00",
+      "venue": "São Mamede CAE",
+      "district": "Braga",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz154107.jpg?v=3",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/179444-guimaraes_hugo_sousa_aqui_entre_nos-sao_mamede_cae/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1383,8 +1383,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/06/cartaz-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/diogo-bataguas-apresenta-optimista-ceptico-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/optimista-ceptico-diogo-bataguas-105165",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1482,8 +1482,8 @@
       "venue": "Coliseu do Porto Ageas",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/07/RAPHAEL-GHANEM.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/raphael-ghanem-apresenta-o-rugido-do-leao-no-coliseu-porto-ageas/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/raphael-ghanem-o-rugido-do-leao-106157",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1559,8 +1559,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1592,8 +1592,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1625,8 +1625,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-3/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1795,6 +1795,17 @@
       "featured": false
     },
     {
+      "id": "bol-bed86c060f7e",
+      "title": "PRIMOGÉNITO - DÁRIO GUERREIRO",
+      "dateTime": "2027-04-17T21:00:00+00:00",
+      "venue": "TEMPO",
+      "district": "Faro",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163250.jpg?v=8",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189708-primogenito_dario_guerreiro-tempo/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "bol-037cf0ad485d",
       "title": "O céu pode esperar - Luana do Bem",
       "dateTime": "2027-04-17T21:30:00+00:00",
@@ -1823,8 +1834,8 @@
       "venue": "Teatro Sá da Bandeira",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/10/Tempo-de-Espera-Carlos-Vidal.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/tempo-de-espera-carlos-vidal/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/tempo-de-espera-carlos-vidal-107680",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1911,8 +1922,8 @@
       "venue": "Coliseu do Porto Ageas",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/Manuel-Cardoso-estreia-Exame-Nacional-no-Coliseu-Porto-Ageas.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/manuel-cardoso-estreia-exame-nacional-no-coliseu-porto-ageas/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://mycasa.bol.pt/Comprar/Bilhetes/188430-exame_nacional-coliseu_porto_ageas/",
+      "source": "BOL",
       "featured": false
     },
     {
