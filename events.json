@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:09:07.746148+00:00",
+  "updatedAt": "2026-12-04T20:29:19.690711+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -43,6 +43,17 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/69b92a3a4af8404736bffea9d6ff6c2a-md.jpg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1881153/la-bella-comedy",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-a9de64f25689",
+      "title": "La Bella Comedy estreia noites de stand-up à mesa em Gaia",
+      "dateTime": "2026-12-04T20:00:00+00:00",
+      "venue": "Cozinha dos La Bella, São Félix da Marinha, Vila Nova de Gaia",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/la-bella-comedy.jpg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/la-bella-comedy-estreia-noites-de-stand-up-a-mesa-em-gaia/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -151,8 +162,8 @@
       "venue": "DeHouse Trindade",
       "district": "Porto",
       "imageUrl": "https://cdn.viralagenda.com/images/events/18b90c522b1953c61ab04c177bcd1355-md.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-109942",
-      "source": "Ticketline",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890148/stand-up-comedy-dehouse-trindade-porto-comedy-room",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -329,6 +340,28 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1891481-a88fe2e406dfbf93dd31b9e28204a0ae.jpg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1891481/morreram-todos-stand-up",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-c80d289f1be6",
+      "title": "Sor Miguel e Bicalho levam espetáculo de stand-up comedy a São Mamede de Infesta",
+      "dateTime": "2026-12-05T21:30:00+00:00",
+      "venue": "Auditório Paroquial de S Mamede",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/Sor-Miguel-e-Bicalho-levam-espetaculo-de-stand-up-comedy-a-Sao-Mamede-de-Infesta.jpg",
+      "ticketUrl": "https://centraldeartistas.bol.pt/Comprar/Bilhetes/182343-sao_mamede_de_infesta_sor_miguel_bicalho-auditorio_paroquial_sao_mamede_infesta/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-960b55e4ab60",
+      "title": "Teresa Guilherme apresenta A Primeira Vez no Casino da Póvoa",
+      "dateTime": "2026-12-05T22:00:00+00:00",
+      "venue": "Casino Barrière Póvoa",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/Teresa-Guilherme-apresenta-A-Primeira-Vez-no-Casino-da-Povoa.jpg",
+      "ticketUrl": "https://timeout.bol.pt/Comprar/Bilhetes/183938-casino_da_povoa_teresa_guilherme-casino_barriere_povoa/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1559,8 +1592,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1592,8 +1625,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
