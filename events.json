@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:29:19.690711+00:00",
+  "updatedAt": "2026-12-05T06:39:20.701006+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -22,171 +22,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "lisboa comedy club-83e64ddceda7",
-      "title": "Noite de Stand-Up Comedy",
-      "dateTime": "2026-12-04T19:30:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-04-1930",
-      "source": "Lisboa Comedy Club",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-db8ba2e84e05",
-      "title": "La Bella Comedy",
-      "dateTime": "2026-12-04T20:00:00+00:00",
-      "venue": "Cozinha dos La Bella",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/69b92a3a4af8404736bffea9d6ff6c2a-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1881153/la-bella-comedy",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "agenda cultural porto-a9de64f25689",
-      "title": "La Bella Comedy estreia noites de stand-up à mesa em Gaia",
-      "dateTime": "2026-12-04T20:00:00+00:00",
-      "venue": "Cozinha dos La Bella, São Félix da Marinha, Vila Nova de Gaia",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/la-bella-comedy.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/la-bella-comedy-estreia-noites-de-stand-up-a-mesa-em-gaia/",
-      "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-5ae6638f7eec",
-      "title": "Dan Burt and Friends - English comedy in a chill cafe",
-      "dateTime": "2026-12-04T20:30:00+00:00",
-      "venue": "Selva Comedy Cafe",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317368720/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "bol-bca081c0bd1f",
-      "title": "FARO | HUGO SOUSA: AQUI ENTRE NÓS",
-      "dateTime": "2026-12-04T21:00:00+00:00",
-      "venue": "Cons. Regional do Algarve",
-      "district": "Faro",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz155787.jpg?v=2",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/181327-faro_hugo_sousa_aqui_entre_nos-cons_regional_do_algarve/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "bol-109b73cbb31b",
-      "title": "Inês Baptista&Friends",
-      "dateTime": "2026-12-04T21:00:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163636.png?v=2",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190165-ines_baptista_friends-lisboa_comedy_club/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-543006ca6583",
-      "title": "John Mendes -Stand Up Comedy",
-      "dateTime": "2026-12-04T21:00:00+00:00",
-      "venue": "Biblioteca Municipal de Mangualde",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1891025-29f261eb64a7cad1c2999a9082ded104.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1891025/john-mendes-stand-up-comedy",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "fnac-3547c20b1f9a",
-      "title": "Comedy Nights Coimbra",
-      "dateTime": "2026-12-04T21:00:00+00:00",
-      "venue": "FNAC Coimbra",
-      "district": "Coimbra",
-      "imageUrl": "https://cdn.bndlyr.com/sxxdmi87yd1emttz/_assets/mixcollage-01-dec-2026-02-11-pm-2055.jpg?fit=pad&w=1200&h=630&bg=ffffff",
-      "ticketUrl": "https://cultura.fnac.pt/atividades-e-exposicoes/2026-12-04-210000-coimbra-comedy-nights-coimbra/",
-      "source": "FNAC",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-655bdcf35317",
-      "title": "Uma Mosca no nosso Chá",
-      "dateTime": "2026-12-04T21:30:00+00:00",
-      "venue": "Teatro José Lúcio da Silva",
-      "district": "Leiria",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1833041-e86fd9aad6d4321f354b28127cf399bb.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1833041/uma-mosca-no-nosso-cha",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-2209a3ecc86c",
-      "title": "IDIOTA – Festival de Ideias",
-      "dateTime": "2026-12-04T21:30:00+00:00",
-      "venue": "Cinema São Jorge",
-      "district": "Lisboa",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1850445-89b5ca98f83066b72ada833624a5db8d.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1850445/idiota-festival-de-ideias",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-8fa8670dd6ca",
-      "title": "Teatro | Quando Menos se Espera, de Miguel Falabella",
-      "dateTime": "2026-12-04T21:30:00+00:00",
-      "venue": "CAE - Centro de Artes e Espectáculos da Figueira da Foz",
-      "district": "Coimbra",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1879047-402bf219a9d165c43c9228b1606a3ed7.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1879047/teatro-quando-menos-se-espera-de-miguel-falabella",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-fae3f40e7e39",
-      "title": "Stand Up Comedy com os Azeitonas Comedy",
-      "dateTime": "2026-12-04T21:30:00+00:00",
-      "venue": "Bons Augúrios - Bar e Espaço Cultural",
-      "district": "Setúbal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/8c240678c18e3369d3125bea1698cd6c-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1892258/stand-up-comedy-com-os-azeitonas-comedy",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-7cf2250876ad",
-      "title": "Stand Up Comedy | Dehouse Trindade - Porto Comedy Room",
-      "dateTime": "2026-12-04T21:30:00+00:00",
-      "venue": "DeHouse Trindade",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/18b90c522b1953c61ab04c177bcd1355-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890148/stand-up-comedy-dehouse-trindade-porto-comedy-room",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-23f38a7af068",
-      "title": "NAAM/HUGO SOARES EM MÁ COMPANHIA",
-      "dateTime": "2026-12-04T22:00:00+00:00",
-      "venue": "DINAAMO / Piscina Municipal de Barroselas",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1893831-1b5267fdd215af4da3b112f9d9645b40.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1893831/naam-hugo-soares-em-ma-companhia",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-78b13b51d562",
-      "title": "Lustre Comedy Club",
-      "dateTime": "2026-12-04T22:30:00+00:00",
-      "venue": "Lustre",
-      "district": "Braga",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/0e4f36197271ff0953a3daca02647163-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1860477/lustre-comedy-club",
-      "source": "Viral Agenda Comédia",
-      "featured": false
     },
     {
       "id": "bol-f26537e46918",
@@ -354,6 +189,61 @@
       "featured": false
     },
     {
+      "id": "ticketline-5b1e65acd31e",
+      "title": "Oficina De Bordados À Vista",
+      "dateTime": "2026-12-05T21:30:00+00:00",
+      "venue": "Macam - Museu De Arte Contemporânea Armando Martins",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107983/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/v2-oficina-de-bordados-a-vista-entre-linhas-e-co",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-f842cbb4d382",
+      "title": "Super Circo",
+      "dateTime": "2026-12-05T21:30:00+00:00",
+      "venue": "Casa Municipal Da Cultura De Seia (Cineteatro)",
+      "district": "Guarda",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110206/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/super-circo-110206",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-eaab6af78022",
+      "title": "Mostra De Teatro Infantil - Embrulhados",
+      "dateTime": "2026-12-05T21:30:00+00:00",
+      "venue": "Favo Das Artes - Mondim De Basto",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108589/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/mostra-de-teatro-infantilembrulhados-108589",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-1202dc4ac790",
+      "title": "Christmas Showcase | Espectáculo De Natal 2026",
+      "dateTime": "2026-12-05T21:30:00+00:00",
+      "venue": "Casa Da Cultura De Mira De Aire",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110282/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/christmas-showcase-espectaculo-de-natal-202-110282",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-620a5020899e",
+      "title": "Vamos Obi",
+      "dateTime": "2026-12-05T21:30:00+00:00",
+      "venue": "Auditório Carlos Paredes",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/104749/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/vamos-obi-104749",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "agenda cultural porto-960b55e4ab60",
       "title": "Teresa Guilherme apresenta A Primeira Vez no Casino da Póvoa",
       "dateTime": "2026-12-05T22:00:00+00:00",
@@ -420,6 +310,39 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-790a48f9fbe4",
+      "title": "Adulto Responsable",
+      "dateTime": "2026-12-06T20:00:00+00:00",
+      "venue": "Teatro Bocage",
+      "district": "Lisboa",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1891692-ea8e45c9cb6abea2cca1883bef53029a.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1891692/adulto-responsable",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-9cc463d63423",
+      "title": "Mariana Xavier - Antes do Ano que Vem | Alverca do Ribatejo - 6 de dezembro",
+      "dateTime": "2026-12-06T21:00:00+00:00",
+      "venue": "Centro Cultural do Bom Sucesso",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1866652-2c86ecf362d9124162f40027a4a1690a.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1866652/mariana-xavier-antes-do-ano-que-vem-alverca-do-ribatejo-6-de-dezembro",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-da685303ada9",
+      "title": "Amanhã Não Está Certo",
+      "dateTime": "2026-12-07T00:00:00+00:00",
+      "venue": "CCC Centro Cultural e de Congressos das Caldas da Rainha",
+      "district": "Leiria",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1886442-da623de31f922d036fb4040b85f9b2f4.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1886442/amanha-nao-esta-certo",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "meetup lisboa-00d3cb04c569",
       "title": "Republic of Comedy OPEN MIC!",
       "dateTime": "2026-12-07T20:30:00+00:00",
@@ -442,6 +365,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-94093b6d1df8",
+      "title": "Mariana Xavier - Antes do Ano que Vem | Academia Almadense - 7 de dezembro",
+      "dateTime": "2026-12-07T21:00:00+00:00",
+      "venue": "Almada (cidade)",
+      "district": "Setúbal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1866653-860a9f0032fc335bce08039321a2df07.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1866653/mariana-xavier-antes-do-ano-que-vem-academia-almadense-7-de-dezembro",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "bol-f44e80490808",
       "title": "AMANHÃ NÃO ESTÁ CERTO",
       "dateTime": "2026-12-07T22:00:00+00:00",
@@ -450,6 +384,28 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz159227.jpg?v=3",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/185226-amanha_nao_esta_certo-c_cultural_caldas_rainha/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-c3caf96d6b6f",
+      "title": "Cabaret de Variedades Bons Augúrios",
+      "dateTime": "2026-12-07T22:00:00+00:00",
+      "venue": "Bons Augúrios - Bar e Espaço Cultural",
+      "district": "Setúbal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ec171a037b66cc43ad3a6677abaf5424-md.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1892252/cabaret-de-variedades-bons-augurios",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-721204445fc1",
+      "title": "Teatro | Quando Menos Se Espera",
+      "dateTime": "2026-12-08T16:30:00+00:00",
+      "venue": "TeMA - Teatro Municipal de Oliveira de Azeméis",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1877540-1e520537d17e9edc8583c6ae8c10edc1.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1877540/teatro-quando-menos-se-espera",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -486,6 +442,39 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-aca18e8bee04",
+      "title": "Mariana Xavier - Antes do Ano Que Vem",
+      "dateTime": "2026-12-08T21:00:00+00:00",
+      "venue": "Casino Estoril",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1861805-5633f7902c31813e2d08adff8d6cacbe.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1861805/mariana-xavier-antes-do-ano-que-vem",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-5cf6195c179e",
+      "title": "Mariana Xavier - Antes do Ano que Vem | Casino Estoril",
+      "dateTime": "2026-12-08T21:00:00+00:00",
+      "venue": "Casino Estoril",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1867367-62ab17ada9c195f3b8e5d9cbd0562d99.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1867367/mariana-xavier-antes-do-ano-que-vem-casino-estoril",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-c1ff53bc90e2",
+      "title": "Setra Comedy Sessions | Stand Up Comedy",
+      "dateTime": "2026-12-08T21:00:00+00:00",
+      "venue": "SETRA",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/8c78c04c2b60c988f77d029096456e99-md.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1894072/setra-comedy-sessions-stand-up-comedy",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "ticketline-ac4d6f92d3f0",
       "title": "Grande Entre os Assassinos | Eduardo Madeira",
       "dateTime": "2026-12-08T21:30:00+00:00",
@@ -516,6 +505,17 @@
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198727880%2F2988036636432%2F1%2Foriginal.20261126-080116?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=776a2513fa2bcb268e985414bd96a379",
       "ticketUrl": "https://www.eventbrite.com/e/storytelling-nightsecrets-and-lies-tickets-2005497670519",
       "source": "Eventbrite Portugal",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-17b1b82fc0cc",
+      "title": "Rita Ribeiro traz comédia \"Jackpot\" a Sintra",
+      "dateTime": "2026-12-09T14:30:00+00:00",
+      "venue": "Centro Cultural Olga Cadaval",
+      "district": "Lisboa",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1888641-b9a2f6ca23216927eb24addc0f71de26.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1888641/rita-ribeiro-traz-comedia-jackpot-a-sintra",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -1824,6 +1824,17 @@
       "district": "Coimbra",
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162509.jpg?v=6",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/188917-diogo_bataguas_optimista_ceptico-tagv/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "bol-8d5ca3187817",
+      "title": "Ossos do Ofício",
+      "dateTime": "2027-04-15T21:30:00+00:00",
+      "venue": "TAGV",
+      "district": "Coimbra",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164003.jpg?v=2",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190601-ossos_do_oficio-tagv/",
       "source": "BOL",
       "featured": false
     },

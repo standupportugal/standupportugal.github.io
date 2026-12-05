@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:29:20.506672+00:00",
+  "updatedAt": "2026-12-05T06:39:21.499253+00:00",
   "specials": [
     {
       "id": "youtube-3475b9ff7c67",
@@ -24,7 +24,7 @@
       "year": "2026",
       "imageUrl": "https://i.ytimg.com/vi/OfRma1tO9FI/hqdefault.jpg",
       "watchUrl": "https://www.youtube.com/watch?v=OfRma1tO9FI",
-      "featured": false,
+      "featured": true,
       "priority": 99
     },
     {
