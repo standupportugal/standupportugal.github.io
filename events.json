@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T06:39:20.701006+00:00",
+  "updatedAt": "2026-12-05T20:02:18.415897+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -24,17 +24,6 @@
       "featured": true
     },
     {
-      "id": "bol-f26537e46918",
-      "title": "ÉVORA | HUGO SOUSA: AQUI ENTRE NÓS",
-      "dateTime": "2026-12-05T17:00:00+00:00",
-      "venue": "Universidade de Évora",
-      "district": "Évora",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz157184.jpg?v=2",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/182882-evora_hugo_sousa_aqui_entre_nos-universidade_de_evora/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
       "id": "lisboa comedy club-4ae12d24830f",
       "title": "Noite de Stand-Up Comedy (1.ª Sessão)",
       "dateTime": "2026-12-05T19:00:00+00:00",
@@ -54,6 +43,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317621818/",
       "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "bol-1a04830b430e",
+      "title": "ÉVORA | HUGO SOUSA: AQUI ENTRE NÓS",
+      "dateTime": "2026-12-05T21:00:00+00:00",
+      "venue": "Universidade de Évora",
+      "district": "Évora",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz157184.jpg?v=2",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/182882-evora_hugo_sousa_aqui_entre_nos-universidade_de_evora/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -244,6 +244,28 @@
       "featured": false
     },
     {
+      "id": "ticketline-160dabf284c0",
+      "title": "Capuchinho Vermelho - Uma História Nada Normal",
+      "dateTime": "2026-12-05T21:30:00+00:00",
+      "venue": "Cine-Teatro Turim",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109398/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/capuchinho-vermelho-uma-historia-nada-norma-109398",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-b97be68ddb52",
+      "title": "Fatherland",
+      "dateTime": "2026-12-05T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110055/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/fatherland-110055",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "agenda cultural porto-960b55e4ab60",
       "title": "Teresa Guilherme apresenta A Primeira Vez no Casino da Póvoa",
       "dateTime": "2026-12-05T22:00:00+00:00",
@@ -328,17 +350,6 @@
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1866652-2c86ecf362d9124162f40027a4a1690a.jpeg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1866652/mariana-xavier-antes-do-ano-que-vem-alverca-do-ribatejo-6-de-dezembro",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-da685303ada9",
-      "title": "Amanhã Não Está Certo",
-      "dateTime": "2026-12-07T00:00:00+00:00",
-      "venue": "CCC Centro Cultural e de Congressos das Caldas da Rainha",
-      "district": "Leiria",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1886442-da623de31f922d036fb4040b85f9b2f4.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1886442/amanha-nao-esta-certo",
       "source": "Viral Agenda Comédia",
       "featured": false
     },
@@ -563,6 +574,17 @@
       "featured": false
     },
     {
+      "id": "agenda cultural porto-50207f0d30d6",
+      "title": "STAND-UP COMEDY PORTO | FeRRO Comedy Club",
+      "dateTime": "2026-12-09T21:00:00+00:00",
+      "venue": "Ferro Bar",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/viral_agenda.jpg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/stand-up-comedy-porto-ferro-comedy-club-61/",
+      "source": "Agenda Cultural Porto",
+      "featured": false
+    },
+    {
       "id": "eventbrite-d70da0efc16e",
       "title": "1 Irishman in Lisbon | A stand-up comedy show in English | 9PM",
       "dateTime": "2026-12-10T00:00:00+00:00",
@@ -702,6 +724,17 @@
       "district": "Lisboa",
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317386898/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-e2ac6d3d14c7",
+      "title": "The Villain Comedy",
+      "dateTime": "2026-12-11T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317713300/",
       "source": "Meetup Lisboa",
       "featured": false
     },
@@ -1011,6 +1044,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz154107.jpg?v=3",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/179444-guimaraes_hugo_sousa_aqui_entre_nos-sao_mamede_cae/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-9805f8d08551",
+      "title": "Double Trouble: A Split Comedy Show with Kat Nip & Francesco Kirchhoff",
+      "dateTime": "2026-12-18T19:00:00+00:00",
+      "venue": "Republic of Comedy",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317714354/",
+      "source": "Meetup Lisboa",
       "featured": false
     },
     {
@@ -1592,8 +1636,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1625,8 +1669,19 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
+      "featured": false
+    },
+    {
+      "id": "bol-d525ada1a940",
+      "title": "VILA DO CONDE | Sor Miguel + Bicalho",
+      "dateTime": "2027-02-20T18:00:00+00:00",
+      "venue": "Auditório CCO",
+      "district": "Porto",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163833.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190400-vila_do_conde_sor_miguel_bicalho-auditorio_cco/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1780,6 +1835,17 @@
       "district": "Aveiro",
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163303.jpg?v=1",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189765-o_ceu_pode_esperar_luana_do_bem-centro_de_artes_de_agueda/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "bol-cd0584ec0b51",
+      "title": "PORTO | Sor Miguel + Bicalho",
+      "dateTime": "2027-03-20T21:30:00+00:00",
+      "venue": "Aud. Francisco de Assis",
+      "district": "Porto",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163859.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190417-porto_sor_miguel_bicalho-aud_francisco_de_assis/",
       "source": "BOL",
       "featured": false
     },
