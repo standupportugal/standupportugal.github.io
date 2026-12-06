@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T06:26:06.575145+00:00",
+  "updatedAt": "2026-12-06T20:00:46.750144+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -24,50 +24,6 @@
       "featured": true
     },
     {
-      "id": "viral agenda comédia-a16eeba49306",
-      "title": "SERENA SERENATA - ÓPERA ISTO",
-      "dateTime": "2026-12-06T16:00:00+00:00",
-      "venue": "Cine-Teatro Municipal Messias",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/0c72ce710166721b47b9685c2dfeb986-md.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/serena-serenata-opera-isto-109109",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "bol-7c4172058249",
-      "title": "Mariana Xavier – Antes do Ano que Vem @ Alverca do Ribatejo",
-      "dateTime": "2026-12-06T18:00:00+00:00",
-      "venue": "CC do Bom Sucesso",
-      "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz158087.jpg?v=3",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/183919-mariana_xavier_antes_do_ano_que_vem_alverca_do_ribatejo-cc_do_bom_sucesso/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-6733a44561c5",
-      "title": "Antes do Ano Que Vem",
-      "dateTime": "2026-12-06T18:00:00+00:00",
-      "venue": "Centro Cultural do Bom Sucesso",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1861486-4775a8186ec8320a8ab6a4d10e758438.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1861486/antes-do-ano-que-vem",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "bol-df984e906a9e",
-      "title": "ALVERCA | HUGO SOUSA: AQUI ENTRE NÓS",
-      "dateTime": "2026-12-06T19:00:00+00:00",
-      "venue": "SF Recreio Alverquese",
-      "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163488.jpg?v=1",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190050-alverca_hugo_sousa_aqui_entre_nos-sf_recreio_alverquese/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
       "id": "viral agenda comédia-790a48f9fbe4",
       "title": "Adulto Responsable",
       "dateTime": "2026-12-06T20:00:00+00:00",
@@ -76,6 +32,17 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1891692-ea8e45c9cb6abea2cca1883bef53029a.jpeg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1891692/adulto-responsable",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "bol-aa20b5a3982c",
+      "title": "ALVERCA | HUGO SOUSA: AQUI ENTRE NÓS",
+      "dateTime": "2026-12-06T21:00:00+00:00",
+      "venue": "SF Recreio Alverquese",
+      "district": "Lisboa",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163488.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190050-alverca_hugo_sousa_aqui_entre_nos-sf_recreio_alverquese/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -141,6 +108,28 @@
       "district": "Coimbra",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109970/cartaz.jpg?rev=20261203173720",
       "ticketUrl": "https://www.ticketline.pt/evento/tony-shelly-e-a-magia-do-natal-109970",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-9835c6579302",
+      "title": "N'o É?",
+      "dateTime": "2026-12-06T21:30:00+00:00",
+      "venue": "T.I.O | Teatro Independente De Oeiras",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/90032/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/n-o-e-90032",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-589c883a3db2",
+      "title": "Cinema Dezembro | Centro Cultural Do Cartaxo",
+      "dateTime": "2026-12-06T21:30:00+00:00",
+      "venue": "Centro Cultural Do Cartaxo",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110106/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/cinema-dezembro-centro-cultural-do-cartaxo-110106",
       "source": "Ticketline",
       "featured": false
     },
@@ -492,8 +481,8 @@
       "venue": "Filarmónica de Chãs",
       "district": "Leiria",
       "imageUrl": "https://cdn.viralagenda.com/images/events/8780769ef3445456fc07b41effc56f52-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1884344/personagem-secundaria",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.ticketline.pt/evento/duarte-pita-negrao-personagem-secundaria-105944",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -530,17 +519,6 @@
       "featured": false
     },
     {
-      "id": "agenda cultural porto-513719ca100b",
-      "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
-      "dateTime": "2026-12-10T21:30:00+00:00",
-      "venue": "Pinguim Café",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "viral agenda comédia-170945b83060",
       "title": "W. Kamau Bell | TRIBECA NIGHT LIVE",
       "dateTime": "2026-12-10T21:30:00+00:00",
@@ -558,8 +536,19 @@
       "venue": "Pinguim Café",
       "district": "Porto",
       "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890143/stand-up-comedy-pinguim-cafe-porto-comedy-room",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-513719ca100b",
+      "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
+      "dateTime": "2026-12-10T21:30:00+00:00",
+      "venue": "Pinguim Café",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -582,6 +571,17 @@
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197799584%2F91633744369%2F1%2Foriginal.20261111-211148?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0ff98acb17d505852bfde24c7899e7ed",
       "ticketUrl": "https://www.eventbrite.com/e/expats-anonymous-comedy-night-about-life-abroad-in-english-tickets-2004734924124",
       "source": "Eventbrite Lisboa",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-a12847854d82",
+      "title": "Comédia Musical 'Está proibido o Natal' - Natal na Maior",
+      "dateTime": "2026-12-11T15:00:00+00:00",
+      "venue": "Porto de Mós (vila)",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1892443-1033fd4d799984bd4817084c6001f51a.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1892443/comedia-musical-esta-proibido-o-natal-natal-na-maior",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -637,6 +637,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317649546/",
       "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-88c3cc4b49e8",
+      "title": "Noites do Baralho",
+      "dateTime": "2026-12-11T21:00:00+00:00",
+      "venue": "Pousada da Juventude Setubal - Casa do Largo",
+      "district": "Setúbal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/8d2c2b5ea8b8d8c069e4091e4ab05112-md.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1893943/noites-do-baralho",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -724,6 +735,17 @@
       "district": "Lisboa",
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317415532/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-b47c292a1b34",
+      "title": "Comedy Speakeasy!",
+      "dateTime": "2026-12-12T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
+      "ticketUrl": "https://www.meetup.com/republic-comedy/events/317726255/",
       "source": "Meetup Lisboa",
       "featured": false
     },
@@ -1526,8 +1548,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1559,8 +1581,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
