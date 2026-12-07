@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T16:04:06.681887+00:00",
+  "updatedAt": "2026-12-07T17:19:47.791117+00:00",
   "specials": [
     {
       "id": "youtube-3475b9ff7c67",
@@ -262,6 +262,19 @@
       "priority": 76
     },
     {
+      "id": "youtube-d17025869145",
+      "title": "AO VIVO | Lugar Estranho - Diogo Faro (espectáculo stand-up comedy completo)",
+      "comedian": "Diogo Faro",
+      "platform": "YouTube",
+      "language": "PT",
+      "publishedDate": "2022-07-25",
+      "year": "2022",
+      "imageUrl": "https://i.ytimg.com/vi/xApy8xE3es4/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=xApy8xE3es4",
+      "featured": false,
+      "priority": 75
+    },
+    {
       "id": "youtube-78012ff8e4d4",
       "title": "Roupa Velha (Mini-Especial Completo)",
       "comedian": "Guilherme Duarte",
@@ -288,6 +301,19 @@
       "priority": 74
     },
     {
+      "id": "youtube-b1e55a326a31",
+      "title": "GILMÁRIO VEMBA I O IMORTAL I SHOW COMPLETO",
+      "comedian": "Gilmário Vemba",
+      "platform": "YouTube",
+      "language": "PT",
+      "publishedDate": "2022-04-21",
+      "year": "2022",
+      "imageUrl": "https://i.ytimg.com/vi/ck6TEs56fEE/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=ck6TEs56fEE",
+      "featured": false,
+      "priority": 75
+    },
+    {
       "id": "youtube-6192856a1afb",
       "title": "ESTAVA LÁ E VI! (Espetáculo Completo)",
       "comedian": "Joel Ricardo Santos",
@@ -299,6 +325,19 @@
       "watchUrl": "https://www.youtube.com/watch?v=ArVWY_qgYsQ",
       "featured": false,
       "priority": 73
+    },
+    {
+      "id": "youtube-e4b12da10885",
+      "title": "Portugal a Rir - Super Bock Arena",
+      "comedian": "Fernando Rocha",
+      "platform": "YouTube",
+      "language": "PT",
+      "publishedDate": "2021-12-15",
+      "year": "2021",
+      "imageUrl": "https://i.ytimg.com/vi/Hq6bc29mTuY/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=Hq6bc29mTuY",
+      "featured": false,
+      "priority": 75
     },
     {
       "id": "youtube-c102099d1609",
