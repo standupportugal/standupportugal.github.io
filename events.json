@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T06:55:07.789281+00:00",
+  "updatedAt": "2026-12-07T12:42:39.330004+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -108,6 +108,17 @@
       "district": "Lisboa",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1880535-e20aaebe7e8266216e5fd917e9a27855.jpg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1880535/rua-gagarin",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-7239b6a4cf33",
+      "title": "O AMOR É ASSIM…",
+      "dateTime": "2026-12-08T15:30:00+00:00",
+      "venue": "Auditório Municipal Augusto Cabrita",
+      "district": "Setúbal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1896777-d00595c510d595c1966436fb5d89fbc4.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1896777/o-amor-e-assim",
       "source": "Viral Agenda Comédia",
       "featured": false
     },
@@ -431,6 +442,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-e61e59ef4d12",
+      "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
+      "dateTime": "2026-12-10T21:30:00+00:00",
+      "venue": "Pinguim Café",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "agenda cultural porto-513719ca100b",
       "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
       "dateTime": "2026-12-10T21:30:00+00:00",
@@ -439,17 +461,6 @@
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
       "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-e61e59ef4d12",
-      "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
-      "dateTime": "2026-12-10T21:30:00+00:00",
-      "venue": "Pinguim Café",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890143/stand-up-comedy-pinguim-cafe-porto-comedy-room",
-      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -805,6 +816,17 @@
       "featured": false
     },
     {
+      "id": "meetup lisboa-24b82e714eaa",
+      "title": "Midweek Madness Open Mic",
+      "dateTime": "2026-12-16T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
+      "ticketUrl": "https://www.meetup.com/republic-comedy/events/317733038/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
       "id": "agenda cultural porto-3ac76c8b65a4",
       "title": "Terapia: Marcelo Serrado transforma ansiedade, crises e a tentativa de ser normal em comédia no Porto",
       "dateTime": "2026-12-16T21:00:00+00:00",
@@ -835,6 +857,17 @@
       "imageUrl": "",
       "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-17-1930",
       "source": "Lisboa Comedy Club",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-7220db38c3bc",
+      "title": "Bad Advice - interactive standup comedy in English!",
+      "dateTime": "2026-12-17T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
+      "ticketUrl": "https://www.meetup.com/republic-comedy/events/317733046/",
+      "source": "Meetup Lisboa",
       "featured": false
     },
     {
@@ -1471,8 +1504,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1504,8 +1537,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
