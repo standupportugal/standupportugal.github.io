@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:19:47.791117+00:00",
+  "updatedAt": "2026-12-07T17:46:43.575644+00:00",
   "specials": [
     {
       "id": "youtube-3475b9ff7c67",
@@ -130,6 +130,19 @@
       "watchUrl": "https://www.youtube.com/watch?v=dIPqE6i6jJA",
       "featured": false,
       "priority": 86
+    },
+    {
+      "id": "rtp play-939668b8379d",
+      "title": "Ruído (Série de Humor — RTP Play)",
+      "comedian": "Bruno Nogueira",
+      "platform": "RTP Play",
+      "language": "PT",
+      "publishedDate": "2025-05-29",
+      "year": "2025",
+      "imageUrl": "",
+      "watchUrl": "https://www.rtp.pt/play/p14914/ruido",
+      "featured": false,
+      "priority": 70
     },
     {
       "id": "youtube-5be4c869e524",
@@ -403,6 +416,19 @@
       "watchUrl": "https://www.youtube.com/watch?v=rvyCgJ23KLU",
       "featured": false,
       "priority": 68
+    },
+    {
+      "id": "rtp play-81a2eb35dbf5",
+      "title": "Os Contemporâneos (Sketches — RTP Play)",
+      "comedian": "Bruno Nogueira & Elenco",
+      "platform": "RTP Play",
+      "language": "PT",
+      "publishedDate": "2008-05-04",
+      "year": "2008",
+      "imageUrl": "",
+      "watchUrl": "https://www.rtp.pt/play/p117/os-contemporaneos",
+      "featured": false,
+      "priority": 70
     },
     {
       "id": "youtube-7eee373cc026",
