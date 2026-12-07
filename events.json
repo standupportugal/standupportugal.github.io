@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T12:42:39.330004+00:00",
+  "updatedAt": "2026-12-07T16:00:51.292250+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -442,17 +442,6 @@
       "featured": false
     },
     {
-      "id": "viral agenda comédia-e61e59ef4d12",
-      "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
-      "dateTime": "2026-12-10T21:30:00+00:00",
-      "venue": "Pinguim Café",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "agenda cultural porto-513719ca100b",
       "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
       "dateTime": "2026-12-10T21:30:00+00:00",
@@ -461,6 +450,17 @@
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-e61e59ef4d12",
+      "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
+      "dateTime": "2026-12-10T21:30:00+00:00",
+      "venue": "Pinguim Café",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890143/stand-up-comedy-pinguim-cafe-porto-comedy-room",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -560,6 +560,17 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/8d2c2b5ea8b8d8c069e4091e4ab05112-md.png",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1893943/noites-do-baralho",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "bol-f805ef12d37f",
+      "title": "Hugo Rosa & Friends",
+      "dateTime": "2026-12-11T21:00:00+00:00",
+      "venue": "Lisboa Comedy Club",
+      "district": "Lisboa",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164119.png?v=2",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190730-hugo_rosa_friends-lisboa_comedy_club/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -692,6 +703,17 @@
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/06/y08ru9khqhg2cqlhzw57.jpg",
       "ticketUrl": "https://agendaculturalporto.org/eventos/1-irishman-in-porto-reece-kidd-apresenta-stand-up-comedy-em-ingles-no-auditorio-do-ccop/",
       "source": "Agenda Cultural Porto",
+      "featured": false
+    },
+    {
+      "id": "bol-1b82d04eef77",
+      "title": "Girls Night Out",
+      "dateTime": "2026-12-12T21:00:00+00:00",
+      "venue": "Lisboa Comedy Club",
+      "district": "Lisboa",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164118.png?v=2",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190727-girls_night_out-lisboa_comedy_club/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1504,8 +1526,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1537,8 +1559,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
