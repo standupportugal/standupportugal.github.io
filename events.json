@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:31:12.039965+00:00",
+  "updatedAt": "2026-12-08T17:51:41.860830+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -22,28 +22,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "viral agenda comédia-4473f687914a",
-      "title": "Rua Gagarin",
-      "dateTime": "2026-12-08T00:00:00+00:00",
-      "venue": "Artistas Unidos | Teatro Paulo Claro",
-      "district": "Lisboa",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1880535-e20aaebe7e8266216e5fd917e9a27855.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1880535/rua-gagarin",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-7239b6a4cf33",
-      "title": "O AMOR É ASSIM…",
-      "dateTime": "2026-12-08T15:30:00+00:00",
-      "venue": "Auditório Municipal Augusto Cabrita",
-      "district": "Setúbal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1896777-089fe91cb014de6f59a5f605d31da69e.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1896777/o-amor-e-assim",
-      "source": "Viral Agenda Comédia",
-      "featured": false
     },
     {
       "id": "viral agenda comédia-721204445fc1",
@@ -75,6 +53,17 @@
       "district": "Lisboa",
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317487616/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-ebcdbe41de50",
+      "title": "🎤 Comedy Night (Open Mic) at Hidden Cultural Hub",
+      "dateTime": "2026-12-08T20:30:00+00:00",
+      "venue": "Baza & A Fechada",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisbonmusicandartsevents/events/317734751/",
       "source": "Meetup Lisboa",
       "featured": false
     },
@@ -185,6 +174,17 @@
       "district": "Viseu",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107542/cartaz.jpg?rev=20261203173720",
       "ticketUrl": "https://www.ticketline.pt/evento/panda-e-os-caricas-o-mundo-da-magia-107542",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-5d1691fcff90",
+      "title": "The Loneliest Man In Town",
+      "dateTime": "2026-12-08T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110265/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/the-loneliest-man-in-town-110265",
       "source": "Ticketline",
       "featured": false
     },
@@ -420,25 +420,14 @@
       "featured": false
     },
     {
-      "id": "agenda cultural porto-513719ca100b",
-      "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
-      "dateTime": "2026-12-10T21:30:00+00:00",
-      "venue": "Pinguim Café",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "viral agenda comédia-e61e59ef4d12",
       "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
       "dateTime": "2026-12-10T21:30:00+00:00",
       "venue": "Pinguim Café",
       "district": "Porto",
       "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890143/stand-up-comedy-pinguim-cafe-porto-comedy-room",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -450,6 +439,17 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/ce5f2e7fe659db56414bcf5ac8ee3a18-md.jpg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1897261/46-noite-stand-up-praxis",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-513719ca100b",
+      "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
+      "dateTime": "2026-12-10T21:30:00+00:00",
+      "venue": "Pinguim Café",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -603,6 +603,28 @@
       "district": "Braga",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1884213-5fa68b224c02e60c5a06e0d76a06ca47.jpeg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1884213/arte",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-23c935c69f1c",
+      "title": "Stand Up Comedy | Dehouse Trindade - Porto Comedy Room",
+      "dateTime": "2026-12-11T21:30:00+00:00",
+      "venue": "DeHouse Trindade",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/c253ff9b33584774449a0083ad7f47ee-md.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890150/stand-up-comedy-dehouse-trindade-porto-comedy-room",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-0c1bbe7d1b82",
+      "title": "CAA Comedy Sessions (Especial Natal) 11 de Dezembro",
+      "dateTime": "2026-12-11T22:30:00+00:00",
+      "venue": "Casa do Artista Amador",
+      "district": "Braga",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/47aebfdc3dbf0f2c98eb9c93ef9ba561-md.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890107/caa-comedy-sessions-especial-natal-11-de-dezembro",
       "source": "Viral Agenda Comédia",
       "featured": false
     },
@@ -1548,8 +1570,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1581,8 +1603,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1715,6 +1737,17 @@
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198093760%2F2994330670406%2F1%2Foriginal.20261116-181854?w=400&auto=format%2Ccompress&q=75&sharp=10&s=f366368546c577ad650cbc3d148016da",
       "ticketUrl": "https://www.eventbrite.be/e/damn-shame-lisbon-tickets-2004909359866",
       "source": "Eventbrite Lisboa",
+      "featured": false
+    },
+    {
+      "id": "bol-b0f7466b32da",
+      "title": "Cubinho Ao Vivo",
+      "dateTime": "2027-03-11T21:30:00+00:00",
+      "venue": "TAGV",
+      "district": "Coimbra",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164128.jpg?v=2",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190780-cubinho_ao_vivo-tagv/",
+      "source": "BOL",
       "featured": false
     },
     {
