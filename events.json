@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:51:41.860830+00:00",
+  "updatedAt": "2026-12-09T03:25:49.121046+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -22,193 +22,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "viral agenda comédia-721204445fc1",
-      "title": "Teatro | Quando Menos Se Espera",
-      "dateTime": "2026-12-08T16:30:00+00:00",
-      "venue": "TeMA - Teatro Municipal de Oliveira de Azeméis",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1877540-1e520537d17e9edc8583c6ae8c10edc1.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1877540/teatro-quando-menos-se-espera",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "lisboa comedy club-f66a0e4cc458",
-      "title": "Noite de Stand-Up Comedy",
-      "dateTime": "2026-12-08T19:30:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-08-1930",
-      "source": "Lisboa Comedy Club",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-ebc848138c68",
-      "title": "English Comedy Showcase - The Best Comedians in Lisbon 🔥",
-      "dateTime": "2026-12-08T20:30:00+00:00",
-      "venue": "Selva Comedy Cafe",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317487616/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-ebcdbe41de50",
-      "title": "🎤 Comedy Night (Open Mic) at Hidden Cultural Hub",
-      "dateTime": "2026-12-08T20:30:00+00:00",
-      "venue": "Baza & A Fechada",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisbonmusicandartsevents/events/317734751/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "bol-06f1da13277b",
-      "title": "Mariana Xavier - Antes do Ano que Vem @ Estoril",
-      "dateTime": "2026-12-08T21:00:00+00:00",
-      "venue": "Casino Estoril",
-      "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz159679.jpg?v=2",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/185716-mariana_xavier_antes_do_ano_que_vem_estoril-casino_estoril/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-aca18e8bee04",
-      "title": "Mariana Xavier - Antes do Ano Que Vem",
-      "dateTime": "2026-12-08T21:00:00+00:00",
-      "venue": "Casino Estoril",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1861805-5633f7902c31813e2d08adff8d6cacbe.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1861805/mariana-xavier-antes-do-ano-que-vem",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-5cf6195c179e",
-      "title": "Mariana Xavier - Antes do Ano que Vem | Casino Estoril",
-      "dateTime": "2026-12-08T21:00:00+00:00",
-      "venue": "Casino Estoril",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1867367-62ab17ada9c195f3b8e5d9cbd0562d99.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1867367/mariana-xavier-antes-do-ano-que-vem-casino-estoril",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-c1ff53bc90e2",
-      "title": "Setra Comedy Sessions | Stand Up Comedy",
-      "dateTime": "2026-12-08T21:00:00+00:00",
-      "venue": "SETRA",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/8c78c04c2b60c988f77d029096456e99-md.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1894072/setra-comedy-sessions-stand-up-comedy",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "ticketline-7e53d934c9b7",
-      "title": "Circo Coliseu Porto Ageas 2026",
-      "dateTime": "2026-12-08T21:30:00+00:00",
-      "venue": "Coliseu Porto Ageas",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109814/cartaz.jpg?rev=20261203173720",
-      "ticketUrl": "https://www.ticketline.pt/evento/circo-coliseu-porto-ageas-2026-109814",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-ac4d6f92d3f0",
-      "title": "Grande Entre os Assassinos | Eduardo Madeira",
-      "dateTime": "2026-12-08T21:30:00+00:00",
-      "venue": "Teatro Villaret",
-      "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101126/cartaz.jpg?rev=20261203173720",
-      "ticketUrl": "https://www.ticketline.pt/evento/grande-entre-os-assassinos-eduardo-madeira-101126?sessao=2026-12-08",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-419bece38d7b",
-      "title": "Aguarela De Natal",
-      "dateTime": "2026-12-08T21:30:00+00:00",
-      "venue": "Loja De Natal Auchan",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109972/cartaz.jpg?rev=20261203173720",
-      "ticketUrl": "https://www.ticketline.pt/evento/aguarela-de-natal-109972",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-8bb773fc9edb",
-      "title": "Auchan Live | Academia Almada",
-      "dateTime": "2026-12-08T21:30:00+00:00",
-      "venue": "Academia Auchan Live | Loja De Almada",
-      "district": "Setúbal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/98165/cartaz.jpg?rev=20261203173720",
-      "ticketUrl": "https://www.ticketline.pt/evento/auchan-live-academia-almada-98165",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-367a7e92cf65",
-      "title": "Capuchinho Vermelho - Uma História Nada Normal",
-      "dateTime": "2026-12-08T21:30:00+00:00",
-      "venue": "Cine-Teatro Turim",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109398/cartaz.jpg?rev=20261203173720",
-      "ticketUrl": "https://www.ticketline.pt/evento/capuchinho-vermelho-uma-historia-nada-norma-109398",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-c28f7b566e8c",
-      "title": "Panda E Os Caricas | O Mundo Da Magia",
-      "dateTime": "2026-12-08T21:30:00+00:00",
-      "venue": "Sagres Campo Pequeno, Pavilhão Multiusos De Viseu, Multiusos De...",
-      "district": "Viseu",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107542/cartaz.jpg?rev=20261203173720",
-      "ticketUrl": "https://www.ticketline.pt/evento/panda-e-os-caricas-o-mundo-da-magia-107542",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-5d1691fcff90",
-      "title": "The Loneliest Man In Town",
-      "dateTime": "2026-12-08T21:30:00+00:00",
-      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110265/cartaz.jpg?rev=20261203173720",
-      "ticketUrl": "https://www.ticketline.pt/evento/the-loneliest-man-in-town-110265",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "castlerock pub-eba90dd38fbb",
-      "title": "Comedy Sessions — Noite de Comédia",
-      "dateTime": "2026-12-08T22:00:00+00:00",
-      "venue": "CastleRock Pub & Hotel",
-      "district": "Porto",
-      "imageUrl": "",
-      "ticketUrl": "https://castlerockpub.com/agenda?sessao=2026-12-08-2200",
-      "source": "CastleRock Pub",
-      "featured": false
-    },
-    {
-      "id": "eventbrite portugal-8d590ec3daf0",
-      "title": "Storytelling Night—\"SECRETS AND LIES\"",
-      "dateTime": "2026-12-09T00:00:00+00:00",
-      "venue": "Fábrica Braço de Prata",
-      "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198727880%2F2988036636432%2F1%2Foriginal.20261126-080116?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=776a2513fa2bcb268e985414bd96a379",
-      "ticketUrl": "https://www.eventbrite.com/e/storytelling-nightsecrets-and-lies-tickets-2005497670519",
-      "source": "Eventbrite Portugal",
-      "featured": false
     },
     {
       "id": "viral agenda comédia-17b1b82fc0cc",
@@ -296,6 +109,28 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/97a2aed4d8bf41a1fbf8724d59f11339-md.jpg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1893988/stand-up-comedy-no-porto",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "ticketline-19e6d511f077",
+      "title": "As Mais Belas Coisas Do Mundo",
+      "dateTime": "2026-12-09T21:30:00+00:00",
+      "venue": "",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107595/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/as-mais-belas-coisas-do-mundo-107595",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-d8688218b031",
+      "title": "Perfeitos À Francesa?",
+      "dateTime": "2026-12-09T21:30:00+00:00",
+      "venue": "Cine Teatro Eduardo Brazão | Vila Nova De Gaia",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110371/cartaz.jpg?rev=20261203173720",
+      "ticketUrl": "https://www.ticketline.pt/evento/perfeitos-a-francesa-110371",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -420,17 +255,6 @@
       "featured": false
     },
     {
-      "id": "viral agenda comédia-e61e59ef4d12",
-      "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
-      "dateTime": "2026-12-10T21:30:00+00:00",
-      "venue": "Pinguim Café",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "viral agenda comédia-72f07f15e0bf",
       "title": "46ª NOITE STAND UP PRAXIS",
       "dateTime": "2026-12-10T21:30:00+00:00",
@@ -453,6 +277,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-e61e59ef4d12",
+      "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
+      "dateTime": "2026-12-10T21:30:00+00:00",
+      "venue": "Pinguim Café",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890143/stand-up-comedy-pinguim-cafe-porto-comedy-room",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "eventbrite lisboa-840862ac4905",
       "title": "1 Irishman in Lisbon | A stand-up comedy show in English | 9PM",
       "dateTime": "2026-12-11T00:00:00+00:00",
@@ -472,6 +307,17 @@
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197799584%2F91633744369%2F1%2Foriginal.20261111-211148?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0ff98acb17d505852bfde24c7899e7ed",
       "ticketUrl": "https://www.eventbrite.com/e/expats-anonymous-comedy-night-about-life-abroad-in-english-tickets-2004734924124",
       "source": "Eventbrite Lisboa",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-5e8fd9455c65",
+      "title": "Superstar",
+      "dateTime": "2026-12-11T00:00:00+00:00",
+      "venue": "Casa do Artista - Teatro Armando Cortez",
+      "district": "Lisboa",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1820917-d91bb603ff6651ce610828cd22f4f02a.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1820917/superstar",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -613,8 +459,8 @@
       "venue": "DeHouse Trindade",
       "district": "Porto",
       "imageUrl": "https://cdn.viralagenda.com/images/events/c253ff9b33584774449a0083ad7f47ee-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890150/stand-up-comedy-dehouse-trindade-porto-comedy-room",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-109942",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -772,6 +618,50 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-9ff12e6eab67",
+      "title": "Stand Up Comedy - JEL - Quem te viu e Quem te Vê",
+      "dateTime": "2026-12-12T21:30:00+00:00",
+      "venue": "Centro Cultural do Bom Sucesso",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1861489-0ae763638dad951c17932873d5feabea.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1861489/stand-up-comedy-jel-quem-te-viu-e-quem-te-ve",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-1c3fba089017",
+      "title": "Blackface",
+      "dateTime": "2026-12-12T21:30:00+00:00",
+      "venue": "Theatro Gil Vicente (Barcelos)",
+      "district": "Braga",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1868975-900ae89ed3966e1296a510709edafb05.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1868975/blackface",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-8dd82d6fb941",
+      "title": "SAI - Sociedade Anónima de Idiotas",
+      "dateTime": "2026-12-12T21:30:00+00:00",
+      "venue": "Grémio Dramático Povoense",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1890086-082bc9797d475e6e660fb9292812fc11.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890086/sai-sociedade-anonima-de-idiotas",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-10486322d54c",
+      "title": "Stand Up Comedy | Hard Rock Café - Porto Comedy Room",
+      "dateTime": "2026-12-12T21:30:00+00:00",
+      "venue": "Hard Rock Cafe Porto",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/d665cac740cf0025404d26657208e0b6-md.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890146/stand-up-comedy-hard-rock-cafe-porto-comedy-room",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "eventbrite lisboa-d1ec40736908",
       "title": "Lisbon's Up and Coming Comics - New Jokes and Fun Prizes - English Comedy",
       "dateTime": "2026-12-13T00:00:00+00:00",
@@ -835,6 +725,17 @@
       "imageUrl": "",
       "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-15-1930",
       "source": "Lisboa Comedy Club",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-db09115269ac",
+      "title": "English Comedy Showcase - The Best Comedians in Lisbon 🔥",
+      "dateTime": "2026-12-15T20:30:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317584699/",
+      "source": "Meetup Lisboa",
       "featured": false
     },
     {
@@ -1570,8 +1471,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1603,8 +1504,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
