@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:05:09.559883+00:00",
+  "updatedAt": "2026-12-10T08:09:19.637465+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -10,6 +10,17 @@
       "imageUrl": "https://c.ststat.net/content/entimg/tour/joao-pedro-pereira-testes-stand-up-839079692-1000x584.png",
       "ticketUrl": "https://www.seetickets.com/pt/event/porto-joao-pedro-pereira-testes-stand-up/era-uma-vez-em-paris/3760843",
       "source": "SeeTickets",
+      "featured": true
+    },
+    {
+      "id": "ticketline-ec505c8108eb",
+      "title": "Primeiro Set | Rodrigo Correia",
+      "dateTime": "2027-01-16T21:30:00+00:00",
+      "venue": "Hotel Roma - Auditório",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110075/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/primeiro-set-rodrigo-correia-110075",
+      "source": "Ticketline",
       "featured": true
     },
     {
@@ -156,6 +167,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-e61e59ef4d12",
+      "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
+      "dateTime": "2026-12-10T21:30:00+00:00",
+      "venue": "Pinguim Café",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "agenda cultural porto-513719ca100b",
       "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
       "dateTime": "2026-12-10T21:30:00+00:00",
@@ -164,17 +186,6 @@
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
       "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-e61e59ef4d12",
-      "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
-      "dateTime": "2026-12-10T21:30:00+00:00",
-      "venue": "Pinguim Café",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890143/stand-up-comedy-pinguim-cafe-porto-comedy-room",
-      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -360,8 +371,8 @@
       "venue": "DeHouse Trindade",
       "district": "Porto",
       "imageUrl": "https://cdn.viralagenda.com/images/events/c253ff9b33584774449a0083ad7f47ee-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890150/stand-up-comedy-dehouse-trindade-porto-comedy-room",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-109942",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1212,17 +1223,6 @@
       "featured": false
     },
     {
-      "id": "ticketline-ec505c8108eb",
-      "title": "Primeiro Set | Rodrigo Correia",
-      "dateTime": "2027-01-16T21:30:00+00:00",
-      "venue": "Hotel Roma - Auditório",
-      "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110075/cartaz.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/primeiro-set-rodrigo-correia-110075",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "bol-23e100ebae91",
       "title": "ALVERCA | HUGO SOUSA: AQUI ENTRE NÓS",
       "dateTime": "2027-01-17T19:00:00+00:00",
@@ -1559,8 +1559,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1592,8 +1592,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
