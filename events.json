@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:12:38.057656+00:00",
+  "updatedAt": "2026-12-10T08:05:09.559883+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -22,138 +22,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "lisboa comedy club-867278303b33",
-      "title": "Noite de Stand-Up Comedy",
-      "dateTime": "2026-12-09T19:30:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-09-1930",
-      "source": "Lisboa Comedy Club",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-ee170be1ca2d",
-      "title": "Midweek Madness Open Mic",
-      "dateTime": "2026-12-09T20:30:00+00:00",
-      "venue": "Xafarix Bar",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
-      "ticketUrl": "https://www.meetup.com/republic-comedy/events/317691605/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "meetup porto-12f43b9e74ab",
-      "title": "COMEDY NIGHT in Porto: Presented in English",
-      "dateTime": "2026-12-09T21:00:00+00:00",
-      "venue": "Look.Sharp Cafe and Event Space",
-      "district": "Porto",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
-      "ticketUrl": "https://www.meetup.com/looksharp/events/317513908/",
-      "source": "Meetup Porto",
-      "featured": false
-    },
-    {
-      "id": "meetup porto-d588358644ed",
-      "title": "English Open Mic",
-      "dateTime": "2026-12-09T21:00:00+00:00",
-      "venue": "LOOK.Sharp Cafe Porto | Coworking | Events | Retail",
-      "district": "Porto",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-2-square.webp",
-      "ticketUrl": "https://www.meetup.com/a-lemonade-stand-up-comedy/events/317672443/",
-      "source": "Meetup Porto",
-      "featured": false
-    },
-    {
-      "id": "agenda cultural porto-50207f0d30d6",
-      "title": "STAND-UP COMEDY PORTO | FeRRO Comedy Club",
-      "dateTime": "2026-12-09T21:00:00+00:00",
-      "venue": "Ferro Bar",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/viral_agenda.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/stand-up-comedy-porto-ferro-comedy-club-61/",
-      "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-df7642129beb",
-      "title": "A Lemonade Stand-up Comedy",
-      "dateTime": "2026-12-09T21:00:00+00:00",
-      "venue": "LOOK.Sharp Cafe Porto | Coworking | Events | Retail",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/dadd4af7321452813cb795939a0bd6f7-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1892980/a-lemonade-stand-up-comedy",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-e22ea7b4d27a",
-      "title": "STAND-UP COMEDY no Porto",
-      "dateTime": "2026-12-09T21:00:00+00:00",
-      "venue": "FERRO BAR",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/97a2aed4d8bf41a1fbf8724d59f11339-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1893988/stand-up-comedy-no-porto",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "ticketline-19e6d511f077",
-      "title": "As Mais Belas Coisas Do Mundo",
-      "dateTime": "2026-12-09T21:30:00+00:00",
-      "venue": "",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107595/cartaz.jpg?rev=20261203173720",
-      "ticketUrl": "https://www.ticketline.pt/evento/as-mais-belas-coisas-do-mundo-107595",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-d8688218b031",
-      "title": "Perfeitos À Francesa?",
-      "dateTime": "2026-12-09T21:30:00+00:00",
-      "venue": "Cine Teatro Eduardo Brazão | Vila Nova De Gaia",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110371/cartaz.jpg?rev=20261209153707",
-      "ticketUrl": "https://www.ticketline.pt/evento/perfeitos-a-francesa-110371",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-4c4c3ad66a20",
-      "title": "Sor Miguel + Bicalho",
-      "dateTime": "2026-12-09T21:30:00+00:00",
-      "venue": "Teatro Municipal Sá de Miranda",
-      "district": "Viana do Castelo",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1897752-d180891e8378434df791fe7c29bdf1f6.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1897752/sor-miguel-bicalho",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "eventbrite-d70da0efc16e",
-      "title": "1 Irishman in Lisbon | A stand-up comedy show in English | 9PM",
-      "dateTime": "2026-12-10T00:00:00+00:00",
-      "venue": "Teatro Bocage",
-      "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197689902%2F2439741819401%2F1%2Foriginal.20261110-155818?w=400&auto=format%2Ccompress&q=75&sharp=10&s=5670895bf176ed725ec0d39077390614",
-      "ticketUrl": "https://www.eventbrite.co.uk/e/1-irishman-in-lisbon-a-stand-up-comedy-show-in-english-9pm-tickets-1994453553267",
-      "source": "Eventbrite",
-      "featured": false
-    },
-    {
-      "id": "eventbrite portugal-f20a9d749697",
-      "title": "Ragebait! A comedy debate show on NOTHING!",
-      "dateTime": "2026-12-10T00:00:00+00:00",
-      "venue": "Xafarix",
-      "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197973342%2F69073713913%2F1%2Foriginal.20261114-112503?w=400&auto=format%2Ccompress&q=75&sharp=10&s=f2beea52dfea910b093b61154af3d35a",
-      "ticketUrl": "https://www.eventbrite.com/e/ragebait-a-comedy-debate-show-on-nothing-tickets-2004838488889",
-      "source": "Eventbrite Portugal",
-      "featured": false
     },
     {
       "id": "lisboa comedy club-2e80313243d7",
@@ -266,13 +134,24 @@
       "featured": false
     },
     {
-      "id": "viral agenda comédia-e61e59ef4d12",
-      "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
+      "id": "ticketline-23f7f24fe3a9",
+      "title": "Circo Coliseu Porto Ageas 2026",
       "dateTime": "2026-12-10T21:30:00+00:00",
-      "venue": "Pinguim Café",
+      "venue": "Coliseu Porto Ageas",
       "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109814/cartaz.jpg?rev=20261209153707",
+      "ticketUrl": "https://www.ticketline.pt/evento/circo-coliseu-porto-ageas-2026-109814",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-c2597e847d29",
+      "title": "Natal Serrano 2026",
+      "dateTime": "2026-12-10T21:30:00+00:00",
+      "venue": "Mercado Municipal De Pampilhosa Da Serra",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110301/cartaz.jpg?rev=20261209153707",
+      "ticketUrl": "https://www.ticketline.pt/evento/natal-serrano-2026-110301",
       "source": "Ticketline",
       "featured": false
     },
@@ -285,6 +164,17 @@
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-e61e59ef4d12",
+      "title": "Stand Up Comedy | Pinguim Café - Porto Comedy Room",
+      "dateTime": "2026-12-10T21:30:00+00:00",
+      "venue": "Pinguim Café",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/e1b130e2ebe1c63c2b2ade1916cb90db-md.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890143/stand-up-comedy-pinguim-cafe-porto-comedy-room",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -304,7 +194,7 @@
       "dateTime": "2026-12-11T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197799584%2F91633744369%2F1%2Foriginal.20261111-211148?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0ff98acb17d505852bfde24c7899e7ed",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197799584%2F91633744369%2F1%2Foriginal.20261111-211148?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7862d71840d80cc987b6cab9ff998f20",
       "ticketUrl": "https://www.eventbrite.com/e/expats-anonymous-comedy-night-about-life-abroad-in-english-tickets-2004734924124",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -318,6 +208,17 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1820917-d91bb603ff6651ce610828cd22f4f02a.jpg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1820917/superstar",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "eventbrite lisboa-6e15aa285644",
+      "title": "Bone Free Comedy - Stand Up Comedy in English in Caparica",
+      "dateTime": "2026-12-11T00:00:00+00:00",
+      "venue": "Bone Free",
+      "district": "Setúbal",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198942352%2F224174780255%2F1%2Foriginal.20261130-205802?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C37%2C1200%2C600&s=1d0109aea8d65647fb4d1f098d1d38c3",
+      "ticketUrl": "https://www.eventbrite.com/e/bilhetes-bone-free-comedy-stand-up-comedy-in-english-in-caparica-2005658497557",
+      "source": "Eventbrite Lisboa",
       "featured": false
     },
     {
@@ -409,12 +310,12 @@
       "featured": false
     },
     {
-      "id": "viral agenda comédia-23c935c69f1c",
-      "title": "Stand Up Comedy | Dehouse Trindade - Porto Comedy Room",
+      "id": "agenda cultural porto-f28439cc9637",
+      "title": "Stand Up Comedy | Dehouse Trindade &#8211; Porto Comedy Room",
       "dateTime": "2026-12-11T21:30:00+00:00",
       "venue": "DeHouse Trindade",
       "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/c253ff9b33584774449a0083ad7f47ee-md.jpg",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1-3.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-109942",
       "source": "Ticketline",
       "featured": false
@@ -453,14 +354,14 @@
       "featured": false
     },
     {
-      "id": "agenda cultural porto-f28439cc9637",
-      "title": "Stand Up Comedy | Dehouse Trindade &#8211; Porto Comedy Room",
+      "id": "viral agenda comédia-23c935c69f1c",
+      "title": "Stand Up Comedy | Dehouse Trindade - Porto Comedy Room",
       "dateTime": "2026-12-11T21:30:00+00:00",
       "venue": "DeHouse Trindade",
       "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1-3.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-109942",
-      "source": "Ticketline",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/c253ff9b33584774449a0083ad7f47ee-md.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890150/stand-up-comedy-dehouse-trindade-porto-comedy-room",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -475,14 +376,14 @@
       "featured": false
     },
     {
-      "id": "eventbrite porto-0246ff529608",
+      "id": "eventbrite-ba5ba3fd89bd",
       "title": "1 Irishman in Porto | A stand-up comedy show in English | 9PM",
       "dateTime": "2026-12-12T00:00:00+00:00",
       "venue": "Auditório CCOP",
       "district": "Porto",
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197689934%2F2439741819401%2F1%2Foriginal.20261110-155845?w=400&auto=format%2Ccompress&q=75&sharp=10&s=166566d426374faef19476f3c6e6fc9f",
       "ticketUrl": "https://www.eventbrite.co.uk/e/1-irishman-in-porto-a-stand-up-comedy-show-in-english-9pm-tickets-1980098330409",
-      "source": "Eventbrite Porto",
+      "source": "Eventbrite",
       "featured": false
     },
     {
@@ -513,7 +414,7 @@
       "dateTime": "2026-12-12T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185615444%2F205370047150%2F1%2Foriginal.20260528-140857?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7957df750bce2e107a3b4aa8fd416e3d",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185615444%2F205370047150%2F1%2Foriginal.20260528-140857?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=56b0d06748ab6192da700ca9530d693b",
       "ticketUrl": "https://www.eventbrite.com/e/life-in-lisboa-english-standup-comedy-tickets-2004320131468",
       "source": "Eventbrite Portugal",
       "featured": false
@@ -538,6 +439,17 @@
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/Horizontal-2026-12-09T163137.226.png",
       "ticketUrl": "https://agendaculturalporto.org/eventos/podcast-falar-para-nao-estar-calado-3/",
       "source": "Agenda Cultural Porto",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-b8c558e8ee51",
+      "title": "PODCAST \"FALAR PARA NÃO ESTAR CALADO\"",
+      "dateTime": "2026-12-12T15:00:00+00:00",
+      "venue": "Fnac Mar Shopping Matosinhos",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/4956e361a1f4d4e566899c73ee9ccd6c-md.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1897868/podcast-falar-para-nao-estar-calado",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -593,6 +505,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164118.png?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190727-girls_night_out-lisboa_comedy_club/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-9d529e5c9b0d",
+      "title": "Noite de Stand-Up Comedy",
+      "dateTime": "2026-12-12T21:00:00+00:00",
+      "venue": "Story Owl, Torres Vedras",
+      "district": "Lisboa",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/25a1c7a76e22ba7a49637070c158161c-md.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1897849/noite-de-stand-up-comedy",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -821,9 +744,20 @@
       "dateTime": "2026-12-17T00:00:00+00:00",
       "venue": "Maria Pistolas",
       "district": "Porto",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196866481%2F816374214233%2F1%2Foriginal.20261029-162702?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c82ebb0b72dc18c49b0659be5ad8b7ad",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196866481%2F816374214233%2F1%2Foriginal.20261029-162702?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=39f074f98d2f54e18be9283db6580823",
       "ticketUrl": "https://www.eventbrite.pt/e/english-stand-up-comedy-open-mic-porto-tickets-2004079998223",
       "source": "Eventbrite Porto",
+      "featured": false
+    },
+    {
+      "id": "eventbrite portugal-fdefba45cb19",
+      "title": "Bad Advice - interactive standup comedy in English!",
+      "dateTime": "2026-12-17T00:00:00+00:00",
+      "venue": "Xafarix",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188437942%2F69073713913%2F1%2Foriginal.20260708-083259?w=400&auto=format%2Ccompress&q=75&sharp=10&s=f6e94f816e69d38eca89ce97f01b6fbf",
+      "ticketUrl": "https://www.eventbrite.com/e/bad-advice-interactive-standup-comedy-in-english-tickets-2006054641434",
+      "source": "Eventbrite Portugal",
       "featured": false
     },
     {
@@ -893,6 +827,17 @@
       "featured": false
     },
     {
+      "id": "eventbrite lisboa-127514e3d777",
+      "title": "Double Trouble: A Split Comedy Show with Kat Nip & Francesco Kirchhoff",
+      "dateTime": "2026-12-18T00:00:00+00:00",
+      "venue": "Republic of Comedy",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199252866%2F69073713913%2F1%2Foriginal.20261205-170216?w=400&auto=format%2Ccompress&q=75&sharp=10&s=94415c5e63f6a17d989c90e011583f5c",
+      "ticketUrl": "https://www.eventbrite.com/e/double-trouble-a-split-comedy-show-with-kat-nip-francesco-kirchhoff-tickets-2006005738163",
+      "source": "Eventbrite Lisboa",
+      "featured": false
+    },
+    {
       "id": "meetup lisboa-9805f8d08551",
       "title": "Double Trouble: A Split Comedy Show with Kat Nip & Francesco Kirchhoff",
       "dateTime": "2026-12-18T19:00:00+00:00",
@@ -945,6 +890,17 @@
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/cartaz-4-1.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/portatil-108162",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "eventbrite lisboa-990ae22ef881",
+      "title": "Sério Kelly? LIVE CHRISTMAS SPECIAL",
+      "dateTime": "2026-12-19T00:00:00+00:00",
+      "venue": "Instituto Adonai Portugal",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199095691%2F1339902578213%2F1%2Foriginal.20261202-222931?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2cc72d514c9a9e60f99fa76fb53dc2cc",
+      "ticketUrl": "https://www.eventbrite.pt/e/serio-kelly-live-christmas-special-tickets-2005822513132",
+      "source": "Eventbrite Lisboa",
       "featured": false
     },
     {
@@ -1113,6 +1069,50 @@
       "featured": false
     },
     {
+      "id": "meetup porto-d2963aedf571",
+      "title": "English Open Mic",
+      "dateTime": "2026-12-27T21:00:00+00:00",
+      "venue": "Pinguim Café - Bar/Pub",
+      "district": "Porto",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-2-square.webp",
+      "ticketUrl": "https://www.meetup.com/a-lemonade-stand-up-comedy/events/317672430/",
+      "source": "Meetup Porto",
+      "featured": false
+    },
+    {
+      "id": "eventbrite-6cb5894b8152",
+      "title": "Open Mic - English Comedy",
+      "dateTime": "2026-12-30T00:00:00+00:00",
+      "venue": "A Fábrica da Picaria - Cervejaria Artesanal",
+      "district": "Porto",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199061748%2F541466589697%2F1%2Foriginal.20261202-142820?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0667003f35d485cc0a6953cd421d8634",
+      "ticketUrl": "https://www.eventbrite.co.uk/e/open-mic-english-comedy-tickets-2005784919689",
+      "source": "Eventbrite",
+      "featured": false
+    },
+    {
+      "id": "eventbrite porto-d5862aa36b07",
+      "title": "ENGLISH STAND UP COMEDY OPEN MIC @Aveiro",
+      "dateTime": "2027-01-06T00:00:00+00:00",
+      "venue": "Insónia",
+      "district": "Aveiro",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199011635%2F816374214233%2F1%2Foriginal.20261201-195329?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C3760%2C1880&s=b8c0626d3c81df5cafedbb100a65c273",
+      "ticketUrl": "https://www.eventbrite.pt/e/english-stand-up-comedy-open-mic-aveiro-tickets-2004079101541",
+      "source": "Eventbrite Porto",
+      "featured": false
+    },
+    {
+      "id": "eventbrite-eeee72037882",
+      "title": "Cheek Comedy: Candleit Comedy, Drinks, & New Friends in Graça (in English)",
+      "dateTime": "2027-01-07T00:00:00+00:00",
+      "venue": "Má Lingua",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193758198%2F187809150375%2F1%2Foriginal.20260917-153901?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=efa0bce250c71377a0a6308fc3edc476",
+      "ticketUrl": "https://www.eventbrite.com/e/bilhetes-cheek-comedy-candleit-comedy-drinks-new-friends-in-graca-in-english-2005965684361",
+      "source": "Eventbrite",
+      "featured": false
+    },
+    {
       "id": "bol-6b90e33f184d",
       "title": "Um Serão com Pedro Tochas",
       "dateTime": "2027-01-08T21:00:00+00:00",
@@ -1121,6 +1121,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162928.jpg?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189395-um_serao_com_pedro_tochas-teatro_do_bolhao/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "eventbrite lisboa-28055300e697",
+      "title": "Dating is a Joke!: A Comedy Singles Event (In English)",
+      "dateTime": "2027-01-09T00:00:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185358651%2F187809150375%2F1%2Foriginal.20260525-121145?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6ab82d4e83f294c889ac8a9927597084",
+      "ticketUrl": "https://www.eventbrite.com/e/dating-is-a-joke-a-comedy-singles-event-in-english-tickets-2005632785652",
+      "source": "Eventbrite Lisboa",
       "featured": false
     },
     {
@@ -1168,6 +1179,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-e443170a2694",
+      "title": "Primeiro Set | Rodrigo Correia (Sessão Extra)",
+      "dateTime": "2027-01-16T19:00:00+00:00",
+      "venue": "Hotel Roma - Auditório",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110075/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/primeiro-set-rodrigo-correia-110075#sessao-1900",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "bol-85bc2545c56f",
       "title": "PEDRO TEIXEIRA DA MOTA | &#34;AMANHÃ NÃO ESTÁ CERTO&#34;",
       "dateTime": "2027-01-16T21:30:00+00:00",
@@ -1190,6 +1212,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-ec505c8108eb",
+      "title": "Primeiro Set | Rodrigo Correia",
+      "dateTime": "2027-01-16T21:30:00+00:00",
+      "venue": "Hotel Roma - Auditório",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110075/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/primeiro-set-rodrigo-correia-110075",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "bol-23e100ebae91",
       "title": "ALVERCA | HUGO SOUSA: AQUI ENTRE NÓS",
       "dateTime": "2027-01-17T19:00:00+00:00",
@@ -1198,6 +1231,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163488.jpg?v=1",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190050-alverca_hugo_sousa_aqui_entre_nos-sf_recreio_alverquese/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "eventbrite porto-75c309acb6da",
+      "title": "Decolonized: Porto - StandUp Comedy in English",
+      "dateTime": "2027-01-22T00:00:00+00:00",
+      "venue": "Nope Pelmeni and Dumplings Bar | Cocktails, Craft Beer, Natural Wines, Chess and Board games",
+      "district": "Porto",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199017622%2F224174780255%2F1%2Foriginal.20261201-211134?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C75%2C2400%2C1200&s=8130a6e2bbcdd596693fff401207908a",
+      "ticketUrl": "https://www.eventbrite.com/e/decolonized-porto-standup-comedy-in-english-tickets-2005725652419",
+      "source": "Eventbrite Porto",
       "featured": false
     },
     {
@@ -1239,7 +1283,7 @@
       "dateTime": "2027-01-23T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196178975%2F205370047150%2F1%2Foriginal.20261020-115443?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.509&fp-y=0.528&s=67c7707cfd8b600dfca6c60749d5c9a0",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196178975%2F205370047150%2F1%2Foriginal.20261020-115443?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.509&fp-y=0.528&s=eff06c114fb06fbabf9b29c07dc416d1",
       "ticketUrl": "https://www.eventbrite.com/e/mehdi-walker-algerian-sauce-a-standup-hour-in-english-tickets-2003656776355",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -1305,7 +1349,7 @@
       "dateTime": "2027-01-29T00:00:00+00:00",
       "venue": "Gatsby Cocktailaria",
       "district": "Setúbal",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198783928%2F224174780255%2F1%2Foriginal.20261127-131826?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ecf0b344fc9ddaf9cc184a2611aed0db",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198783928%2F224174780255%2F1%2Foriginal.20261127-131826?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=92f10d696fd2b77a05565539dfdca472",
       "ticketUrl": "https://www.eventbrite.com/e/aimas-most-wanted-a-stand-up-comedy-show-in-english-tickets-2005534120542",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -1399,6 +1443,39 @@
       "featured": false
     },
     {
+      "id": "eventbrite-4c04a034b02a",
+      "title": "the biggest Problem in the world  • Victor Patrascan in Porto",
+      "dateTime": "2027-02-12T00:00:00+00:00",
+      "venue": "Auditório Francisco de Assis",
+      "district": "Porto",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196358301%2F124277772125%2F1%2Foriginal.20261022-124750?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f63639226c2a6b960866d5ac735e1de6",
+      "ticketUrl": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-porto-tickets-2004484778933",
+      "source": "Eventbrite",
+      "featured": false
+    },
+    {
+      "id": "eventbrite porto-52ebb1d3d7a8",
+      "title": "AIMA'S MOST WANTED: PORTO - A Stand Up Comedy Show in English",
+      "dateTime": "2027-02-12T00:00:00+00:00",
+      "venue": "Nope Pelmeni and Dumplings Bar | Cocktails, Craft Beer, Natural Wines, Chess and Board games",
+      "district": "Porto",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199284981%2F224174780255%2F1%2Foriginal.20261206-155126?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6cbab262883ab2f9632d5f5cb397db4c",
+      "ticketUrl": "https://www.eventbrite.com/e/aimas-most-wanted-porto-a-stand-up-comedy-show-in-english-tickets-2006024734983",
+      "source": "Eventbrite Porto",
+      "featured": false
+    },
+    {
+      "id": "eventbrite lisboa-3164599b4f09",
+      "title": "the biggest Problem in the world  • Victor Patrascan in Lisbon",
+      "dateTime": "2027-02-13T00:00:00+00:00",
+      "venue": "Grande Auditório - ISCTE-IUL",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196358263%2F124277772125%2F1%2Foriginal.20261022-124700?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df081048519fe70b59d6ea44f1f6eb5a",
+      "ticketUrl": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-lisbon-tickets-2005149492108",
+      "source": "Eventbrite Lisboa",
+      "featured": false
+    },
+    {
       "id": "bol-b2bd295fbaad",
       "title": "Pedro Correia | Pode ser que deia - 3.ª sessão",
       "dateTime": "2027-02-13T21:00:00+00:00",
@@ -1465,28 +1542,6 @@
       "featured": false
     },
     {
-      "id": "eventbrite porto-0c26d7619557",
-      "title": "the biggest Problem in the world  • Victor Patrascan in Porto",
-      "dateTime": "2027-02-15T00:00:00+00:00",
-      "venue": "Auditório CCOP",
-      "district": "Porto",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196358301%2F124277772125%2F1%2Foriginal.20261022-124750?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c5fc3a110efbf38324887241eb13f657",
-      "ticketUrl": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-porto-tickets-2004484778933",
-      "source": "Eventbrite Porto",
-      "featured": false
-    },
-    {
-      "id": "eventbrite lisboa-aa8032492297",
-      "title": "the biggest Problem in the world  • Victor Patrascan in Lisbon",
-      "dateTime": "2027-02-16T00:00:00+00:00",
-      "venue": "Grande Auditório - ISCTE-IUL",
-      "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196358263%2F124277772125%2F1%2Foriginal.20261022-124700?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6429ef5513baf6271c46fb95b0236a86",
-      "ticketUrl": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-lisbon-tickets-2005149492108",
-      "source": "Eventbrite Lisboa",
-      "featured": false
-    },
-    {
       "id": "bol-a5c5cbce639c",
       "title": "Gianmarco Soresi – The Misery Loves Tour",
       "dateTime": "2027-02-17T21:30:00+00:00",
@@ -1504,8 +1559,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1537,8 +1592,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
