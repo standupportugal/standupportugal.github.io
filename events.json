@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:59:22.936423+00:00",
+  "updatedAt": "2026-12-11T13:15:58.216303+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -90,6 +90,17 @@
       "featured": false
     },
     {
+      "id": "bol-f805ef12d37f",
+      "title": "Hugo Rosa & Friends",
+      "dateTime": "2026-12-11T21:00:00+00:00",
+      "venue": "Lisboa Comedy Club",
+      "district": "Lisboa",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164119.png?v=2",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190730-hugo_rosa_friends-lisboa_comedy_club/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "meetup lisboa-36e54d773d90",
       "title": "Stand-up Comedy in English @ Costa da Caparica (Bone Free)",
       "dateTime": "2026-12-11T21:00:00+00:00",
@@ -109,17 +120,6 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/8d2c2b5ea8b8d8c069e4091e4ab05112-md.png",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1893943/noites-do-baralho",
       "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "bol-f805ef12d37f",
-      "title": "Hugo Rosa & Friends",
-      "dateTime": "2026-12-11T21:00:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164119.png?v=2",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190730-hugo_rosa_friends-lisboa_comedy_club/",
-      "source": "BOL",
       "featured": false
     },
     {
@@ -146,7 +146,7 @@
     },
     {
       "id": "agenda cultural porto-f28439cc9637",
-      "title": "Stand Up Comedy | Dehouse Trindade &#8211; Porto Comedy Room",
+      "title": "Stand Up Comedy | Dehouse Trindade – Porto Comedy Room",
       "dateTime": "2026-12-11T21:30:00+00:00",
       "venue": "DeHouse Trindade",
       "district": "Porto",
@@ -185,17 +185,6 @@
       "district": "Braga",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1884213-5fa68b224c02e60c5a06e0d76a06ca47.jpeg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1884213/arte",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-23c935c69f1c",
-      "title": "Stand Up Comedy | Dehouse Trindade - Porto Comedy Room",
-      "dateTime": "2026-12-11T21:30:00+00:00",
-      "venue": "DeHouse Trindade",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/c253ff9b33584774449a0083ad7f47ee-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890150/stand-up-comedy-dehouse-trindade-porto-comedy-room",
       "source": "Viral Agenda Comédia",
       "featured": false
     },
@@ -244,47 +233,14 @@
       "featured": false
     },
     {
-      "id": "eventbrite portugal-77987a2714e5",
-      "title": "Life in Lisboa - English Standup Comedy",
-      "dateTime": "2026-12-12T00:00:00+00:00",
-      "venue": "Selva Comedy Cafe",
-      "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185615444%2F205370047150%2F1%2Foriginal.20260528-140857?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=56b0d06748ab6192da700ca9530d693b",
-      "ticketUrl": "https://www.eventbrite.com/e/life-in-lisboa-english-standup-comedy-tickets-2004320131468",
-      "source": "Eventbrite Portugal",
-      "featured": false
-    },
-    {
-      "id": "eventbrite porto-7765ff9f40bd",
-      "title": "1 Irishman in Porto | A stand-up comedy show in English | 7PM",
-      "dateTime": "2026-12-12T00:00:00+00:00",
-      "venue": "Auditório CCOP",
-      "district": "Porto",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197689921%2F2439741819401%2F1%2Foriginal.20261110-155837?w=400&auto=format%2Ccompress&q=75&sharp=10&s=4cf5ead18cc846f6cb472aaa86513116",
-      "ticketUrl": "https://www.eventbrite.co.uk/e/1-irishman-in-porto-a-stand-up-comedy-show-in-english-7pm-tickets-2003706758854",
-      "source": "Eventbrite Porto",
-      "featured": false
-    },
-    {
       "id": "agenda cultural porto-7825982e28c9",
-      "title": "PODCAST &#8220;FALAR PARA NÃO ESTAR CALADO&#8221;",
+      "title": "PODCAST “FALAR PARA NÃO ESTAR CALADO”",
       "dateTime": "2026-12-12T15:00:00+00:00",
       "venue": "Fnac Mar Shopping",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/Horizontal-2026-12-09T163137.226.png",
       "ticketUrl": "https://agendaculturalporto.org/eventos/podcast-falar-para-nao-estar-calado-3/",
       "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-b8c558e8ee51",
-      "title": "PODCAST \"FALAR PARA NÃO ESTAR CALADO\"",
-      "dateTime": "2026-12-12T15:00:00+00:00",
-      "venue": "Fnac Mar Shopping Matosinhos",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/4956e361a1f4d4e566899c73ee9ccd6c-md.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1897868/podcast-falar-para-nao-estar-calado",
-      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -321,17 +277,6 @@
       "featured": false
     },
     {
-      "id": "agenda cultural porto-73161adf53d9",
-      "title": "1 Irishman in Porto: Reece Kidd apresenta stand-up comedy em inglês no Auditório do CCOP",
-      "dateTime": "2026-12-12T21:00:00+00:00",
-      "venue": "CCOP -Círculo Católico dos Operários do Porto",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/06/y08ru9khqhg2cqlhzw57.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/1-irishman-in-porto-reece-kidd-apresenta-stand-up-comedy-em-ingles-no-auditorio-do-ccop/",
-      "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
       "id": "bol-1b82d04eef77",
       "title": "Girls Night Out",
       "dateTime": "2026-12-12T21:00:00+00:00",
@@ -340,6 +285,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164118.png?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190727-girls_night_out-lisboa_comedy_club/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-73161adf53d9",
+      "title": "1 Irishman in Porto: Reece Kidd apresenta stand-up comedy em inglês no Auditório do CCOP",
+      "dateTime": "2026-12-12T21:00:00+00:00",
+      "venue": "CCOP -Círculo Católico dos Operários do Porto",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/06/y08ru9khqhg2cqlhzw57.jpg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/1-irishman-in-porto-reece-kidd-apresenta-stand-up-comedy-em-ingles-no-auditorio-do-ccop/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -366,12 +322,23 @@
     },
     {
       "id": "agenda cultural porto-99a97e2bd546",
-      "title": "Gilmário Vemba regressa ao Porto com o stand-up &#8220;3.º Round&#8221;",
+      "title": "Gilmário Vemba regressa ao Porto com o stand-up “3.º Round”",
       "dateTime": "2026-12-12T21:30:00+00:00",
       "venue": "Teatro Sá da Bandeira",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/10/cartaz-3-round.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/gilmario-vemba-3-round-99363",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-10486322d54c",
+      "title": "Stand Up Comedy | Hard Rock Café - Porto Comedy Room",
+      "dateTime": "2026-12-12T21:30:00+00:00",
+      "venue": "Hard Rock Cafe Porto",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/d665cac740cf0025404d26657208e0b6-md.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/noites-de-comedia-90587",
       "source": "Ticketline",
       "featured": false
     },
@@ -420,28 +387,6 @@
       "featured": false
     },
     {
-      "id": "viral agenda comédia-10486322d54c",
-      "title": "Stand Up Comedy | Hard Rock Café - Porto Comedy Room",
-      "dateTime": "2026-12-12T21:30:00+00:00",
-      "venue": "Hard Rock Cafe Porto",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/d665cac740cf0025404d26657208e0b6-md.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/noites-de-comedia-90587",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-7063bed46097",
-      "title": "MORRERAM TODOS! | Stand-Up",
-      "dateTime": "2026-12-12T21:30:00+00:00",
-      "venue": "Centro Cultural Malaposta",
-      "district": "Lisboa",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1892707-55dadaabb8b8bdfb6ff5f465ac3324e5.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1892707/morreram-todos-stand-up",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
       "id": "eventbrite lisboa-d1ec40736908",
       "title": "Lisbon's Up and Coming Comics - New Jokes and Fun Prizes - English Comedy",
       "dateTime": "2026-12-13T00:00:00+00:00",
@@ -470,8 +415,8 @@
       "venue": "Garagem da Vizinha",
       "district": "Lisboa",
       "imageUrl": "https://cdn.viralagenda.com/images/events/85b60c4b4e8c2f01c234e420bc8f2f44-md.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1893464/episodio-32-da-matine-de-stand-up",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.ticketline.pt/evento/matine-110254",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -577,22 +522,11 @@
       "id": "agenda cultural porto-bdb317f3f130",
       "title": "Rotina – Comedy Sessions no CastleRock",
       "dateTime": "2026-12-15T22:00:00+00:00",
-      "venue": "CastleRock Pub &amp; Hotel",
+      "venue": "CastleRock Pub & Hotel",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/comedy-sessions.jpg",
       "ticketUrl": "https://agendaculturalporto.org/eventos/rotina-comedy-sessions-no-castlerock/",
       "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
-      "id": "lisboa comedy club-7342e2fffb69",
-      "title": "Noite de Stand-Up Comedy",
-      "dateTime": "2026-12-16T19:30:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-16-1930",
-      "source": "Lisboa Comedy Club",
       "featured": false
     },
     {
@@ -604,6 +538,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162782.jpg?v=1",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189207-palmela_hugo_sousa_aqui_entre_nos-sf_humanitaria/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "lisboa comedy club-7342e2fffb69",
+      "title": "Noite de Stand-Up Comedy",
+      "dateTime": "2026-12-16T19:30:00+00:00",
+      "venue": "Lisboa Comedy Club",
+      "district": "Lisboa",
+      "imageUrl": "",
+      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-16-1930",
+      "source": "Lisboa Comedy Club",
       "featured": false
     },
     {
@@ -673,17 +618,6 @@
       "featured": false
     },
     {
-      "id": "meetup porto-a733e45cf895",
-      "title": "ENGLISH STAND UP COMEDY OPEN MIC @Porto",
-      "dateTime": "2026-12-17T21:00:00+00:00",
-      "venue": "Maria Pistolas",
-      "district": "Porto",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-2-square.webp",
-      "ticketUrl": "https://www.meetup.com/porto-expat-meetup/events/317097937/",
-      "source": "Meetup Porto",
-      "featured": false
-    },
-    {
       "id": "agenda cultural porto-19910981b2ac",
       "title": "English Stand-Up Comedy Open Mic no Porto: noite de humor em inglês no Maria Pistolas",
       "dateTime": "2026-12-17T21:00:00+00:00",
@@ -696,7 +630,7 @@
     },
     {
       "id": "agenda cultural porto-27f39cfd7a13",
-      "title": "Stand Up Comedy | Pinguim Café &#8211; Porto Comedy Room",
+      "title": "Stand Up Comedy | Pinguim Café – Porto Comedy Room",
       "dateTime": "2026-12-17T21:30:00+00:00",
       "venue": "Pinguim Café",
       "district": "Porto",
@@ -751,7 +685,7 @@
     },
     {
       "id": "agenda cultural porto-dd9431fc0dde",
-      "title": "Ana Garcia Martins leva &#8220;Insuficiente&#8221; ao Porto em duas novas sessões",
+      "title": "Ana Garcia Martins leva “Insuficiente” ao Porto em duas novas sessões",
       "dateTime": "2026-12-18T21:00:00+00:00",
       "venue": "Teatro Sá da Bandeira",
       "district": "Porto",
@@ -860,17 +794,6 @@
       "featured": false
     },
     {
-      "id": "agenda cultural porto-cb2672bd503b",
-      "title": "Chiado Comedy Club encerra o ano com Humor Negro em dezembro",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Teatro Sá da Bandeira",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/06/Chiado-Comedy-Club.webp",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/chiado-comedy-club-encerra-o-ano-com-humor-negro-em-dezembro/",
-      "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
       "id": "lisboa comedy club-f41a60089444",
       "title": "Noite de Stand-Up Comedy (2.ª Sessão)",
       "dateTime": "2026-12-19T21:30:00+00:00",
@@ -883,7 +806,7 @@
     },
     {
       "id": "bol-d9bc83bcb900",
-      "title": "&#34;TERAPIA&#34; com MARCELO SERRADO",
+      "title": "\"TERAPIA\" com MARCELO SERRADO",
       "dateTime": "2026-12-21T21:00:00+00:00",
       "venue": "Cinema São Jorge .",
       "district": "Lisboa",
@@ -915,6 +838,17 @@
       "featured": false
     },
     {
+      "id": "agenda cultural porto-8114d4a86f24",
+      "title": "Comedy Sessions no CastleRock",
+      "dateTime": "2026-12-22T22:00:00+00:00",
+      "venue": "CastleRock Pub & Hotel",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/comedy-sessions-1.jpg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/comedy-sessions-no-castlerock-2/",
+      "source": "Agenda Cultural Porto",
+      "featured": false
+    },
+    {
       "id": "castlerock pub-fd543ae1f528",
       "title": "Comedy Sessions — Noite de Comédia",
       "dateTime": "2026-12-22T22:00:00+00:00",
@@ -923,17 +857,6 @@
       "imageUrl": "",
       "ticketUrl": "https://castlerockpub.com/agenda?sessao=2026-12-22-2200",
       "source": "CastleRock Pub",
-      "featured": false
-    },
-    {
-      "id": "agenda cultural porto-8114d4a86f24",
-      "title": "Comedy Sessions no CastleRock",
-      "dateTime": "2026-12-22T22:00:00+00:00",
-      "venue": "CastleRock Pub &amp; Hotel",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/comedy-sessions-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/comedy-sessions-no-castlerock-2/",
-      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1092,7 +1015,7 @@
     },
     {
       "id": "bol-85bc2545c56f",
-      "title": "PEDRO TEIXEIRA DA MOTA | &#34;AMANHÃ NÃO ESTÁ CERTO&#34;",
+      "title": "PEDRO TEIXEIRA DA MOTA | \"AMANHÃ NÃO ESTÁ CERTO\"",
       "dateTime": "2027-01-16T21:30:00+00:00",
       "venue": "Teatro Municipal de Ourém",
       "district": "Santarém",
@@ -1311,17 +1234,6 @@
       "featured": false
     },
     {
-      "id": "agenda cultural porto-c7d236c1f26d",
-      "title": "Quim Roscas &#038; Zeca Estacionâncio regressam ao Coliseu do Porto",
-      "dateTime": "2027-02-06T21:30:00+00:00",
-      "venue": "Coliseu do Porto Ageas",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/quim-roscas-e-zeca-estacionancio-topo5412bbfb_destaque_2col.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/quim-roscas-zeca-estacionancio-regressam-ao-coliseu-do-porto/",
-      "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
       "id": "bol-321f11fa97f1",
       "title": "Raphael Ghanem | O Rugido do Leão | Stand Up Comedy",
       "dateTime": "2027-02-11T18:30:00+00:00",
@@ -1449,8 +1361,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1482,8 +1394,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1774,7 +1686,7 @@
     },
     {
       "id": "agenda cultural porto-77066566e8db",
-      "title": "Tempo de Espera &#8211; Carlos Vidal",
+      "title": "Tempo de Espera – Carlos Vidal",
       "dateTime": "2027-04-24T22:00:00+01:00",
       "venue": "Teatro Sá da Bandeira",
       "district": "Porto",
@@ -1857,17 +1769,6 @@
       "district": "Porto",
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162090.jpg?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/188430-exame_nacional_manuel_cardoso-coliseu_porto_ageas/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "agenda cultural porto-314c1e971ebb",
-      "title": "Manuel Cardoso estreia Exame Nacional no Coliseu Porto Ageas",
-      "dateTime": "2027-06-05T22:30:00+01:00",
-      "venue": "Coliseu do Porto Ageas",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/Manuel-Cardoso-estreia-Exame-Nacional-no-Coliseu-Porto-Ageas.jpg",
-      "ticketUrl": "https://mycasa.bol.pt/Comprar/Bilhetes/188430-exame_nacional-coliseu_porto_ageas/",
       "source": "BOL",
       "featured": false
     },
