@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:25:13.333366+00:00",
+  "updatedAt": "2026-12-12T21:46:42.827615+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -33,28 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "agenda cultural porto-7825982e28c9",
-      "title": "PODCAST “FALAR PARA NÃO ESTAR CALADO”",
-      "dateTime": "2026-12-12T15:00:00+00:00",
-      "venue": "Fnac Mar Shopping",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/Horizontal-2026-12-09T163137.226.png",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/podcast-falar-para-nao-estar-calado-3/",
-      "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
-      "id": "lisboa comedy club-1358c0bd4360",
-      "title": "Noite de Stand-Up Comedy (1.ª Sessão)",
-      "dateTime": "2026-12-12T19:00:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-12-1900",
-      "source": "Lisboa Comedy Club",
-      "featured": false
     },
     {
       "id": "meetup lisboa-82275c411658",
@@ -164,17 +142,6 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107490/cartaz.jpg?rev=20261211191901",
       "ticketUrl": "https://www.ticketline.pt/evento/pedro-teixeira-da-mota-amanha-nao-esta-cer-107490",
       "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "bol-63554a8ae495",
-      "title": "Morreram Todos!",
-      "dateTime": "2026-12-12T21:30:00+00:00",
-      "venue": "Centro Cultural Malaposta",
-      "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz160628.jpg?v=4",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/186784-morreram_todos-centro_cultural_malaposta/",
-      "source": "BOL",
       "featured": false
     },
     {
@@ -299,6 +266,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-7063bed46097",
+      "title": "MORRERAM TODOS! | Stand-Up",
+      "dateTime": "2026-12-12T21:30:00+00:00",
+      "venue": "Centro Cultural Malaposta",
+      "district": "Lisboa",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1892707-55dadaabb8b8bdfb6ff5f465ac3324e5.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1892707/morreram-todos-stand-up",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "eventbrite lisboa-d1ec40736908",
       "title": "Lisbon's Up and Coming Comics - New Jokes and Fun Prizes - English Comedy",
       "dateTime": "2026-12-13T00:00:00+00:00",
@@ -327,8 +305,8 @@
       "venue": "Garagem da Vizinha",
       "district": "Lisboa",
       "imageUrl": "https://cdn.viralagenda.com/images/events/85b60c4b4e8c2f01c234e420bc8f2f44-md.png",
-      "ticketUrl": "https://www.ticketline.pt/evento/matine-110254",
-      "source": "Ticketline",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1893464/episodio-32-da-matine-de-stand-up",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -695,6 +673,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-0c65b3abf3b9",
+      "title": "En Passant",
+      "dateTime": "2026-12-17T21:30:00+00:00",
+      "venue": "Filarmónica de Chãs",
+      "district": "Leiria",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/790f0421ffea0a4a49d0a9f4b5633a0b-md.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/en-passant-carlos-contente-108478",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "viral agenda comédia-4f2abe07370a",
       "title": "Dário Guerreiro - Primogénito",
       "dateTime": "2026-12-17T21:30:00+00:00",
@@ -702,17 +691,6 @@
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1830593-48b117afd86d1ca5cec92e7cd4135315.png",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1830593/dario-guerreiro-primogenito",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-0c65b3abf3b9",
-      "title": "En Passant",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "Filarmónica de Chãs",
-      "district": "Leiria",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/790f0421ffea0a4a49d0a9f4b5633a0b-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1884345/en-passant",
       "source": "Viral Agenda Comédia",
       "featured": false
     },
@@ -893,6 +871,17 @@
       "featured": false
     },
     {
+      "id": "bol-c390b9d38998",
+      "title": "Morreram Todos!",
+      "dateTime": "2026-12-19T21:30:00+00:00",
+      "venue": "Centro Cultural Malaposta",
+      "district": "Lisboa",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz160628.jpg?v=4",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/186784-morreram_todos-centro_cultural_malaposta/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "bol-05cc6ed73b86",
       "title": "Marcelo Serrado | Terapia",
       "dateTime": "2026-12-19T21:30:00+00:00",
@@ -964,7 +953,7 @@
       "dateTime": "2026-12-21T21:00:00+00:00",
       "venue": "Cinema São Jorge .",
       "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz158410.jpg?v=3",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz158410.jpg?v=4",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/184304-terapia_com_marcelo_serrado-cinema_sao_jorge/",
       "source": "BOL",
       "featured": false
@@ -1220,6 +1209,17 @@
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185358651%2F187809150375%2F1%2Foriginal.20260525-121145?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=434278b08f0eba1742ffc312f4dddaf3",
       "ticketUrl": "https://www.eventbrite.com/e/dating-is-a-joke-a-comedy-singles-event-in-english-tickets-2005632785652",
       "source": "Eventbrite Lisboa",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-319cc4c1e2a8",
+      "title": "Dating is a Joke!: A Comedy + Singles Event",
+      "dateTime": "2027-01-09T20:30:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317642874/",
+      "source": "Meetup Lisboa",
       "featured": false
     },
     {
@@ -1834,8 +1834,8 @@
       "venue": "Fórum da Maia",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/Cartaz-Comedia-scaled.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/rocha-n-roll-no-forum-da-maia/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/rocha-n-roll-de-fernando-rocha-110717",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1944,8 +1944,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1988,8 +1988,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -2154,6 +2154,17 @@
       "district": "Viseu",
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164284.png?v=1",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190932-viseu_mario_falcao_diferenciado-auditorio_mirita_casimiro/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "bol-9db4f3a7e9df",
+      "title": "Não se fala mais nisso | Joana Caldeira",
+      "dateTime": "2027-03-06T21:00:00+00:00",
+      "venue": "Lisboa Comedy Club",
+      "district": "Lisboa",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164427.png?v=2",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191093-nao_se_fala_mais_nisso_joana_caldeira-lisboa_comedy_club/",
       "source": "BOL",
       "featured": false
     },
