@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:28:54.738587+00:00",
+  "updatedAt": "2026-12-15T09:43:16.151860+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -33,83 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "meetup lisboa-370e445bd917",
-      "title": "Republic of Comedy OPEN MIC!",
-      "dateTime": "2026-12-14T20:30:00+00:00",
-      "venue": "Xafarix Bar",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317733034/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "ticketline-ce65cce331d1",
-      "title": "Private Joke Ao Vivo",
-      "dateTime": "2026-12-14T21:30:00+00:00",
-      "venue": "Alface Hall",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110081/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-private-joke-ao-vivo-110081",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-06fdd4268e54",
-      "title": "Super Circo | Mémoire",
-      "dateTime": "2026-12-14T21:30:00+00:00",
-      "venue": "Estacionamento Do Parque Urbano De Fânzeres",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108596/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/super-circo-108596",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-4efc2b6485d0",
-      "title": "Circo Coliseu Porto Ageas 2026",
-      "dateTime": "2026-12-14T21:30:00+00:00",
-      "venue": "Coliseu Porto Ageas",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109814/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/circo-coliseu-porto-ageas-2026-109814",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-34cebb38532f",
-      "title": "Natal Serrano 2026",
-      "dateTime": "2026-12-14T21:30:00+00:00",
-      "venue": "Mercado Municipal De Pampilhosa Da Serra",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110301/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/natal-serrano-2026-110301",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-08bd1455b80d",
-      "title": "Parque Dos Sonhos 2026",
-      "dateTime": "2026-12-14T21:30:00+00:00",
-      "venue": "Parque Municipal Da Chamusca",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110314/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/parque-dos-sonhos-2026-110314",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-4bdcb79f2e2f",
-      "title": "Rua Gagarin",
-      "dateTime": "2026-12-15T00:00:00+00:00",
-      "venue": "Artistas Unidos | Teatro Paulo Claro",
-      "district": "Lisboa",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1880535-e20aaebe7e8266216e5fd917e9a27855.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1880535/rua-gagarin",
-      "source": "Viral Agenda Comédia",
-      "featured": false
     },
     {
       "id": "lisboa comedy club-7c6f09f36a67",
@@ -167,6 +90,39 @@
       "featured": false
     },
     {
+      "id": "ticketline-58e8377dc149",
+      "title": "Super Circo | Mémoire",
+      "dateTime": "2026-12-15T21:30:00+00:00",
+      "venue": "Estacionamento Do Parque Urbano De Fânzeres",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108596/cartaz.jpg?rev=20261213104128",
+      "ticketUrl": "https://www.ticketline.pt/evento/super-circo-108596",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-8dda428d3b7c",
+      "title": "Circo Coliseu Porto Ageas 2026",
+      "dateTime": "2026-12-15T21:30:00+00:00",
+      "venue": "Coliseu Porto Ageas",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109814/cartaz.jpg?rev=20261213104128",
+      "ticketUrl": "https://www.ticketline.pt/evento/circo-coliseu-porto-ageas-2026-109814",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-1eaef2a2162d",
+      "title": "Natal Serrano 2026",
+      "dateTime": "2026-12-15T21:30:00+00:00",
+      "venue": "Mercado Municipal De Pampilhosa Da Serra",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110301/cartaz.jpg?rev=20261213104128",
+      "ticketUrl": "https://www.ticketline.pt/evento/natal-serrano-2026-110301",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "ticketline-e3cbfed8b51e",
       "title": "Guilherme Duarte | Testes De Stand-Up",
       "dateTime": "2026-12-15T21:30:00+00:00",
@@ -211,14 +167,25 @@
       "featured": false
     },
     {
-      "id": "viral agenda comédia-3e19506bd295",
-      "title": "Comedy Sessions @CastleRock",
+      "id": "ticketline-13d718a6dfd8",
+      "title": "Mirene Cardinali Circus",
+      "dateTime": "2026-12-15T21:30:00+00:00",
+      "venue": "Tenda De Circo Mirene Cardinali | Bela Vista",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110052/cartaz.jpg?rev=20261213104128",
+      "ticketUrl": "https://www.ticketline.pt/evento/mirene-cardinali-circus-110052",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-ab46fc899443",
+      "title": "CastleRock Comedy Sessions",
       "dateTime": "2026-12-15T21:30:00+00:00",
       "venue": "CastleRock Pub & Hotel",
       "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1896095-af6764a55b0db6a6542b50458b50074c.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1896095/comedy-sessions-castlerock",
-      "source": "Viral Agenda Comédia",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/IMG-20261212-WA0029.jpg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/castlerock-comedy-sessions-7/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -516,6 +483,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317812110/",
       "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "bol-9abf1119ffd3",
+      "title": "Zé Maria Simão&Friends",
+      "dateTime": "2026-12-18T21:00:00+00:00",
+      "venue": "Lisboa Comedy Club",
+      "district": "Lisboa",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164504.png?v=2",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191181-ze_maria_simao_friends-lisboa_comedy_club/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -824,6 +802,17 @@
       "imageUrl": "",
       "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-19-2130",
       "source": "Lisboa Comedy Club",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-7fb71078d230",
+      "title": "Republic of Comedy OPEN MIC!",
+      "dateTime": "2026-12-21T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317813184/",
+      "source": "Meetup Lisboa",
       "featured": false
     },
     {
@@ -1377,6 +1366,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-d9f639de5341",
+      "title": "Chiado Comedy Club | Humor Negro",
+      "dateTime": "2027-01-22T21:30:00+00:00",
+      "venue": "Anexxo - Sintra",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/99603/cartaz.jpg?rev=20261213104128",
+      "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-99603",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "eventbrite lisboa-07a2730e2318",
       "title": "Mehdi Walker - Algerian Sauce - A standup hour in English",
       "dateTime": "2027-01-23T00:00:00+00:00",
@@ -1663,6 +1663,17 @@
       "featured": false
     },
     {
+      "id": "meetup porto-57bc87e914bd",
+      "title": "AIMA'S MOST WANTED: A Stand-Up Comedy Show",
+      "dateTime": "2027-02-12T20:30:00+00:00",
+      "venue": "Nope Pelmeni and Dumplings Bar | Cocktails, Craft Beer, Natural Wines, Chess and Board games",
+      "district": "Porto",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317724841/",
+      "source": "Meetup Porto",
+      "featured": false
+    },
+    {
       "id": "ticketline-f47958cf0920",
       "title": "Raphael Ghanem | O Rugido Do Leão",
       "dateTime": "2027-02-12T21:30:00+00:00",
@@ -1817,6 +1828,17 @@
       "featured": false
     },
     {
+      "id": "bol-a2b99d0cc7d6",
+      "title": "VISEU | EMERSON CEARÁ: O RETORNO DA LENDA",
+      "dateTime": "2027-02-18T21:00:00+00:00",
+      "venue": "Aula Magna - Viseu",
+      "district": "Viseu",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164486.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191155-viseu_emerson_ceara_o_retorno_da_lenda-aula_magna_viseu/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "ticketline-0143202d583a",
       "title": "Pedro Teixeira Da Mota | Amanhã Não Está Certo",
       "dateTime": "2027-02-18T21:30:00+00:00",
@@ -1834,8 +1856,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1878,8 +1900,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -2169,6 +2191,17 @@
       "featured": false
     },
     {
+      "id": "bol-47583ba34f3a",
+      "title": "António Raminhos- Volto Já",
+      "dateTime": "2027-04-01T21:30:00+00:00",
+      "venue": "Teatro-Cine Torres Vedras",
+      "district": "Lisboa",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164509.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191188-antonio_raminhos_volto_ja-teatro_cine_torres_vedras/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "bol-d76cb2780b12",
       "title": "COIMBRA | MÁRIO FALCÃO: DIFERENCIADO",
       "dateTime": "2027-04-02T21:30:00+00:00",
@@ -2396,6 +2429,17 @@
       "district": "Lisboa",
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162063.jpg?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/188395-exame_nacional_manuel_cardoso-coliseu_de_lisboa/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "bol-637cf61ff4e6",
+      "title": "BALBÚRDIA | Europarque",
+      "dateTime": "2027-10-23T21:30:00+00:00",
+      "venue": "EUROPARQUE",
+      "district": "Aveiro",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164315.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190969-balburdia_europarque-europarque/",
       "source": "BOL",
       "featured": false
     }
