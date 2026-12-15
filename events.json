@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:40:30.564463+00:00",
+  "updatedAt": "2026-12-15T19:56:08.706654+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -1834,8 +1834,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1889,8 +1889,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
