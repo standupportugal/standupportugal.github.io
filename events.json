@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:51:19.455828+00:00",
+  "updatedAt": "2026-12-16T23:51:16.645597+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -33,83 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "bol-5ee5f7be9073",
-      "title": "PALMELA | HUGO SOUSA: AQUI ENTRE NÓS",
-      "dateTime": "2026-12-16T19:30:00+00:00",
-      "venue": "SF Humanitária",
-      "district": "Setúbal",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162782.jpg?v=1",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189207-palmela_hugo_sousa_aqui_entre_nos-sf_humanitaria/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "lisboa comedy club-7342e2fffb69",
-      "title": "Noite de Stand-Up Comedy",
-      "dateTime": "2026-12-16T19:30:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-16-1930",
-      "source": "Lisboa Comedy Club",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-24b82e714eaa",
-      "title": "Midweek Madness Open Mic",
-      "dateTime": "2026-12-16T20:30:00+00:00",
-      "venue": "Xafarix Bar",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
-      "ticketUrl": "https://www.meetup.com/republic-comedy/events/317733038/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "agenda cultural porto-3ac76c8b65a4",
-      "title": "Terapia: Marcelo Serrado transforma ansiedade, crises e a tentativa de ser normal em comédia no Porto",
-      "dateTime": "2026-12-16T21:00:00+00:00",
-      "venue": "Teatro Sá da Bandeira",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/cartaz-TERAPIA-com-MARCELO-SERRADO.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/terapia-com-marcelo-serrado-107558",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-5ceb7644f776",
-      "title": "Natal Serrano 2026",
-      "dateTime": "2026-12-16T21:30:00+00:00",
-      "venue": "Mercado Municipal De Pampilhosa Da Serra",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110301/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/natal-serrano-2026-110301",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-b298141442a5",
-      "title": "Casa Da Discórdia - nº89",
-      "dateTime": "2026-12-16T21:30:00+00:00",
-      "venue": "Poolside Hub",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110046/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/casa-da-discordia-n-89-110046",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-e8bbe4f80780",
-      "title": "Parque Dos Sonhos 2026",
-      "dateTime": "2026-12-16T21:30:00+00:00",
-      "venue": "Parque Municipal Da Chamusca",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110314/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/parque-dos-sonhos-2026-110314",
-      "source": "Ticketline",
-      "featured": false
     },
     {
       "id": "eventbrite porto-17d58491879f",
@@ -2141,7 +2064,7 @@
       "dateTime": "2027-03-25T21:30:00+00:00",
       "venue": "Cine-Teatro Paraíso",
       "district": "Santarém",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164601.jpg?v=7",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164601.jpg?v=8",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191304-blackface_de_marco_mendonca-cine_teatro_paraiso/",
       "source": "BOL",
       "featured": false
