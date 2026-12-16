@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T05:41:48.298027+00:00",
+  "updatedAt": "2026-12-16T16:51:19.455828+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -333,7 +333,7 @@
     },
     {
       "id": "meetup lisboa-b3ebfa04efec",
-      "title": "Doctor on board? Standup comedy in English by...not the real doctors.",
+      "title": "The Villain Comedy special edition: Doctor on board?",
       "dateTime": "2026-12-18T20:30:00+00:00",
       "venue": "Xafarix Bar",
       "district": "Lisboa",
@@ -560,6 +560,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164281.png?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190926-dark_comedy_sessions_marcos_bilro_e_convidados-lisboa_comedy_club/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "ticketline-4d7c2bcb9c1a",
+      "title": "ANA GARCIA MARTINS | INSUFICIENTE",
+      "dateTime": "2026-12-19T21:00:00+00:00",
+      "venue": "Teatro Sá Da Bandeira - Sala Principal",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/105482/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/ana-garcia-martins-insuficiente-105482/sessao/126987_58_1797714000",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -2122,6 +2133,17 @@
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/07/1782895151.jpeg",
       "ticketUrl": "https://agendaculturalporto.org/eventos/jimmy-carr-atua-no-coliseu-porto-ageas-em-marco-de-2027-com-a-digressao-laughs-funny/",
       "source": "Agenda Cultural Porto",
+      "featured": false
+    },
+    {
+      "id": "bol-2cb1e74bd996",
+      "title": "Blackface, de Marco Mendonça",
+      "dateTime": "2027-03-25T21:30:00+00:00",
+      "venue": "Cine-Teatro Paraíso",
+      "district": "Santarém",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164601.jpg?v=7",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191304-blackface_de_marco_mendonca-cine_teatro_paraiso/",
+      "source": "BOL",
       "featured": false
     },
     {
