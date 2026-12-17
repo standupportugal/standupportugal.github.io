@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:02:12.620079+00:00",
+  "updatedAt": "2026-12-17T12:36:27.904269+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -574,6 +574,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-980d4a4ecd14",
+      "title": "Stand Up Comedy | Hard Rock Café - Porto Comedy Room",
+      "dateTime": "2026-12-19T21:30:00+00:00",
+      "venue": "Hard Rock Cafe Porto",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/2c73e1435f0dbc1aa00970202d36e5ca-md.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/noites-de-comedia-90587",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "lisboa comedy club-f41a60089444",
       "title": "Noite de Stand-Up Comedy (2.ª Sessão)",
       "dateTime": "2026-12-19T21:30:00+00:00",
@@ -592,17 +603,6 @@
       "district": "Guarda",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1863839-401bc1d105a5a88eb5551de4878730ad.jpeg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1863839/o-amor-e-assim-joao-baiao-fernando-gomes",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-980d4a4ecd14",
-      "title": "Stand Up Comedy | Hard Rock Café - Porto Comedy Room",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Hard Rock Cafe Porto",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/2c73e1435f0dbc1aa00970202d36e5ca-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890147/stand-up-comedy-hard-rock-cafe-porto-comedy-room",
       "source": "Viral Agenda Comédia",
       "featured": false
     },
@@ -1680,8 +1680,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1735,8 +1735,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1971,6 +1971,17 @@
       "featured": false
     },
     {
+      "id": "bol-a235ac9caf7f",
+      "title": "COIMBRA | YURI MARÇAL",
+      "dateTime": "2027-03-10T21:30:00+00:00",
+      "venue": "Cons. Música de Coimbra",
+      "district": "Coimbra",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164528.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191384-coimbra_yuri_marcal-cons_musica_de_coimbra/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "bol-b0f7466b32da",
       "title": "Cubinho Ao Vivo",
       "dateTime": "2027-03-11T21:30:00+00:00",
@@ -1978,6 +1989,17 @@
       "district": "Coimbra",
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164128.jpg?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190780-cubinho_ao_vivo-tagv/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "bol-0e184f859631",
+      "title": "FARO | YURI MARÇAL",
+      "dateTime": "2027-03-12T21:00:00+00:00",
+      "venue": "Cons. Regional do Algarve",
+      "district": "Faro",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164529.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191386-faro_yuri_marcal-cons_regional_do_algarve/",
       "source": "BOL",
       "featured": false
     },
