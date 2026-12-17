@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:36:27.904269+00:00",
+  "updatedAt": "2026-12-17T21:53:27.699961+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -33,17 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "lisboa comedy club-c8f5df7cb702",
-      "title": "Noite de Stand-Up Comedy",
-      "dateTime": "2026-12-17T19:30:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-17-1930",
-      "source": "Lisboa Comedy Club",
-      "featured": false
     },
     {
       "id": "agenda cultural porto-0ee6546fe4e2",
@@ -871,6 +860,17 @@
       "featured": false
     },
     {
+      "id": "meetup lisboa-6238ae27b622",
+      "title": "Cheek Comedy: Top Comedians, Candles, Cocktails & New Friends (English)",
+      "dateTime": "2027-01-07T20:30:00+00:00",
+      "venue": "Má Lingua",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317701929/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
       "id": "bol-6b90e33f184d",
       "title": "Um Serão com Pedro Tochas",
       "dateTime": "2027-01-08T21:00:00+00:00",
@@ -1377,6 +1377,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-eaa8565004cc",
+      "title": "Faro | O Que Eles Falam Delas - Marco Pedrosa",
+      "dateTime": "2027-01-30T21:30:00+00:00",
+      "venue": "Auditorio Ipdj | Faro",
+      "district": "Faro",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/100521/cartaz.jpg?rev=20261213104128",
+      "ticketUrl": "https://www.ticketline.pt/evento/o-que-eles-falam-delas-100521",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "bol-12ca32d403f1",
       "title": "Diogo Batáguas - Optimista Céptico",
       "dateTime": "2027-02-05T21:30:00+00:00",
@@ -1680,8 +1691,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1735,8 +1746,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
