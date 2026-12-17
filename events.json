@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:53:27.699961+00:00",
+  "updatedAt": "2026-12-17T23:05:19.669998+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -33,39 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "agenda cultural porto-0ee6546fe4e2",
-      "title": "Freakshow Labs regressa ao Ferro Bar com uma sessão de stand-up comedy",
-      "dateTime": "2026-12-17T20:00:00+00:00",
-      "venue": "Ferro Bar",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/Freakshow-Labs-regressa-ao-Ferro-Bar-com-uma-sessao-de-stand-up-comedy.jpg",
-      "ticketUrl": "https://agendaculturalporto.bol.pt/Comprar/Bilhetes/189389-freakhsow_labs_i_porto-ferro_bar/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-7220db38c3bc",
-      "title": "Bad Advice - interactive standup comedy in English!",
-      "dateTime": "2026-12-17T20:30:00+00:00",
-      "venue": "Xafarix Bar",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
-      "ticketUrl": "https://www.meetup.com/republic-comedy/events/317733046/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "agenda cultural porto-19910981b2ac",
-      "title": "English Stand-Up Comedy Open Mic no Porto: noite de humor em inglês no Maria Pistolas",
-      "dateTime": "2026-12-17T21:00:00+00:00",
-      "venue": "Maria Pistolas",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/05/f3473365d4f33e2af4cf2a89dc950415-large.png",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/english-stand-up-comedy-open-mic-no-porto-noite-de-humor-em-ingles-no-maria-pistolas-7/",
-      "source": "Agenda Cultural Porto",
-      "featured": false
     },
     {
       "id": "ticketline-65417320efab",
@@ -1388,6 +1355,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-03bafae235a8",
+      "title": "BRAGA | EN PASSANT - CARLOS CONTENTE",
+      "dateTime": "2027-01-30T21:30:00+00:00",
+      "venue": "Espaço Vita",
+      "district": "Braga",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/en-passant-carlos-contente-108480",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "bol-12ca32d403f1",
       "title": "Diogo Batáguas - Optimista Céptico",
       "dateTime": "2027-02-05T21:30:00+00:00",
@@ -1861,6 +1839,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-63bd3ef9a32d",
+      "title": "VILA REAL | EN PASSANT - CARLOS CONTENTE",
+      "dateTime": "2027-02-25T21:30:00+00:00",
+      "venue": "Aula Magna da UTAD",
+      "district": "Vila Real",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/es/evento/en-passant-carlos-contente-108608",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "bol-852f134cf148",
       "title": "Diogo Batáguas | Optimista Céptico",
       "dateTime": "2027-02-26T21:30:00+00:00",
@@ -1869,6 +1858,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162607.jpg?v=3",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189022-diogo_bataguas_optimista_ceptico-teatro_das_figuras/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "ticketline-fa051cbd06c8",
+      "title": "GUIMARÃES | EN PASSANT - CARLOS CONTENTE",
+      "dateTime": "2027-02-26T21:30:00+00:00",
+      "venue": "São Mamede, CAE",
+      "district": "Braga",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/en/evento/en-passant-carlos-contente-108479/sessao/129821_103_1803677400",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1979,6 +1979,17 @@
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198093760%2F2994330670406%2F1%2Foriginal.20261116-181854?w=400&auto=format%2Ccompress&q=75&sharp=10&s=f366368546c577ad650cbc3d148016da",
       "ticketUrl": "https://www.eventbrite.be/e/damn-shame-lisbon-tickets-2004909359866",
       "source": "Eventbrite Lisboa",
+      "featured": false
+    },
+    {
+      "id": "ticketline-daff9b0e1477",
+      "title": "COIMBRA | EN PASSANT - CARLOS CONTENTE",
+      "dateTime": "2027-03-09T22:00:00+00:00",
+      "venue": "Conservatório de Música de Coimbra",
+      "district": "Coimbra",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/en-passant-carlos-contente-108645/sessao/129981_1033_1804629600",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -2100,6 +2111,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164601.jpg?v=8",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191304-blackface_de_marco_mendonca-cine_teatro_paraiso/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "ticketline-8392283841ed",
+      "title": "LISBOA | EN PASSANT - CARLOS CONTENTE",
+      "dateTime": "2027-03-30T21:30:00+00:00",
+      "venue": "Teatro Tivoli BBVA",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/en/evento/carlos-contente-en-passant-108137",
+      "source": "Ticketline",
       "featured": false
     },
     {
