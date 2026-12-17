@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:51:16.645597+00:00",
+  "updatedAt": "2026-12-17T05:02:12.620079+00:00",
   "events": [
     {
       "id": "seetickets-86d4aa89ee81",
@@ -33,28 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "eventbrite porto-17d58491879f",
-      "title": "ENGLISH STAND UP COMEDY OPEN MIC @Porto",
-      "dateTime": "2026-12-17T00:00:00+00:00",
-      "venue": "Maria Pistolas",
-      "district": "Porto",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196866481%2F816374214233%2F1%2Foriginal.20261029-162702?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8e7e60956e5a2b493d26f692b8111681",
-      "ticketUrl": "https://www.eventbrite.pt/e/english-stand-up-comedy-open-mic-porto-tickets-2004079998223",
-      "source": "Eventbrite Porto",
-      "featured": false
-    },
-    {
-      "id": "eventbrite portugal-fdefba45cb19",
-      "title": "Bad Advice - interactive standup comedy in English!",
-      "dateTime": "2026-12-17T00:00:00+00:00",
-      "venue": "Xafarix",
-      "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1188437942%2F69073713913%2F1%2Foriginal.20260708-083259?w=400&auto=format%2Ccompress&q=75&sharp=10&s=f6e94f816e69d38eca89ce97f01b6fbf",
-      "ticketUrl": "https://www.eventbrite.com/e/bad-advice-interactive-standup-comedy-in-english-tickets-2006054641434",
-      "source": "Eventbrite Portugal",
-      "featured": false
     },
     {
       "id": "lisboa comedy club-c8f5df7cb702",
@@ -604,6 +582,28 @@
       "imageUrl": "",
       "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-19-2130",
       "source": "Lisboa Comedy Club",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-494e3c189c15",
+      "title": "O AMOR É ASSIM... João Baião & FERNANDO GOMES",
+      "dateTime": "2026-12-19T21:30:00+00:00",
+      "venue": "TMG Teatro Municipal da Guarda",
+      "district": "Guarda",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1863839-401bc1d105a5a88eb5551de4878730ad.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1863839/o-amor-e-assim-joao-baiao-fernando-gomes",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-980d4a4ecd14",
+      "title": "Stand Up Comedy | Hard Rock Café - Porto Comedy Room",
+      "dateTime": "2026-12-19T21:30:00+00:00",
+      "venue": "Hard Rock Cafe Porto",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/2c73e1435f0dbc1aa00970202d36e5ca-md.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1890147/stand-up-comedy-hard-rock-cafe-porto-comedy-room",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
