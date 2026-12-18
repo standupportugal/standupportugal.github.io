@@ -1,17 +1,6 @@
 {
-  "updatedAt": "2026-12-17T23:05:19.669998+00:00",
+  "updatedAt": "2026-12-18T04:30:40.813254+00:00",
   "events": [
-    {
-      "id": "seetickets-86d4aa89ee81",
-      "title": "João Pedro Pereira — Testes Stand-Up",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "Era uma vez em Paris",
-      "district": "Porto",
-      "imageUrl": "https://c.ststat.net/content/entimg/tour/joao-pedro-pereira-testes-stand-up-839079692-1000x584.png",
-      "ticketUrl": "https://www.seetickets.com/pt/event/porto-joao-pedro-pereira-testes-stand-up/era-uma-vez-em-paris/3760843",
-      "source": "SeeTickets",
-      "featured": true
-    },
     {
       "id": "ticketline-e443170a2694",
       "title": "Primeiro Set | Rodrigo Correia (Sessão Extra)",
@@ -33,138 +22,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "ticketline-65417320efab",
-      "title": "En Passant | Carlos Contente",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "Teatro Cinema De Fafe, Teatro Sá Da Bandeira - Sala Principal,...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108137",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "agenda cultural porto-27f39cfd7a13",
-      "title": "Stand Up Comedy | Pinguim Café – Porto Comedy Room",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "Pinguim Café",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/cartaz-1-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-107684",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "bol-7f49fb4d586d",
-      "title": "GUIMARÃES | HUGO SOUSA: AQUI ENTRE NÓS",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "São Mamede CAE",
-      "district": "Braga",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz154107.jpg?v=3",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/179444-guimaraes_hugo_sousa_aqui_entre_nos-sao_mamede_cae/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "ticketline-74a5eec06f22",
-      "title": "Rumor Comedy Club",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "Tasca Das Artes",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107860/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/rumor-comedy-club-107860",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-dffc8a06f691",
-      "title": "Diogo Borges Convida",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "Auditório Municipal José De Castro",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110153/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/diogo-borges-convida-110153",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-44b04996179b",
-      "title": "8 Marvila Comedy Sessions",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "8 Marvila",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110417/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/8-marvila-comedy-sessions-110417",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-0c65b3abf3b9",
-      "title": "En Passant",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "Filarmónica de Chãs",
-      "district": "Leiria",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/790f0421ffea0a4a49d0a9f4b5633a0b-md.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/en-passant-carlos-contente-108478",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-57be34354b7d",
-      "title": "Porto Comedy Room | Stand Up Comedy",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "Hard Rock Cafe Porto, Pinguim Café | Bar/Pub, City Club, Dehouse...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-stand-up-comedy-101592",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-4f2abe07370a",
-      "title": "Dário Guerreiro - Primogénito",
-      "dateTime": "2026-12-17T21:30:00+00:00",
-      "venue": "Teatro Miguel Franco",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1830593-48b117afd86d1ca5cec92e7cd4135315.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1830593/dario-guerreiro-primogenito",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "eventbrite lisboa-127514e3d777",
-      "title": "Double Trouble: A Split Comedy Show with Kat Nip & Francesco Kirchhoff",
-      "dateTime": "2026-12-18T00:00:00+00:00",
-      "venue": "Republic of Comedy",
-      "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199252866%2F69073713913%2F1%2Foriginal.20261205-170216?w=400&auto=format%2Ccompress&q=75&sharp=10&s=94415c5e63f6a17d989c90e011583f5c",
-      "ticketUrl": "https://www.eventbrite.com/e/double-trouble-a-split-comedy-show-with-kat-nip-francesco-kirchhoff-tickets-2006005738163",
-      "source": "Eventbrite Lisboa",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-fa0b7ea31695",
-      "title": "Embrulhados - Uma Comédia Musical de Natal",
-      "dateTime": "2026-12-18T00:00:00+00:00",
-      "venue": "Theatro Gil Vicente (Barcelos)",
-      "district": "Braga",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1870960-64ffdff406fa046b7aea99610f202fb5.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1870960/embrulhados-uma-comedia-musical-de-natal",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-99c8e2095374",
-      "title": "Noite de Stand-Up Comedy | Feliz Almada 2026",
-      "dateTime": "2026-12-18T00:00:00+00:00",
-      "venue": "Parque Urbano Comandante Júlio Ferraz Almada",
-      "district": "Setúbal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1890574-40831c91bad12ba89923a3fabd1f3f41.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1890574/noite-de-stand-up-comedy-feliz-almada-2026",
-      "source": "Viral Agenda Comédia",
-      "featured": false
     },
     {
       "id": "meetup lisboa-9805f8d08551",
@@ -218,6 +75,17 @@
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/10/Cartaz-Ana-Garcia-Martins-nova-data.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/ana-garcia-martins-insuficiente-105482",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-2ae9390668a9",
+      "title": "Porto Comedy Room | Stand Up Comedy",
+      "dateTime": "2026-12-18T21:30:00+00:00",
+      "venue": "Hard Rock Cafe Porto, Pinguim Café | Bar/Pub, City Club, Dehouse...",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261213104128",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-stand-up-comedy-101592",
       "source": "Ticketline",
       "featured": false
     },
@@ -563,6 +431,28 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-cd082d6744e0",
+      "title": "Teatro de Revista \"Deus nos livre das más línguas\"",
+      "dateTime": "2026-12-19T21:30:00+00:00",
+      "venue": "Cine-Teatro Garrett",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1898141-3e9919cd4f7d81064ea2dafd25260ef2.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1898141/teatro-de-revista-deus-nos-livre-das-mas-linguas",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-88248cc8b33d",
+      "title": "Teatro/comédia \"Bodas de Prata\"",
+      "dateTime": "2026-12-20T16:00:00+00:00",
+      "venue": "Centro Cultural de Vila Nova da Barquinha",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1900157-7a1607f42d4df92ef3d46a71881f41bc.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1900157/teatro-comedia-bodas-de-prata",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "meetup lisboa-7fb71078d230",
       "title": "Republic of Comedy OPEN MIC!",
       "dateTime": "2026-12-21T20:30:00+00:00",
@@ -593,6 +483,17 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110082/cartaz.jpg?rev=20261213104128",
       "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-open-mic-110082",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-e80426c4037c",
+      "title": "Setra Comedy Sessions | Especial Natal [19H]",
+      "dateTime": "2026-12-22T19:00:00+00:00",
+      "venue": "SETRA",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/8c78c04c2b60c988f77d029096456e99-md.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1900619/setra-comedy-sessions-especial-natal-19h",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -992,6 +893,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-679cbdabd468",
+      "title": "En Passant | Carlos Contente",
+      "dateTime": "2027-01-15T21:30:00+00:00",
+      "venue": "Teatro Cinema De Fafe, Teatro Sá Da Bandeira - Sala Principal,...",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg?rev=20261213104128",
+      "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108137",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "bol-2d7213b8e6ba",
       "title": "Diogo Batáguas | Optimista Céptico",
       "dateTime": "2027-01-15T21:30:00+00:00",
@@ -1098,6 +1010,17 @@
       "district": "Portugal",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109946/cartaz.jpg?rev=20261213104128",
       "ticketUrl": "https://www.ticketline.pt/evento/um-serao-com-pedro-tochas-109946",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-f1a8dababf39",
+      "title": "Rumor Comedy Club",
+      "dateTime": "2027-01-21T21:30:00+00:00",
+      "venue": "Tasca Das Artes",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107860/cartaz.jpg?rev=20261213104128",
+      "ticketUrl": "https://www.ticketline.pt/evento/rumor-comedy-club-107860",
       "source": "Ticketline",
       "featured": false
     },
