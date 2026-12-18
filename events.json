@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:12:08.266036+00:00",
+  "updatedAt": "2026-12-18T21:42:14.441654+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -22,28 +22,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "meetup lisboa-9805f8d08551",
-      "title": "Double Trouble: A Split Comedy Show with Kat Nip & Francesco Kirchhoff",
-      "dateTime": "2026-12-18T19:00:00+00:00",
-      "venue": "Republic of Comedy",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317714354/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "lisboa comedy club-6e7f9cdde418",
-      "title": "Noite de Stand-Up Comedy",
-      "dateTime": "2026-12-18T19:30:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-18-1930",
-      "source": "Lisboa Comedy Club",
-      "featured": false
     },
     {
       "id": "meetup lisboa-b3ebfa04efec",
@@ -2235,6 +2213,17 @@
       "featured": false
     },
     {
+      "id": "bol-030daf656c24",
+      "title": "Viseu | Matheus Ceará: Imã Pra Doido",
+      "dateTime": "2027-05-08T21:00:00+00:00",
+      "venue": "Aula Magna - Viseu",
+      "district": "Viseu",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164775.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191539-viseu_matheus_ceara_ima_pra_doido-aula_magna_viseu/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "bol-b5e5cc3628aa",
       "title": "Primogénito - Dário Guerreiro",
       "dateTime": "2027-05-08T21:30:00+00:00",
@@ -2242,6 +2231,17 @@
       "district": "Faro",
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163567.jpg?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190099-primogenito_dario_guerreiro-c_cultural_antonio_aleixo/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "bol-7e3a0985e0b8",
+      "title": "Coimbra | Matheus Ceará: Imã Pra Doido",
+      "dateTime": "2027-05-11T21:00:00+00:00",
+      "venue": "Cons. Música de Coimbra",
+      "district": "Coimbra",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164780.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191546-coimbra_matheus_ceara_ima_pra_doido-cons_musica_de_coimbra/",
       "source": "BOL",
       "featured": false
     },
@@ -2254,6 +2254,17 @@
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/06/Morgan-Jay-traz-La-Dolce-Vita-Tour-ao-Coliseu-do-Porto.jpg",
       "ticketUrl": "https://agendaculturalporto.org/eventos/morgan-jay-traz-la-dolce-vita-tour-ao-coliseu-do-porto/",
       "source": "Agenda Cultural Porto",
+      "featured": false
+    },
+    {
+      "id": "bol-9eff5268600a",
+      "title": "Faro | Matheus Ceará: Imã Pra Doido",
+      "dateTime": "2027-05-16T21:00:00+00:00",
+      "venue": "Cons. Regional do Algarve",
+      "district": "Faro",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164781.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191547-faro_matheus_ceara_ima_pra_doido-cons_regional_do_algarve/",
+      "source": "BOL",
       "featured": false
     },
     {
