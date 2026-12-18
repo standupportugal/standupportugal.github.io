@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:30:40.813254+00:00",
+  "updatedAt": "2026-12-18T12:12:08.266036+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -79,17 +79,6 @@
       "featured": false
     },
     {
-      "id": "ticketline-2ae9390668a9",
-      "title": "Porto Comedy Room | Stand Up Comedy",
-      "dateTime": "2026-12-18T21:30:00+00:00",
-      "venue": "Hard Rock Cafe Porto, Pinguim Café | Bar/Pub, City Club, Dehouse...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261213104128",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-stand-up-comedy-101592",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "ticketline-a8e848cbc47b",
       "title": "Ana Garcia Martins | Insuficiente",
       "dateTime": "2026-12-18T21:30:00+00:00",
@@ -97,6 +86,17 @@
       "district": "Porto",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/105482/cartaz.jpg?rev=20261213104128",
       "ticketUrl": "https://www.ticketline.pt/evento/ana-garcia-martins-insuficiente-105482",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-2ae9390668a9",
+      "title": "Porto Comedy Room | Stand Up Comedy",
+      "dateTime": "2026-12-18T21:30:00+00:00",
+      "venue": "Hard Rock Cafe Porto, Pinguim Café | Bar/Pub, City Club, Dehouse...",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261213104128",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-stand-up-comedy-101592",
       "source": "Ticketline",
       "featured": false
     },
