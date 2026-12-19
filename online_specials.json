@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:31:06.293780+00:00",
+  "updatedAt": "2026-12-19T12:57:56.234527+00:00",
   "specials": [
     {
       "id": "youtube-3475b9ff7c67",
@@ -26,6 +26,32 @@
       "watchUrl": "https://www.youtube.com/watch?v=OfRma1tO9FI",
       "featured": true,
       "priority": 99
+    },
+    {
+      "id": "youtube-afdf0a1dbe82",
+      "title": "Hiena (Podcast)",
+      "comedian": "Ana Marta Ferreira (RTP Antena 3)",
+      "platform": "YouTube",
+      "language": "PT",
+      "publishedDate": "2026-12-17",
+      "year": "2026",
+      "imageUrl": "",
+      "watchUrl": "https://youtube.com/playlist?list=PLL3RVfke9pTg",
+      "featured": false,
+      "priority": 70
+    },
+    {
+      "id": "youtube-fe5e4e638764",
+      "title": "Humor à Primeira Vista (Podcast)",
+      "comedian": "Gustavo Carvalho (Expresso)",
+      "platform": "YouTube",
+      "language": "PT",
+      "publishedDate": "2026-12-17",
+      "year": "2026",
+      "imageUrl": "",
+      "watchUrl": "https://youtube.com/playlist?list=PLASX6h2SaMg4Hlb7NsE73PPJ1RI2XUFRO",
+      "featured": false,
+      "priority": 70
     },
     {
       "id": "youtube-9c6a8773151e",
