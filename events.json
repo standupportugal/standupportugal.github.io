@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:39:38.183911+00:00",
+  "updatedAt": "2026-12-19T12:10:55.691914+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -2037,6 +2037,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-8d8c65f03ccf",
+      "title": "BRAGA | CUBINHO AO VIVO",
+      "dateTime": "2027-03-19T21:30:00+00:00",
+      "venue": "Espaço Vita",
+      "district": "Braga",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110571/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-03-19",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "bol-cd0584ec0b51",
       "title": "PORTO | Sor Miguel + Bicalho",
       "dateTime": "2027-03-20T21:30:00+00:00",
@@ -2312,6 +2323,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-d381052d0f62",
+      "title": "CARTAXO | CUBINHO AO VIVO",
+      "dateTime": "2027-05-15T21:30:00+00:00",
+      "venue": "Centro Cultural do Cartaxo",
+      "district": "Santarém",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110571/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-05-15",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "bol-9eff5268600a",
       "title": "Faro | Matheus Ceará: Imã Pra Doido",
       "dateTime": "2027-05-16T21:00:00+00:00",
@@ -2342,6 +2364,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz159184.png?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/185142-pedro_teixeira_da_mota_amanha_nao_esta_certo-teatro_m_antonio_pinheiro/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "ticketline-2e00a00a9d70",
+      "title": "LISBOA | CUBINHO AO VIVO",
+      "dateTime": "2027-06-01T21:30:00+00:00",
+      "venue": "Teatro Tivoli BBVA",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110571/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-06-01",
+      "source": "Ticketline",
       "featured": false
     },
     {
