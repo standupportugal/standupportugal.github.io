@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:41:15.785921+00:00",
+  "updatedAt": "2026-12-19T20:59:11.940053+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -33,28 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-07-2100",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "viral agenda comédia-251fa28c2c05",
-      "title": "O AMOR É ASSIM... João Baião & FERNANDO GOMES",
-      "dateTime": "2026-12-19T15:30:00+00:00",
-      "venue": "TMG Teatro Municipal da Guarda",
-      "district": "Guarda",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1863350-e4e7980ba8e83e2834ee53231d5a5cc7.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1863350/o-amor-e-assim-joao-baiao-fernando-gomes",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-b00230d514f4",
-      "title": "Natal na Resmungolândia",
-      "dateTime": "2026-12-19T16:00:00+00:00",
-      "venue": "Fórum Cultural de Alcochete",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1898512-7dd9bfef24008fe8b0068ab123b7a93b.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1898512/natal-na-resmungolandia",
-      "source": "Viral Agenda Comédia",
-      "featured": false
     },
     {
       "id": "lisboa comedy club-72365d2419f2",
@@ -684,6 +662,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-486dae763b87",
+      "title": "Grande Réveillon ‘Mil Vezes Revista’",
+      "dateTime": "2026-12-31T22:00:00+00:00",
+      "venue": "Teatro Politeama",
+      "district": "Lisboa",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1900181-22eec55580e3b96b61b8bfcc8c2dc3e2.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1900181/grande-reveillon-mil-vezes-revista",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "ticketline-9935aaab653a",
       "title": "O Bairro Da Comédia",
       "dateTime": "2027-01-04T21:30:00+00:00",
@@ -714,6 +703,17 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107935/cartaz.jpg?rev=20261219005103",
       "ticketUrl": "https://www.ticketline.pt/evento/massa-mae-diogo-faro-107935",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "meetup porto-b093e20285c2",
+      "title": "ENGLISH STAND UP COMEDY OPEN MIC @Aveiro",
+      "dateTime": "2027-01-06T21:30:00+00:00",
+      "venue": "Insónia",
+      "district": "Aveiro",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/comedycachet/events/317865999/",
+      "source": "Meetup Porto",
       "featured": false
     },
     {
@@ -816,6 +816,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-48b624fc98d9",
+      "title": "Ria em Leiria - Miúdos e Graúdos",
+      "dateTime": "2027-01-10T16:00:00+00:00",
+      "venue": "Black Box - Plataforma de Criação Artística de Leiria",
+      "district": "Leiria",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1893567-e3c6c6699e5a736bc819c2b396796b41.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1893567/ria-em-leiria-miudos-e-graudos",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "ticketline-719075d7ca54",
       "title": "O Bairro Da Comédia",
       "dateTime": "2027-01-11T21:30:00+00:00",
@@ -835,6 +846,17 @@
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196267714%2F205370047150%2F1%2Foriginal.20261021-113131?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0b15831b8adacedc82aa5c50da2c5d76",
       "ticketUrl": "https://www.eventbrite.com/e/stand-up-for-beginners-with-dan-burt-6-week-course-starting-january-12th-registration-2003706339600",
       "source": "Eventbrite Portugal",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-9b9ef8f53899",
+      "title": "Stand-up for Beginners with Dan Burt - 6 week course starting January 12th",
+      "dateTime": "2027-01-12T18:30:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317071213/",
+      "source": "Meetup Lisboa",
       "featured": false
     },
     {
@@ -2086,7 +2108,7 @@
       "dateTime": "2027-03-25T21:30:00+00:00",
       "venue": "Cine-Teatro Paraíso",
       "district": "Santarém",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164601.jpg?v=8",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164601.jpg?v=9",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191304-blackface_de_marco_mendonca-cine_teatro_paraiso/",
       "source": "BOL",
       "featured": false
