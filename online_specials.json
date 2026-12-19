@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-19T13:17:15.137380+00:00",
+  "updatedAt": "2026-12-19T13:27:58.898298+00:00",
   "specials": [
+    {
+      "id": "youtube-fe5e4e638764",
+      "title": "Humor à Primeira Vista (Podcast)",
+      "comedian": "Gustavo Carvalho (Expresso)",
+      "platform": "YouTube",
+      "language": "PT",
+      "publishedDate": "2026-12-17",
+      "year": "2026",
+      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGZp_q1EuB0x_V7r03z7YI5svFpAmXbeG3cHcNCQjffA&s",
+      "watchUrl": "https://youtube.com/playlist?list=PLASX6h2SaMg4Hlb7NsE73PPJ1RI2XUFRO",
+      "featured": true,
+      "priority": 102
+    },
+    {
+      "id": "youtube-afdf0a1dbe82",
+      "title": "Hiena (Podcast)",
+      "comedian": "Ana Marta Ferreira (RTP Antena 3)",
+      "platform": "YouTube",
+      "language": "PT",
+      "publishedDate": "2026-12-17",
+      "year": "2026",
+      "imageUrl": "https://cdn-images.rtp.pt/EPG/radio/imagens/8347_13758_17555.png?q=100&format=pjpg&auto=webp&v=3&w=900",
+      "watchUrl": "https://youtube.com/playlist?list=PLL3RVfke9pTg",
+      "featured": true,
+      "priority": 101
+    },
     {
       "id": "youtube-3475b9ff7c67",
       "title": "Garoto (Especial de Stand-Up)",
@@ -24,34 +50,8 @@
       "year": "2026",
       "imageUrl": "https://i.ytimg.com/vi/OfRma1tO9FI/hqdefault.jpg",
       "watchUrl": "https://www.youtube.com/watch?v=OfRma1tO9FI",
-      "featured": true,
+      "featured": false,
       "priority": 99
-    },
-    {
-      "id": "youtube-afdf0a1dbe82",
-      "title": "Hiena (Podcast)",
-      "comedian": "Ana Marta Ferreira (RTP Antena 3)",
-      "platform": "YouTube",
-      "language": "PT",
-      "publishedDate": "2026-12-17",
-      "year": "2026",
-      "imageUrl": "https://cdn-images.rtp.pt/EPG/radio/imagens/8347_13758_17555.png?q=100&format=pjpg&auto=webp&v=3&w=900",
-      "watchUrl": "https://youtube.com/playlist?list=PLL3RVfke9pTg",
-      "featured": true,
-      "priority": 70
-    },
-    {
-      "id": "youtube-fe5e4e638764",
-      "title": "Humor à Primeira Vista (Podcast)",
-      "comedian": "Gustavo Carvalho (Expresso)",
-      "platform": "YouTube",
-      "language": "PT",
-      "publishedDate": "2026-12-17",
-      "year": "2026",
-      "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGZp_q1EuB0x_V7r03z7YI5svFpAmXbeG3cHcNCQjffA&s",
-      "watchUrl": "https://youtube.com/playlist?list=PLASX6h2SaMg4Hlb7NsE73PPJ1RI2XUFRO",
-      "featured": true,
-      "priority": 70
     },
     {
       "id": "youtube-9c6a8773151e",
