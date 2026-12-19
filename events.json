@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:28:47.564704+00:00",
+  "updatedAt": "2026-12-19T12:31:05.898215+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -20,6 +20,17 @@
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/cartaz-EN-PASSANT-CARLOS-CONTENTE.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108133",
+      "source": "Ticketline",
+      "featured": true
+    },
+    {
+      "id": "ticketline-8d45d6e64a52",
+      "title": "PORTO | CUBINHO AO VIVO",
+      "dateTime": "2027-04-07T21:00:00+00:00",
+      "venue": "Teatro Sá da Bandeira - Sala Principal",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110571/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-07-2100",
       "source": "Ticketline",
       "featured": true
     },
@@ -2111,17 +2122,6 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164277.png?v=1",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190924-coimbra_mario_falcao_diferenciado-cons_musica_de_coimbra/",
       "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "ticketline-8d45d6e64a52",
-      "title": "PORTO | CUBINHO AO VIVO",
-      "dateTime": "2027-04-07T21:00:00+00:00",
-      "venue": "Teatro Sá da Bandeira - Sala Principal",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110571/cartaz.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-07-2100",
-      "source": "Ticketline",
       "featured": false
     },
     {
