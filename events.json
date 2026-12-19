@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:23:17.282220+00:00",
+  "updatedAt": "2026-12-19T11:39:38.183911+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -387,6 +387,17 @@
       "featured": false
     },
     {
+      "id": "meetup lisboa-8ce6117e5437",
+      "title": "Republic of Comedy OPEN MIC!",
+      "dateTime": "2026-12-22T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317473177/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
       "id": "viral agenda comédia-db1e0233dd8d",
       "title": "Setra Comedy Sessions | Especial Natal [21H]",
       "dateTime": "2026-12-22T21:00:00+00:00",
@@ -470,8 +481,19 @@
       "venue": "Cine-Teatro Eduardo Brazão",
       "district": "Porto",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1900275-60fc91f9bbe872f6be90bb3bf0dea435.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1900275/o-gato-do-chapeu",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "http://www.ticketline.pt/pt/evento/o-gato-do-chapeu-109081",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "eventbrite lisboa-fe82a127db6e",
+      "title": "Midweek Madness Open Mic",
+      "dateTime": "2026-12-23T00:00:00+00:00",
+      "venue": "Xafarix",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199716015%2F69073713913%2F1%2Foriginal.20261213-184055?w=356&auto=format%2Ccompress&q=75&sharp=10&s=dbd10ad2708962022b13a3794a999c70",
+      "ticketUrl": "https://www.eventbrite.com/e/midweek-madness-open-mic-tickets-2006669192573",
+      "source": "Eventbrite Lisboa",
       "featured": false
     },
     {
@@ -552,6 +574,17 @@
       "featured": false
     },
     {
+      "id": "eventbrite portugal-83c75f894e41",
+      "title": "English Comedy Night",
+      "dateTime": "2026-12-27T00:00:00+00:00",
+      "venue": "Pinguim Café - Bar/Pub",
+      "district": "Porto",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199061615%2F541466589697%2F1%2Foriginal.20261202-142611?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9ecf089197599a49ee2d708185df8e38",
+      "ticketUrl": "https://www.eventbrite.co.uk/e/english-comedy-night-tickets-2005784869539",
+      "source": "Eventbrite Portugal",
+      "featured": false
+    },
+    {
       "id": "meetup porto-d2963aedf571",
       "title": "English Open Mic",
       "dateTime": "2026-12-27T21:00:00+00:00",
@@ -612,7 +645,7 @@
       "dateTime": "2026-12-30T00:00:00+00:00",
       "venue": "A Fábrica da Picaria - Cervejaria Artesanal",
       "district": "Porto",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199061748%2F541466589697%2F1%2Foriginal.20261202-142820?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0667003f35d485cc0a6953cd421d8634",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199061748%2F541466589697%2F1%2Foriginal.20261202-142820?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=11ad05527dd24c43ff63359a7158f01e",
       "ticketUrl": "https://www.eventbrite.co.uk/e/open-mic-english-comedy-tickets-2005784919689",
       "source": "Eventbrite Portugal",
       "featured": false
@@ -678,7 +711,7 @@
       "dateTime": "2027-01-07T00:00:00+00:00",
       "venue": "Má Lingua",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193758198%2F187809150375%2F1%2Foriginal.20260917-153901?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=efa0bce250c71377a0a6308fc3edc476",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193758198%2F187809150375%2F1%2Foriginal.20260917-153901?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0bce893d704d05139462c56ef0feadc6",
       "ticketUrl": "https://www.eventbrite.com/e/bilhetes-cheek-comedy-candleit-comedy-drinks-new-friends-in-graca-in-english-2005965684361",
       "source": "Eventbrite Portugal",
       "featured": false
@@ -733,7 +766,7 @@
       "dateTime": "2027-01-09T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185358651%2F187809150375%2F1%2Foriginal.20260525-121145?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=434278b08f0eba1742ffc312f4dddaf3",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185358651%2F187809150375%2F1%2Foriginal.20260525-121145?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=295d9d0cc156ed920d8aed6a19e343f0",
       "ticketUrl": "https://www.eventbrite.com/e/dating-is-a-joke-a-comedy-singles-event-in-english-tickets-2005632785652",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -758,6 +791,17 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/90459/cartaz.jpg?rev=20261219005103",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-90459",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "eventbrite lisboa-39d7436ed4d8",
+      "title": "Lisbon's Up and Coming Comics - New Jokes and Fun Prizes - English Comedy",
+      "dateTime": "2027-01-10T00:00:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198551636%2F205370047150%2F1%2Foriginal.20261123-184637?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c858182ebaf78816d1f8b0c7a8d72ccb",
+      "ticketUrl": "https://www.eventbrite.com/e/lisbons-up-and-coming-comics-new-jokes-and-fun-prizes-english-comedy-tickets-1987674486897",
+      "source": "Eventbrite Lisboa",
       "featured": false
     },
     {
@@ -805,6 +849,17 @@
       "featured": false
     },
     {
+      "id": "eventbrite portugal-1433aad9c5e4",
+      "title": "PowerPoint StandUp Comedy: Like Work But Fun",
+      "dateTime": "2027-01-14T00:00:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199669762%2F224174780255%2F1%2Foriginal.20261212-121918?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.463&s=81901b76fce77b985fcfc1864ab00371",
+      "ticketUrl": "https://www.eventbrite.com/e/powerpoint-standup-comedy-like-work-but-fun-tickets-2006615844006",
+      "source": "Eventbrite Portugal",
+      "featured": false
+    },
+    {
       "id": "meetup lisboa-3965b5266337",
       "title": "PowerPoint StandUp Comedy: Like Work But Fun",
       "dateTime": "2027-01-14T20:30:00+00:00",
@@ -827,14 +882,14 @@
       "featured": false
     },
     {
-      "id": "eventbrite portugal-8080805c2b97",
+      "id": "eventbrite lisboa-483e82c2352d",
       "title": "Dan Burt and Friends - English Comedy in a Chill Cafe",
       "dateTime": "2027-01-15T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199544684%2F33871453007%2F1%2Foriginal.20261210-113010?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=38c200ae3025379d6f5bb7df0d5fd17f",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199544684%2F33871453007%2F1%2Foriginal.20261210-113010?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4c1b6ca12f793a0fcd25fdce4a01759f",
       "ticketUrl": "https://www.eventbrite.com/e/dan-burt-and-friends-english-comedy-in-a-chill-cafe-tickets-2006371287531",
-      "source": "Eventbrite Portugal",
+      "source": "Eventbrite Lisboa",
       "featured": false
     },
     {
@@ -970,6 +1025,17 @@
       "featured": false
     },
     {
+      "id": "eventbrite porto-03c594e1c0e5",
+      "title": "ENGLISH STAND UP COMEDY OPEN MIC @Porto",
+      "dateTime": "2027-01-21T00:00:00+00:00",
+      "venue": "Maria Pistolas",
+      "district": "Porto",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199904770%2F816374214233%2F1%2Foriginal.20261216-142229?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2401256be27bfe92e45cdfab39fd97c5",
+      "ticketUrl": "https://www.eventbrite.pt/e/english-stand-up-comedy-open-mic-porto-tickets-2004079999226",
+      "source": "Eventbrite Porto",
+      "featured": false
+    },
+    {
       "id": "ticketline-f1a8dababf39",
       "title": "Rumor Comedy Club",
       "dateTime": "2027-01-21T21:30:00+00:00",
@@ -1052,7 +1118,7 @@
       "dateTime": "2027-01-23T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196178975%2F205370047150%2F1%2Foriginal.20261020-115443?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.509&fp-y=0.528&s=84f13b8335a7888e617c1863d795852c",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196178975%2F205370047150%2F1%2Foriginal.20261020-115443?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.509&fp-y=0.528&s=be4bbcf447272555d1f55a19b363fdaa",
       "ticketUrl": "https://www.eventbrite.com/e/mehdi-walker-algerian-sauce-a-standup-hour-in-english-tickets-2003656776355",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -1151,7 +1217,7 @@
       "dateTime": "2027-01-29T00:00:00+00:00",
       "venue": "Gatsby Cocktailaria",
       "district": "Setúbal",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198783928%2F224174780255%2F1%2Foriginal.20261127-131826?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=92f10d696fd2b77a05565539dfdca472",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198783928%2F224174780255%2F1%2Foriginal.20261127-131826?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5ea09a6d9a072bbe4f5ba8d9fe6c928e",
       "ticketUrl": "https://www.eventbrite.com/e/aimas-most-wanted-a-stand-up-comedy-show-in-english-tickets-2005534120542",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -1245,6 +1311,17 @@
       "featured": false
     },
     {
+      "id": "eventbrite portugal-6fd34e3b0dc3",
+      "title": "[Lisbon] I AM THE MUSICAL - The Musical Comedy Show",
+      "dateTime": "2027-02-05T00:00:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200095477%2F1547471983853%2F1%2Foriginal.20261219-090809?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.475&fp-y=0.326&s=7ac58a74fb9c0be20e4b01825bce9ea0",
+      "ticketUrl": "https://www.eventbrite.de/e/lisbon-i-am-the-musical-the-musical-comedy-show-tickets-2007333257810",
+      "source": "Eventbrite Portugal",
+      "featured": false
+    },
+    {
       "id": "bol-12ca32d403f1",
       "title": "Diogo Batáguas - Optimista Céptico",
       "dateTime": "2027-02-05T21:30:00+00:00",
@@ -1327,7 +1404,7 @@
       "dateTime": "2027-02-12T00:00:00+00:00",
       "venue": "Auditório Francisco de Assis",
       "district": "Porto",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196358301%2F124277772125%2F1%2Foriginal.20261022-124750?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c5fc3a110efbf38324887241eb13f657",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196358301%2F124277772125%2F1%2Foriginal.20261022-124750?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f63639226c2a6b960866d5ac735e1de6",
       "ticketUrl": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-porto-tickets-2004484778933",
       "source": "Eventbrite Porto",
       "featured": false
@@ -1426,7 +1503,7 @@
       "dateTime": "2027-02-13T00:00:00+00:00",
       "venue": "Grande Auditório - ISCTE-IUL",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196358263%2F124277772125%2F1%2Foriginal.20261022-124700?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=df081048519fe70b59d6ea44f1f6eb5a",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196358263%2F124277772125%2F1%2Foriginal.20261022-124700?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6429ef5513baf6271c46fb95b0236a86",
       "ticketUrl": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-lisbon-tickets-2005149492108",
       "source": "Eventbrite",
       "featured": false
@@ -1481,7 +1558,7 @@
       "dateTime": "2027-02-14T00:00:00+00:00",
       "venue": "VidaMar Resort Hotel Madeira",
       "district": "Madeira",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196372526%2F124277772125%2F1%2Foriginal.20261022-154150?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bd0f3d190394ad3b1a6a17c6520b9912",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196372526%2F124277772125%2F1%2Foriginal.20261022-154150?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f6e4d4d985e9e19a4bd306617b6d6b88",
       "ticketUrl": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-funchal-tickets-1997035264234",
       "source": "Eventbrite Portugal",
       "featured": false
@@ -1789,7 +1866,7 @@
       "dateTime": "2027-03-05T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198526169%2F348352544189%2F1%2Foriginal.20261123-120122?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=25ef7aa67a47f8ede8022452faa7253e",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198526169%2F348352544189%2F1%2Foriginal.20261123-120122?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e50b78800b386141ff1a30e2ef71b38b",
       "ticketUrl": "https://www.eventbrite.com/e/that-girl-tickets-2005270689613",
       "source": "Eventbrite Lisboa",
       "featured": false
