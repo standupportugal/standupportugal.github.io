@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:24:56.502802+00:00",
+  "updatedAt": "2026-12-19T12:28:47.564704+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -2114,6 +2114,39 @@
       "featured": false
     },
     {
+      "id": "ticketline-8d45d6e64a52",
+      "title": "PORTO | CUBINHO AO VIVO",
+      "dateTime": "2027-04-07T21:00:00+00:00",
+      "venue": "Teatro Sá da Bandeira - Sala Principal",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110571/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-07-2100",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-258d5b538ca5",
+      "title": "PORTO | CUBINHO AO VIVO",
+      "dateTime": "2027-04-08T21:00:00+00:00",
+      "venue": "Teatro Sá da Bandeira - Sala Principal",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110571/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-08-2100",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-ee94f5c2cdda",
+      "title": "PORTO | CUBINHO AO VIVO",
+      "dateTime": "2027-04-09T21:00:00+00:00",
+      "venue": "Teatro Sá da Bandeira - Sala Principal",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110571/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-09-2100",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "bol-55a650f7e9a6",
       "title": "O CÉU PODE ESPERAR | Luana do Bem",
       "dateTime": "2027-04-09T21:30:00+00:00",
@@ -2133,6 +2166,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz159167.jpg?v=3",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/185116-amanha_nao_esta_certo_pedro_teixeira_da_mota-teatro_das_figuras/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "ticketline-6b0edab2c894",
+      "title": "PORTO | CUBINHO AO VIVO",
+      "dateTime": "2027-04-10T21:00:00+00:00",
+      "venue": "Teatro Sá da Bandeira - Sala Principal",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110571/cartaz.jpg",
+      "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-10-2100",
+      "source": "Ticketline",
       "featured": false
     },
     {
