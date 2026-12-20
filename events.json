@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:59:27.111828+00:00",
+  "updatedAt": "2026-12-20T21:14:45.707223+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -33,28 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-07-2100",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "viral agenda comédia-88248cc8b33d",
-      "title": "Teatro/comédia \"Bodas de Prata\"",
-      "dateTime": "2026-12-20T16:00:00+00:00",
-      "venue": "Centro Cultural de Vila Nova da Barquinha",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1900157-7a1607f42d4df92ef3d46a71881f41bc.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1900157/teatro-comedia-bodas-de-prata",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "bol-46ce6a9c6594",
-      "title": "VISEU | Quim Roscas & Zeca Estacionâncio",
-      "dateTime": "2026-12-20T18:00:00+00:00",
-      "venue": "AULA MAGNA IPV",
-      "district": "Viseu",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162305.jpg?v=7",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/188679-viseu_quim_roscas_zeca_estacionancio-aula_magna_ipv/",
-      "source": "BOL",
-      "featured": false
     },
     {
       "id": "ticketline-b0f4cde78ff4",
@@ -767,8 +745,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -956,6 +934,17 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110564/cartaz.jpg?rev=20261219005103",
       "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-open-mic-110564",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-84651265938b",
+      "title": "Noite e Dia",
+      "dateTime": "2027-01-19T21:30:00+00:00",
+      "venue": "Teatro Aveirense",
+      "district": "Aveiro",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1898941-41de88fc1f5d38ee00998e4de6789081-r.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1898941/noite-e-dia",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
