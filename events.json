@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:47:12.516461+00:00",
+  "updatedAt": "2026-12-20T16:59:27.111828+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -86,6 +86,17 @@
       "district": "Porto",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110213/cartaz.jpg?rev=20261219005103",
       "ticketUrl": "https://www.ticketline.pt/evento/cinema-bilhete-dourado-o-gato-do-chapeu-110213",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-31c0d7403ec7",
+      "title": "Luís De Matos | Impossível Ao Vivo",
+      "dateTime": "2026-12-20T21:30:00+00:00",
+      "venue": "Teatro Tivoli Bbva, Coliseu Porto Ageas, Cae - Grande Auditório...",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103082/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/luis-de-matos-impossivel-ao-vivo-103082",
       "source": "Ticketline",
       "featured": false
     },
@@ -756,8 +767,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -769,6 +780,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317773763/",
       "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "bol-2d7213b8e6ba",
+      "title": "Diogo Batáguas | Optimista Céptico",
+      "dateTime": "2027-01-15T21:30:00+00:00",
+      "venue": "CAE Vale de Cambra",
+      "district": "Aveiro",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162847.jpg?v=1",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -791,17 +813,6 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg?rev=20261219005103",
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108137",
       "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "bol-2d7213b8e6ba",
-      "title": "Diogo Batáguas | Optimista Céptico",
-      "dateTime": "2027-01-15T21:30:00+00:00",
-      "venue": "CAE Vale de Cambra",
-      "district": "Aveiro",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162847.jpg?v=1",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
       "featured": false
     },
     {
@@ -1614,8 +1625,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
