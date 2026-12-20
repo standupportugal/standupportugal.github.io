@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:59:11.940053+00:00",
+  "updatedAt": "2026-12-20T04:04:13.593958+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -35,270 +35,6 @@
       "featured": true
     },
     {
-      "id": "lisboa comedy club-72365d2419f2",
-      "title": "Noite de Stand-Up Comedy (1.ª Sessão)",
-      "dateTime": "2026-12-19T19:00:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-19-1900",
-      "source": "Lisboa Comedy Club",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-33d3b0a01ee1",
-      "title": "Life in Lisboa - A cultural comedy show in English",
-      "dateTime": "2026-12-19T20:30:00+00:00",
-      "venue": "Selva Comedy Cafe",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317415502/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-b7048f6f08a5",
-      "title": "Comedy Speakeasy!",
-      "dateTime": "2026-12-19T20:30:00+00:00",
-      "venue": "Xafarix Bar",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317812376/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "bol-b352e447826f",
-      "title": "Dark Comedy Sessions | Marcos Bilro e convidados",
-      "dateTime": "2026-12-19T21:00:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164281.png?v=2",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190926-dark_comedy_sessions_marcos_bilro_e_convidados-lisboa_comedy_club/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "ticketline-4d7c2bcb9c1a",
-      "title": "ANA GARCIA MARTINS | INSUFICIENTE",
-      "dateTime": "2026-12-19T21:00:00+00:00",
-      "venue": "Teatro Sá Da Bandeira - Sala Principal",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/105482/cartaz.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/ana-garcia-martins-insuficiente-105482/sessao/126987_58_1797714000",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-8c676eef360d",
-      "title": "Ana Garcia Martins | Insuficiente",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Teatro Sá Da Bandeira - Sala Principal",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/105482/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/ana-garcia-martins-insuficiente-105482",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-edf3dcd904d0",
-      "title": "Porto Comedy Room | Stand Up Comedy",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Hard Rock Cafe Porto, Pinguim Café | Bar/Pub, City Club, Dehouse...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-stand-up-comedy-101592",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "bol-c390b9d38998",
-      "title": "Morreram Todos!",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Centro Cultural Malaposta",
-      "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz160628.jpg?v=4",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/186784-morreram_todos-centro_cultural_malaposta/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "bol-05cc6ed73b86",
-      "title": "Marcelo Serrado | Terapia",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "TAGV",
-      "district": "Coimbra",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz158325.jpg?v=6",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/184205-marcelo_serrado_terapia-tagv/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "bol-4087e290841b",
-      "title": "VISEU | Quim Roscas & Zeca Estacionâncio",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "AULA MAGNA IPV",
-      "district": "Viseu",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162305.jpg?v=7",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/188679-viseu_quim_roscas_zeca_estacionancio-aula_magna_ipv/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "agenda cultural porto-ec44c296ea55",
-      "title": "CHIADO COMEDY CLUB | Humor Negro",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Teatro Sá da Bandeira - Estúdio Latino",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2025/02/HUMOR-NEGRO-e1753263427391.jpg",
-      "ticketUrl": "https://ticketline.sapo.pt/evento/humor-negro-chiado-comedy-club-77212",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-bb8e36ee969a",
-      "title": "Crivo",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Cine-Teatro Turim",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106615/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/crivo-106615",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-c344428c6d3d",
-      "title": "Interdito Stand Up Comedy",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Ipdj Parque Das Nações",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109555/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/v2-interdito-stand-up-comedy-442",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-a19b5de8ebd6",
-      "title": "Joana Miranda & Convidados",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Auditório Biblioteca Municipal Orlando Ribeiro ( Lumiar), Expoeste...",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108844/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/joana-miranda-convidados-108844",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-20c475f087b3",
-      "title": "Life In Lisboa | Comedy In English",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Selva Comedy Cafe",
-      "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108081/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/life-in-lisboa-comedy-in-english-108081",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-05ee64d8a6c0",
-      "title": "Jel | Quem Te Viu E Quem Te Vê",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Centro Cultural Do Cartaxo, Círculo Cultural Scalabitano,...",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106380/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/jel-quem-te-viu-e-quem-te-ve-106380",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-980d4a4ecd14",
-      "title": "Stand Up Comedy | Hard Rock Café - Porto Comedy Room",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Hard Rock Cafe Porto",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/2c73e1435f0dbc1aa00970202d36e5ca-md.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/noites-de-comedia-90587",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-3b8bf3a48f6f",
-      "title": "Auchan Live | Academia Alfragide",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Academia Auchan Live | Loja De Alfragide",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/98107/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/auchan-live-academia-alfragide-98107",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-e6733e123ba6",
-      "title": "Partida, Lagarta, Fugida!",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Teatro De Vila Real - Caixa De Palco",
-      "district": "Vila Real",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108069/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/partida-lagarta-fugida-108069",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-c184ad7a85a9",
-      "title": "A Bola Negra",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108923/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/a-bola-negra-108923",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-df5f9f0b4c3e",
-      "title": "Luís De Matos | Impossível Ao Vivo",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Teatro Tivoli Bbva, Coliseu Porto Ageas, Cae - Grande Auditório...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103082/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/luis-de-matos-impossivel-ao-vivo-103082",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "lisboa comedy club-f41a60089444",
-      "title": "Noite de Stand-Up Comedy (2.ª Sessão)",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-19-2130",
-      "source": "Lisboa Comedy Club",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-494e3c189c15",
-      "title": "O AMOR É ASSIM... João Baião & FERNANDO GOMES",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "TMG Teatro Municipal da Guarda",
-      "district": "Guarda",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1863839-401bc1d105a5a88eb5551de4878730ad.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1863839/o-amor-e-assim-joao-baiao-fernando-gomes",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-cd082d6744e0",
-      "title": "Teatro de Revista \"Deus nos livre das más línguas\"",
-      "dateTime": "2026-12-19T21:30:00+00:00",
-      "venue": "Cine-Teatro Garrett",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1898141-3e9919cd4f7d81064ea2dafd25260ef2.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1898141/teatro-de-revista-deus-nos-livre-das-mas-linguas",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
       "id": "viral agenda comédia-88248cc8b33d",
       "title": "Teatro/comédia \"Bodas de Prata\"",
       "dateTime": "2026-12-20T16:00:00+00:00",
@@ -307,6 +43,50 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1900157-7a1607f42d4df92ef3d46a71881f41bc.jpeg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1900157/teatro-comedia-bodas-de-prata",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "bol-46ce6a9c6594",
+      "title": "VISEU | Quim Roscas & Zeca Estacionâncio",
+      "dateTime": "2026-12-20T18:00:00+00:00",
+      "venue": "AULA MAGNA IPV",
+      "district": "Viseu",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162305.jpg?v=7",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/188679-viseu_quim_roscas_zeca_estacionancio-aula_magna_ipv/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "ticketline-b0f4cde78ff4",
+      "title": "Ana Garcia Martins | Insuficiente",
+      "dateTime": "2026-12-20T21:30:00+00:00",
+      "venue": "",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/105482/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/ana-garcia-martins-insuficiente-105482",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-f2175b1da9b3",
+      "title": "Auchan Live | Academia Alfragide",
+      "dateTime": "2026-12-20T21:30:00+00:00",
+      "venue": "Academia Auchan Live | Loja De Alfragide",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/98107/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/auchan-live-academia-alfragide-98107",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-78b9973028bf",
+      "title": "Cinema Bilhete Dourado | O Gato Do Chapéu",
+      "dateTime": "2026-12-20T21:30:00+00:00",
+      "venue": "Auditório Municipal De Gondomar",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110213/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/cinema-bilhete-dourado-o-gato-do-chapeu-110213",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -519,6 +299,28 @@
       "featured": false
     },
     {
+      "id": "ticketline-c613fc868301",
+      "title": "Porto Comedy Room | Stand Up Comedy",
+      "dateTime": "2026-12-26T21:30:00+00:00",
+      "venue": "Hard Rock Cafe Porto, Pinguim Café | Bar/Pub, City Club, Dehouse...",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-stand-up-comedy-101592",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-2e8b3cde576d",
+      "title": "Jel | Quem Te Viu E Quem Te Vê",
+      "dateTime": "2026-12-26T21:30:00+00:00",
+      "venue": "Centro Cultural Do Cartaxo, Círculo Cultural Scalabitano,...",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106380/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/jel-quem-te-viu-e-quem-te-ve-106380",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "ticketline-ab6bbf99281b",
       "title": "Especial Natal 2026 | Etc E Tal",
       "dateTime": "2026-12-26T21:30:00+00:00",
@@ -549,17 +351,6 @@
       "imageUrl": "",
       "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-26-2130",
       "source": "Lisboa Comedy Club",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-516b8745544e",
-      "title": "JEL | Quem te viu e quem te vê",
-      "dateTime": "2026-12-26T21:30:00+00:00",
-      "venue": "CriArte by Cascais Jovem",
-      "district": "Lisboa",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/f5c3ca664349cdba7898eb7f002fdccb-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1831521/jel-quem-te-viu-e-quem-te-ve",
-      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -871,6 +662,28 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-71e577cc7776",
+      "title": "Diogo Batáguas - Optimista Céptico",
+      "dateTime": "2027-01-12T21:30:00+00:00",
+      "venue": "Teatro José Lúcio da Silva",
+      "district": "Leiria",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1832690-5b5c480ab3e48954b297421ec7ad7598.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1832690/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-7400fee92396",
+      "title": "LISBOA | MAIOR FÃ – TIAGO ALMEIDA",
+      "dateTime": "2027-01-13T21:00:00+00:00",
+      "venue": "Teatro Tivoli BBVA",
+      "district": "Lisboa",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1869079-66105bb4837f4f412cd346a857f870e6.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1869079/lisboa-maior-fa-tiago-almeida",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "ticketline-00b532e8ad08",
       "title": "Maior Fã - Tiago Almeida",
       "dateTime": "2027-01-13T21:30:00+00:00",
@@ -904,6 +717,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-e30b2a0886e0",
+      "title": "CALDEIRAS COMEDY CLUB | STAND-UP COMEDY",
+      "dateTime": "2027-01-14T21:00:00+00:00",
+      "venue": "Casa das Caldeiras",
+      "district": "Coimbra",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/47c33a0534570ee9bf7e380c55f23b92-md.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1893987/caldeiras-comedy-club-stand-up-comedy",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "bol-0ead09d5ef42",
       "title": "PALMELA | Roscas & Estacionâncio",
       "dateTime": "2027-01-14T21:30:00+00:00",
@@ -926,6 +750,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-9c4ce34634fc",
+      "title": "Diogo Batáguas Optimista Céptico",
+      "dateTime": "2027-01-15T00:00:00+00:00",
+      "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "meetup lisboa-f2de8fec303a",
       "title": "Dan Burt and Friends - English comedy in a chill cafe",
       "dateTime": "2027-01-15T20:30:00+00:00",
@@ -934,6 +769,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317773763/",
       "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "ticketline-5bc6f2a3310b",
+      "title": "Joana Miranda & Convidados",
+      "dateTime": "2027-01-15T21:30:00+00:00",
+      "venue": "Auditório Biblioteca Municipal Orlando Ribeiro ( Lumiar), Expoeste...",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108844/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/joana-miranda-convidados-108844",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -959,6 +805,28 @@
       "featured": false
     },
     {
+      "id": "ticketline-7c7a16fd6324",
+      "title": "Chiado Comedy Club | Humor Negro",
+      "dateTime": "2027-01-15T21:30:00+00:00",
+      "venue": "Teatro Sá Da Bandeira | Sala Estudio Latino | Porto",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/77212/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/humor-negro-chiado-comedy-club-77212",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-c27328a0797c",
+      "title": "Autonomia 72",
+      "dateTime": "2027-01-15T21:30:00+00:00",
+      "venue": "Casa das Artes de Vila Nova de Famalicão",
+      "district": "Braga",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1899220-a7ea1194845fccd3738a622475ed07ac.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1899220/autonomia-72",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "bol-40dbd56a398c",
       "title": "ÉVORA | HUGO SOUSA: AQUI ENTRE NÓS",
       "dateTime": "2027-01-16T19:00:00+00:00",
@@ -967,6 +835,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz157184.jpg?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/182882-evora_hugo_sousa_aqui_entre_nos-universidade_de_evora/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "ticketline-4677f1737993",
+      "title": "Life In Lisboa | Comedy In English",
+      "dateTime": "2027-01-16T21:30:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108081/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/life-in-lisboa-comedy-in-english-108081",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1022,6 +901,28 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/105166/cartaz.jpg?rev=20261219005103",
       "ticketUrl": "https://www.ticketline.pt/evento/optimista-ceptico-diogo-bataguas-105166",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-71834a7b7e7e",
+      "title": "SAÍDA DE EMERGÊNCIA",
+      "dateTime": "2027-01-16T21:30:00+00:00",
+      "venue": "AMAL - Associação Musical e Artística Lourinhanense",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1900085-eeb134e362a9f0bfb309c4e3be57562f.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1900085/saida-de-emergencia",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-03191d3c01f1",
+      "title": "Quem Matou o Clarinete",
+      "dateTime": "2027-01-17T16:00:00+00:00",
+      "venue": "Fórum Municipal Luísa Todi - Setúbal",
+      "district": "Setúbal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1898001-f8f04908fcd8339083dc66375e19df64.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1898001/quem-matou-o-clarinete",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
