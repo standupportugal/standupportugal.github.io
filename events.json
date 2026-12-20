@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:04:13.593958+00:00",
+  "updatedAt": "2026-12-20T11:47:12.516461+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -189,14 +189,14 @@
       "featured": false
     },
     {
-      "id": "viral agenda comédia-66fa14a5b87d",
-      "title": "Comedy Sessions @CastleRock",
+      "id": "agenda cultural porto-7eb468d31b62",
+      "title": "CastleRock Comedy Sessions",
       "dateTime": "2026-12-22T21:30:00+00:00",
       "venue": "CastleRock Pub & Hotel",
       "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1899227-34e3541011645cf6d6141153a4777053.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1899227/comedy-sessions-castlerock",
-      "source": "Viral Agenda Comédia",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/IMG-20261212-WA0027.jpg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/castlerock-comedy-sessions-8/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -756,8 +756,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -921,8 +921,8 @@
       "venue": "Fórum Municipal Luísa Todi - Setúbal",
       "district": "Setúbal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1898001-f8f04908fcd8339083dc66375e19df64.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1898001/quem-matou-o-clarinete",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190777-quem_matou_o_clarinete_opera_thriller-forum_luisa_todi/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1614,8 +1614,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
