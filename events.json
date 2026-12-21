@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:37:27.777262+00:00",
+  "updatedAt": "2026-12-21T14:33:21.055778+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -365,6 +365,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-29c362c810e9",
+      "title": "Exibição do filme 'Noite Violenta 2'",
+      "dateTime": "2026-12-26T22:00:00+00:00",
+      "venue": "Casa das Artes de Arcos de Valdevez",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1902258-ca4b23a916ae2211939be0c7673c2d59.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1902258/exibicao-do-filme-noite-violenta-2",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "eventbrite portugal-83c75f894e41",
       "title": "English Comedy Night",
       "dateTime": "2026-12-27T00:00:00+00:00",
@@ -607,6 +618,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-ffde09ff7604",
+      "title": "O Inspector Geral | 9/JAN",
+      "dateTime": "2027-01-09T21:30:00+00:00",
+      "venue": "Teatro Municipal de Vila Real",
+      "district": "Vila Real",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1902273-56307ccf7a708a47eb44b2172bcd742c.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1902273/o-inspector-geral-9-jan",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "eventbrite lisboa-39d7436ed4d8",
       "title": "Lisbon's Up and Coming Comics - New Jokes and Fun Prizes - English Comedy",
       "dateTime": "2027-01-10T00:00:00+00:00",
@@ -662,6 +684,28 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-424ccb8c3c65",
+      "title": "Lançamento e Exposição de \"Os Melhores Cartoons do Ano\"",
+      "dateTime": "2027-01-12T18:30:00+00:00",
+      "venue": "Âmbito Cultural El Corte Inglés Lisboa",
+      "district": "Lisboa",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1900892-ce55a980fb49ee1be9ecbc47bcc9a951.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1900892/lancamento-e-exposicao-de-os-melhores-cartoons-do-ano",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-8f56e9dacf26",
+      "title": "Sitio do Costume",
+      "dateTime": "2027-01-12T20:30:00+00:00",
+      "venue": "Sitio do Costume",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/5d2d8bf1a2c823ca96025a64e099c134-md.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1902417/sitio-do-costume",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "bol-43b8812c6110",
       "title": "COM CALMA COMEDY SESSIONS | AVENIDAS NOVAS",
       "dateTime": "2027-01-12T21:00:00+00:00",
@@ -680,6 +724,17 @@
       "district": "Leiria",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1832690-5b5c480ab3e48954b297421ec7ad7598.png",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1832690/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-11711c065eab",
+      "title": "Farsa de Inês Pereira | 13/JAN",
+      "dateTime": "2027-01-13T10:30:00+00:00",
+      "venue": "Teatro Municipal de Vila Real",
+      "district": "Vila Real",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1902272-b7b2258285729f3d9980d335a166ff6a.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1902272/farsa-de-ines-pereira-13-jan",
       "source": "Viral Agenda Comédia",
       "featured": false
     },
@@ -767,8 +822,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1264,6 +1319,17 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg",
       "ticketUrl": "https://www.ticketline.pt/evento/en-passant-carlos-contente-108480",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-a08deb47f766",
+      "title": "Decolonized: Lisbon - StandUp Comedy in English",
+      "dateTime": "2027-02-04T20:30:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317902079/",
+      "source": "Meetup Lisboa",
       "featured": false
     },
     {
