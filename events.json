@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:14:45.707223+00:00",
+  "updatedAt": "2026-12-21T04:37:27.777262+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -35,50 +35,6 @@
       "featured": true
     },
     {
-      "id": "ticketline-b0f4cde78ff4",
-      "title": "Ana Garcia Martins | Insuficiente",
-      "dateTime": "2026-12-20T21:30:00+00:00",
-      "venue": "",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/105482/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/ana-garcia-martins-insuficiente-105482",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-f2175b1da9b3",
-      "title": "Auchan Live | Academia Alfragide",
-      "dateTime": "2026-12-20T21:30:00+00:00",
-      "venue": "Academia Auchan Live | Loja De Alfragide",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/98107/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/auchan-live-academia-alfragide-98107",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-78b9973028bf",
-      "title": "Cinema Bilhete Dourado | O Gato Do Chapéu",
-      "dateTime": "2026-12-20T21:30:00+00:00",
-      "venue": "Auditório Municipal De Gondomar",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110213/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/cinema-bilhete-dourado-o-gato-do-chapeu-110213",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-31c0d7403ec7",
-      "title": "Luís De Matos | Impossível Ao Vivo",
-      "dateTime": "2026-12-20T21:30:00+00:00",
-      "venue": "Teatro Tivoli Bbva, Coliseu Porto Ageas, Cae - Grande Auditório...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103082/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/luis-de-matos-impossivel-ao-vivo-103082",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "meetup lisboa-7fb71078d230",
       "title": "Republic of Comedy OPEN MIC!",
       "dateTime": "2026-12-21T20:30:00+00:00",
@@ -101,6 +57,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-e453307c40c8",
+      "title": "Auchan Live | Academia Alfragide",
+      "dateTime": "2026-12-21T21:30:00+00:00",
+      "venue": "Academia Auchan Live | Loja De Alfragide",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/98107/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/auchan-live-academia-alfragide-98107",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "ticketline-adb68260b565",
       "title": "O Bairro Da Comédia | Open Mic",
       "dateTime": "2026-12-21T21:30:00+00:00",
@@ -108,6 +75,61 @@
       "district": "Portugal",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110082/cartaz.jpg?rev=20261219005103",
       "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-open-mic-110082",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-4df1005ce78d",
+      "title": "Natal Serrano 2026",
+      "dateTime": "2026-12-21T21:30:00+00:00",
+      "venue": "Mercado Municipal De Pampilhosa Da Serra",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110301/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/natal-serrano-2026-110301",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-67e5a3f05c16",
+      "title": "Parque Dos Sonhos 2026",
+      "dateTime": "2026-12-21T21:30:00+00:00",
+      "venue": "Parque Municipal Da Chamusca",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110314/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/parque-dos-sonhos-2026-110314",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-f2fa6137befc",
+      "title": "O Canto Das Florestas",
+      "dateTime": "2026-12-21T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110125/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/o-canto-das-florestas-110125",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-3be8df5c4ffc",
+      "title": "Enkantos - Onde Os Bonecos Ganham Vida",
+      "dateTime": "2026-12-21T21:30:00+00:00",
+      "venue": "Fórum Braga - Recinto Exterior",
+      "district": "Braga",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110252/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/enkantos-onde-os-bonecos-ganham-vida-110252",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-d79612081184",
+      "title": "Club Kid",
+      "dateTime": "2026-12-21T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109869/cartaz.jpg?rev=20261219005103",
+      "ticketUrl": "https://www.ticketline.pt/evento/club-kid-109869",
       "source": "Ticketline",
       "featured": false
     },
@@ -745,8 +767,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
