@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T00:12:38.975215+00:00",
+  "updatedAt": "2026-12-22T13:41:01.678171+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -475,6 +475,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-70b71a04545c",
+      "title": "Casa Da Discórdia - Nº 90",
+      "dateTime": "2027-01-06T21:30:00+00:00",
+      "venue": "Poolside Hub",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/111178/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/casa-da-discordia-n-90-111178",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "meetup porto-b093e20285c2",
       "title": "ENGLISH STAND UP COMEDY OPEN MIC @Aveiro",
       "dateTime": "2027-01-06T21:30:00+00:00",
@@ -684,6 +695,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-620536cc44e6",
+      "title": "Ritual Comedy Club",
+      "dateTime": "2027-01-12T21:30:00+00:00",
+      "venue": "Baza & A Fechada",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110232/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/ritual-comedy-club-110232",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "viral agenda comédia-71e577cc7776",
       "title": "Diogo Batáguas - Optimista Céptico",
       "dateTime": "2027-01-12T21:30:00+00:00",
@@ -789,8 +811,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1047,17 +1069,6 @@
       "featured": false
     },
     {
-      "id": "ticketline-a2066ca12bc9",
-      "title": "Humor Negro | Marco Pedrosa",
-      "dateTime": "2027-01-22T21:30:00+00:00",
-      "venue": "Museu Da Farmácia - Auditório",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108510/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/humor-negro-marco-pedrosa-108510",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "bol-475ff00b9532",
       "title": "DIOGO BATÁGUAS | OPTIMISTA CÉPTICO",
       "dateTime": "2027-01-22T21:30:00+00:00",
@@ -1179,6 +1190,17 @@
       "featured": false
     },
     {
+      "id": "bol-6a7dedfce399",
+      "title": "TIAGO ALMEIDA | MAIOR FÃ",
+      "dateTime": "2027-01-27T21:30:00+00:00",
+      "venue": "Theatro Gil Vicente",
+      "district": "Braga",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz164653.jpg?v=3",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191385-tiago_almeida_maior_fa-theatro_gil_vicente/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "ticketline-231267d809bf",
       "title": "Nilton A Solo | Quintas Cheias De Graça",
       "dateTime": "2027-01-28T21:30:00+00:00",
@@ -1289,6 +1311,28 @@
       "featured": false
     },
     {
+      "id": "ticketline-05a384f9beab",
+      "title": "Chiado Comedy Club | Humor Negro",
+      "dateTime": "2027-01-30T21:30:00+00:00",
+      "venue": "Teatro Bocage | Lisboa",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/78074/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-78074",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-a03784ccd39d",
+      "title": "Massa Mãe",
+      "dateTime": "2027-02-03T21:30:00+00:00",
+      "venue": "Teatro Municipal De Bragança",
+      "district": "Bragança",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109843/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/massa-mae-109843",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "meetup lisboa-a08deb47f766",
       "title": "Decolonized: Lisbon - StandUp Comedy in English",
       "dateTime": "2027-02-04T20:30:00+00:00",
@@ -1297,6 +1341,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317902079/",
       "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "ticketline-4c02087a526b",
+      "title": "Humor Negro",
+      "dateTime": "2027-02-04T21:30:00+00:00",
+      "venue": "Teatro Municipal De Bragança",
+      "district": "Bragança",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109846/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/humor-negro-109846",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1319,6 +1374,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz162287.jpg?v=3",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/188655-diogo_bataguas_optimista_ceptico-centro_cultural_paredes/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "ticketline-702a19ec75a6",
+      "title": "Já Foste",
+      "dateTime": "2027-02-05T21:30:00+00:00",
+      "venue": "Teatro Municipal De Bragança",
+      "district": "Bragança",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109868/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/ja-foste-109868",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1377,6 +1443,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-36a2cf1f7ece",
+      "title": "One (Her)Man Show",
+      "dateTime": "2027-02-06T21:30:00+00:00",
+      "venue": "Teatro Municipal De Bragança",
+      "district": "Bragança",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109871/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/one-her-man-show-109871",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "bol-321f11fa97f1",
       "title": "Raphael Ghanem | O Rugido do Leão | Stand Up Comedy",
       "dateTime": "2027-02-11T18:30:00+00:00",
@@ -1429,6 +1506,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317724841/",
       "source": "Meetup Porto",
+      "featured": false
+    },
+    {
+      "id": "ticketline-a1167d3bb408",
+      "title": "Humor Negro | Marco Pedrosa",
+      "dateTime": "2027-02-12T21:30:00+00:00",
+      "venue": "Museu Da Farmácia - Auditório",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108510/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/humor-negro-marco-pedrosa-108510",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1614,8 +1702,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1669,8 +1757,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1846,17 +1934,6 @@
       "district": "Portugal",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110450/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/sor-miguel-bicalho-110450",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-f09307373412",
-      "title": "Chiado Comedy Club | Humor Negro",
-      "dateTime": "2027-02-27T21:30:00+00:00",
-      "venue": "Teatro Bocage | Lisboa",
-      "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/78074/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-78074",
       "source": "Ticketline",
       "featured": false
     },
