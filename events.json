@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:33:21.055778+00:00",
+  "updatedAt": "2026-12-22T00:12:38.975215+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -35,102 +35,14 @@
       "featured": true
     },
     {
-      "id": "meetup lisboa-7fb71078d230",
-      "title": "Republic of Comedy OPEN MIC!",
-      "dateTime": "2026-12-21T20:30:00+00:00",
-      "venue": "Xafarix Bar",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317813184/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "bol-d9bc83bcb900",
+      "id": "bol-ade9b73bb1f6",
       "title": "\"TERAPIA\" com MARCELO SERRADO",
-      "dateTime": "2026-12-21T21:00:00+00:00",
+      "dateTime": "2026-12-22T19:00:00+00:00",
       "venue": "Cinema São Jorge .",
       "district": "Lisboa",
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz158410.jpg?v=4",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/184304-terapia_com_marcelo_serrado-cinema_sao_jorge/",
       "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "ticketline-e453307c40c8",
-      "title": "Auchan Live | Academia Alfragide",
-      "dateTime": "2026-12-21T21:30:00+00:00",
-      "venue": "Academia Auchan Live | Loja De Alfragide",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/98107/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/auchan-live-academia-alfragide-98107",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-adb68260b565",
-      "title": "O Bairro Da Comédia | Open Mic",
-      "dateTime": "2026-12-21T21:30:00+00:00",
-      "venue": "Alface Hall",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110082/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-open-mic-110082",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-4df1005ce78d",
-      "title": "Natal Serrano 2026",
-      "dateTime": "2026-12-21T21:30:00+00:00",
-      "venue": "Mercado Municipal De Pampilhosa Da Serra",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110301/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/natal-serrano-2026-110301",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-67e5a3f05c16",
-      "title": "Parque Dos Sonhos 2026",
-      "dateTime": "2026-12-21T21:30:00+00:00",
-      "venue": "Parque Municipal Da Chamusca",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110314/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/parque-dos-sonhos-2026-110314",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-f2fa6137befc",
-      "title": "O Canto Das Florestas",
-      "dateTime": "2026-12-21T21:30:00+00:00",
-      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110125/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/o-canto-das-florestas-110125",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-3be8df5c4ffc",
-      "title": "Enkantos - Onde Os Bonecos Ganham Vida",
-      "dateTime": "2026-12-21T21:30:00+00:00",
-      "venue": "Fórum Braga - Recinto Exterior",
-      "district": "Braga",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110252/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/enkantos-onde-os-bonecos-ganham-vida-110252",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-d79612081184",
-      "title": "Club Kid",
-      "dateTime": "2026-12-21T21:30:00+00:00",
-      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109869/cartaz.jpg?rev=20261219005103",
-      "ticketUrl": "https://www.ticketline.pt/evento/club-kid-109869",
-      "source": "Ticketline",
       "featured": false
     },
     {
@@ -189,13 +101,57 @@
       "featured": false
     },
     {
+      "id": "ticketline-9be25633f964",
+      "title": "Natal Serrano 2026",
+      "dateTime": "2026-12-22T21:30:00+00:00",
+      "venue": "Mercado Municipal De Pampilhosa Da Serra",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110301/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/natal-serrano-2026-110301",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-35f1bee6bd67",
+      "title": "Parque Dos Sonhos 2026",
+      "dateTime": "2026-12-22T21:30:00+00:00",
+      "venue": "Parque Municipal Da Chamusca",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110314/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/parque-dos-sonhos-2026-110314",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-661a741354e5",
+      "title": "Enkantos - Onde Os Bonecos Ganham Vida",
+      "dateTime": "2026-12-22T21:30:00+00:00",
+      "venue": "Fórum Braga - Recinto Exterior",
+      "district": "Braga",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110252/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/enkantos-onde-os-bonecos-ganham-vida-110252",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "ticketline-2f8a7436d447",
       "title": "Guilherme Duarte | Testes De Stand-Up",
       "dateTime": "2026-12-22T21:30:00+00:00",
       "venue": "Cine Incrível - Almada, Maxime Restaurante Bar (Lisboa)",
       "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107784/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107784/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/guilherme-duarte-testes-de-standup-107784",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-fefffd1a3688",
+      "title": "Minotauro",
+      "dateTime": "2026-12-22T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110530/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/minotauro-110530",
       "source": "Ticketline",
       "featured": false
     },
@@ -315,7 +271,7 @@
       "dateTime": "2026-12-26T21:30:00+00:00",
       "venue": "Hard Rock Cafe Porto, Pinguim Café | Bar/Pub, City Club, Dehouse...",
       "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-stand-up-comedy-101592",
       "source": "Ticketline",
       "featured": false
@@ -326,7 +282,7 @@
       "dateTime": "2026-12-26T21:30:00+00:00",
       "venue": "Centro Cultural Do Cartaxo, Círculo Cultural Scalabitano,...",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106380/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106380/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/jel-quem-te-viu-e-quem-te-ve-106380",
       "source": "Ticketline",
       "featured": false
@@ -337,7 +293,7 @@
       "dateTime": "2026-12-26T21:30:00+00:00",
       "venue": "Teatro Sá Da Bandeira - Sala Principal",
       "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108992/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108992/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/especial-natal-2026-etc-e-tal-108992",
       "source": "Ticketline",
       "featured": false
@@ -348,7 +304,7 @@
       "dateTime": "2026-12-26T21:30:00+00:00",
       "venue": "Anexxo - Sintra",
       "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/99603/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/99603/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-99603",
       "source": "Ticketline",
       "featured": false
@@ -425,7 +381,7 @@
       "dateTime": "2026-12-28T21:30:00+00:00",
       "venue": "Alface Hall",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110083/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110083/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-110083",
       "source": "Ticketline",
       "featured": false
@@ -436,7 +392,7 @@
       "dateTime": "2026-12-28T21:30:00+00:00",
       "venue": "Teatro Sá Da Bandeira | Sala Estudio Latino | Porto, Teatro Da...",
       "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/104663/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/104663/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/secret-stuff-comedy-club-104663",
       "source": "Ticketline",
       "featured": false
@@ -491,7 +447,7 @@
       "dateTime": "2027-01-04T21:30:00+00:00",
       "venue": "Alface Hall",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110561/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110561/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-110561",
       "source": "Ticketline",
       "featured": false
@@ -513,7 +469,7 @@
       "dateTime": "2027-01-06T21:30:00+00:00",
       "venue": "Teatro De Vila Real - Grande Auditório",
       "district": "Vila Real",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107935/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107935/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/massa-mae-diogo-faro-107935",
       "source": "Ticketline",
       "featured": false
@@ -579,7 +535,7 @@
       "dateTime": "2027-01-08T21:30:00+00:00",
       "venue": "Teatro A Barraca",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/95597/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/95597/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/domino-s-comedy-club-95597",
       "source": "Ticketline",
       "featured": false
@@ -612,7 +568,7 @@
       "dateTime": "2027-01-09T21:30:00+00:00",
       "venue": "Te-Ato | Leiria",
       "district": "Leiria",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/90459/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/90459/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-90459",
       "source": "Ticketline",
       "featured": false
@@ -651,12 +607,23 @@
       "featured": false
     },
     {
+      "id": "meetup lisboa-60aeda6e6861",
+      "title": "Lisbon's Up and Coming Comics - New Jokes and Fun Prizes - English Comedy",
+      "dateTime": "2027-01-10T18:00:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317911683/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
       "id": "ticketline-719075d7ca54",
       "title": "O Bairro Da Comédia",
       "dateTime": "2027-01-11T21:30:00+00:00",
       "venue": "Alface Hall",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110563/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110563/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-110563",
       "source": "Ticketline",
       "featured": false
@@ -755,7 +722,7 @@
       "dateTime": "2027-01-13T21:30:00+00:00",
       "venue": "Teatro Sá Da Bandeira - Sala Principal, Teatro Tivoli Bbva,...",
       "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103658/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103658/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/maior-fa-tiago-almeida-103658",
       "source": "Ticketline",
       "featured": false
@@ -822,8 +789,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -854,7 +821,7 @@
       "dateTime": "2027-01-15T21:30:00+00:00",
       "venue": "Auditório Biblioteca Municipal Orlando Ribeiro ( Lumiar), Expoeste...",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108844/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108844/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/joana-miranda-convidados-108844",
       "source": "Ticketline",
       "featured": false
@@ -865,7 +832,7 @@
       "dateTime": "2027-01-15T21:30:00+00:00",
       "venue": "Teatro Cinema De Fafe, Teatro Sá Da Bandeira - Sala Principal,...",
       "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108137/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/carlos-contente-en-passant-108137",
       "source": "Ticketline",
       "featured": false
@@ -876,7 +843,7 @@
       "dateTime": "2027-01-15T21:30:00+00:00",
       "venue": "Teatro Sá Da Bandeira | Sala Estudio Latino | Porto",
       "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/77212/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/77212/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/humor-negro-chiado-comedy-club-77212",
       "source": "Ticketline",
       "featured": false
@@ -909,7 +876,7 @@
       "dateTime": "2027-01-16T21:30:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108081/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108081/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/life-in-lisboa-comedy-in-english-108081",
       "source": "Ticketline",
       "featured": false
@@ -953,7 +920,7 @@
       "dateTime": "2027-01-16T21:30:00+00:00",
       "venue": "Centro Cultural De Cascais",
       "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110065/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110065/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-110065",
       "source": "Ticketline",
       "featured": false
@@ -964,7 +931,7 @@
       "dateTime": "2027-01-16T21:30:00+00:00",
       "venue": "Super Bock Arena - Pavilhão Rosa Mota, Sagres Campo Pequeno, Forum...",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/105166/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/105166/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/optimista-ceptico-diogo-bataguas-105166",
       "source": "Ticketline",
       "featured": false
@@ -1008,7 +975,7 @@
       "dateTime": "2027-01-18T21:30:00+00:00",
       "venue": "Alface Hall",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110564/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110564/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-open-mic-110564",
       "source": "Ticketline",
       "featured": false
@@ -1030,7 +997,7 @@
       "dateTime": "2027-01-20T21:30:00+00:00",
       "venue": "Teatro Villaret",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109946/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109946/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/um-serao-com-pedro-tochas-109946",
       "source": "Ticketline",
       "featured": false
@@ -1052,7 +1019,7 @@
       "dateTime": "2027-01-21T21:30:00+00:00",
       "venue": "Tasca Das Artes",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107860/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107860/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/rumor-comedy-club-107860",
       "source": "Ticketline",
       "featured": false
@@ -1085,7 +1052,7 @@
       "dateTime": "2027-01-22T21:30:00+00:00",
       "venue": "Museu Da Farmácia - Auditório",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108510/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108510/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/humor-negro-marco-pedrosa-108510",
       "source": "Ticketline",
       "featured": false
@@ -1162,7 +1129,7 @@
       "dateTime": "2027-01-23T21:30:00+00:00",
       "venue": "Auditorio Ipdj | Faro",
       "district": "Faro",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/80775/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/80775/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-80775",
       "source": "Ticketline",
       "featured": false
@@ -1184,7 +1151,7 @@
       "dateTime": "2027-01-25T21:30:00+00:00",
       "venue": "Alface Hall",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110565/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110565/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-110565",
       "source": "Ticketline",
       "featured": false
@@ -1195,7 +1162,7 @@
       "dateTime": "2027-01-26T21:30:00+00:00",
       "venue": "Nope Bar",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110013/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110013/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/pedro-correia-pode-ser-que-deia-110013",
       "source": "Ticketline",
       "featured": false
@@ -1217,7 +1184,7 @@
       "dateTime": "2027-01-28T21:30:00+00:00",
       "venue": "Teatro Aveirense - Sala Estúdio",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110438/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110438/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/nilton-a-solo-quintas-cheias-de-graca-110438",
       "source": "Ticketline",
       "featured": false
@@ -1239,7 +1206,7 @@
       "dateTime": "2027-01-29T21:30:00+00:00",
       "venue": "Time Out Market - Estúdio Time Out",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109325/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109325/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/nasser-al-rayess-109325",
       "source": "Ticketline",
       "featured": false
@@ -1250,7 +1217,7 @@
       "dateTime": "2027-01-29T21:30:00+00:00",
       "venue": "Bombeiros De Carcavelos E São Domingos De Rana",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/102980/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/102980/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-102980",
       "source": "Ticketline",
       "featured": false
@@ -1261,7 +1228,7 @@
       "dateTime": "2027-01-29T21:30:00+00:00",
       "venue": "Centro Cultural De Mirandela",
       "district": "Bragança",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110201/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110201/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/mirandela-roscas-estacionancio-110201",
       "source": "Ticketline",
       "featured": false
@@ -1294,7 +1261,7 @@
       "dateTime": "2027-01-30T21:30:00+00:00",
       "venue": "Auditorio Ipdj | Faro",
       "district": "Faro",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108517/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108517/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/humor-negro-marco-pedrosa-108517",
       "source": "Ticketline",
       "featured": false
@@ -1305,7 +1272,7 @@
       "dateTime": "2027-01-30T21:30:00+00:00",
       "venue": "Auditorio Ipdj | Faro",
       "district": "Faro",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/100521/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/100521/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/o-que-eles-falam-delas-100521",
       "source": "Ticketline",
       "featured": false
@@ -1393,7 +1360,7 @@
       "dateTime": "2027-02-06T21:30:00+00:00",
       "venue": "Círculo Cultural Scalabitano",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/102979/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/102979/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-102979",
       "source": "Ticketline",
       "featured": false
@@ -1404,7 +1371,7 @@
       "dateTime": "2027-02-06T21:30:00+00:00",
       "venue": "Conservatório De Música De Coimbra, Auditório Pedro Ruivo (Faro),...",
       "district": "Coimbra",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/104450/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/104450/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/mono-andre-pinheiro-104450",
       "source": "Ticketline",
       "featured": false
@@ -1470,7 +1437,7 @@
       "dateTime": "2027-02-12T21:30:00+00:00",
       "venue": "Forum Braga - Grande Auditório, Coliseu Porto Ageas, Aula Magna,...",
       "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106161/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106161/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/raphael-ghanem-o-rugido-do-leao-106161",
       "source": "Ticketline",
       "featured": false
@@ -1481,7 +1448,7 @@
       "dateTime": "2027-02-12T21:30:00+00:00",
       "venue": "Teatro Sá Da Bandeira - Sala Principal, Teatro Tivoli Bbva, São...",
       "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110159/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110159/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/o-ceu-pode-esperar-luana-do-bem-110159",
       "source": "Ticketline",
       "featured": false
@@ -1492,7 +1459,7 @@
       "dateTime": "2027-02-12T21:30:00+00:00",
       "venue": "Auditório Biblioteca Municipal Orlando Ribeiro ( Lumiar)",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109346/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109346/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-109346",
       "source": "Ticketline",
       "featured": false
@@ -1503,7 +1470,7 @@
       "dateTime": "2027-02-12T21:30:00+00:00",
       "venue": "São Mamede, Cae (Guimarães), Forum Braga - Grande Auditório,...",
       "district": "Braga",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101588/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101588/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/rocha-n-roll-101588",
       "source": "Ticketline",
       "featured": false
@@ -1613,7 +1580,7 @@
       "dateTime": "2027-02-17T21:30:00+00:00",
       "venue": "Teatro Sá Da Bandeira - Sala Principal",
       "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109890/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109890/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/emerson-ceara-o-retorno-da-lenda-109890",
       "source": "Ticketline",
       "featured": false
@@ -1635,7 +1602,7 @@
       "dateTime": "2027-02-18T21:30:00+00:00",
       "venue": "São Mamede, Cae (Guimarães), Super Bock Arena - Pavilhão Rosa Mota,...",
       "district": "Braga",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107490/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107490/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/pedro-teixeira-da-mota-amanha-nao-esta-cer-107490",
       "source": "Ticketline",
       "featured": false
@@ -1647,8 +1614,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1679,7 +1646,7 @@
       "dateTime": "2027-02-19T21:30:00+00:00",
       "venue": "Centro Cultural De Tábua , Teatro Da Trindade Inatel - Sala Carmen...",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106529/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106529/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/dario-guerreiro-primogenito-106529",
       "source": "Ticketline",
       "featured": false
@@ -1702,8 +1669,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1745,7 +1712,7 @@
       "dateTime": "2027-02-20T21:30:00+00:00",
       "venue": "Os Penicheiros | Barreiro",
       "district": "Setúbal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/88182/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/88182/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-88182",
       "source": "Ticketline",
       "featured": false
@@ -1756,7 +1723,7 @@
       "dateTime": "2027-02-20T21:30:00+00:00",
       "venue": "Estaleiro Teatral De Aveiro, Conservatório De Música De Coimbra,...",
       "district": "Coimbra",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110857/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110857/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/livros-da-pica-ao-vivo-110857",
       "source": "Ticketline",
       "featured": false
@@ -1806,12 +1773,23 @@
       "featured": false
     },
     {
+      "id": "ticketline-9c6d1ccf8e21",
+      "title": "Duarte Pita Negrão | Personagem Secundária",
+      "dateTime": "2027-02-23T21:30:00+00:00",
+      "venue": "Teatro Villaret",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/111057/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/duarte-pita-negrao-personagem-secundaria-111057",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "ticketline-b95fe4c4182e",
       "title": "Fds Fora De Série | Quintas Cheias De Graça",
       "dateTime": "2027-02-25T21:30:00+00:00",
       "venue": "Teatro Aveirense - Sala Estúdio",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110493/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110493/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/fds-fora-de-serie-quintas-cheias-de-graca-110493",
       "source": "Ticketline",
       "featured": false
@@ -1862,11 +1840,11 @@
     },
     {
       "id": "ticketline-93bc97ee28af",
-      "title": "Sor Miguel + Bicalho",
+      "title": "Cartaxo | Sor Miguel + Bicalho",
       "dateTime": "2027-02-27T21:30:00+00:00",
       "venue": "Centro Cultural Do Cartaxo",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110450/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110450/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/sor-miguel-bicalho-110450",
       "source": "Ticketline",
       "featured": false
@@ -1877,7 +1855,7 @@
       "dateTime": "2027-02-27T21:30:00+00:00",
       "venue": "Teatro Bocage | Lisboa",
       "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/78074/cartaz.jpg?rev=20261219005103",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/78074/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-78074",
       "source": "Ticketline",
       "featured": false
