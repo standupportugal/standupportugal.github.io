@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:12:27.871297+00:00",
+  "updatedAt": "2026-12-22T22:50:07.960952+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -33,50 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-07-2100",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "viral agenda comédia-e80426c4037c",
-      "title": "Setra Comedy Sessions | Especial Natal [19H]",
-      "dateTime": "2026-12-22T19:00:00+00:00",
-      "venue": "SETRA",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/8c78c04c2b60c988f77d029096456e99-md.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1900619/setra-comedy-sessions-especial-natal-19h",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "lisboa comedy club-115405868f31",
-      "title": "Noite de Stand-Up Comedy",
-      "dateTime": "2026-12-22T19:30:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-22-1930",
-      "source": "Lisboa Comedy Club",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-331f8d4cde45",
-      "title": "Comedy talk show (in Russian)",
-      "dateTime": "2026-12-22T20:00:00+00:00",
-      "venue": "Cultura Lounge bar",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisbon-cultura-lounge-bar/events/317584379/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-8ce6117e5437",
-      "title": "Republic of Comedy OPEN MIC!",
-      "dateTime": "2026-12-22T20:30:00+00:00",
-      "venue": "Xafarix Bar",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317473177/",
-      "source": "Meetup Lisboa",
-      "featured": false
     },
     {
       "id": "bol-e6c5986674ae",
@@ -373,6 +329,17 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/cb73fbd1f1443c89916fb0ceb3830d9f-md.jpg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1892983/a-lemonade-stand-up-comedy",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-0a077792303f",
+      "title": "Republic of Comedy OPEN MIC!",
+      "dateTime": "2026-12-28T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317923751/",
+      "source": "Meetup Lisboa",
       "featured": false
     },
     {
@@ -824,6 +791,17 @@
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199544684%2F33871453007%2F1%2Foriginal.20261210-113010?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4c1b6ca12f793a0fcd25fdce4a01759f",
       "ticketUrl": "https://www.eventbrite.com/e/dan-burt-and-friends-english-comedy-in-a-chill-cafe-tickets-2006371287531",
       "source": "Eventbrite Lisboa",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-9c4ce34634fc",
+      "title": "Diogo Batáguas Optimista Céptico",
+      "dateTime": "2027-01-15T00:00:00+00:00",
+      "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -1696,6 +1674,17 @@
       "featured": false
     },
     {
+      "id": "bol-16894fb07316",
+      "title": "MASSA MÃE – Diogo Faro",
+      "dateTime": "2027-02-17T21:00:00+00:00",
+      "venue": "Teatro Helena Sá e Costa",
+      "district": "Porto",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz165071.jpg?v=6",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191900-massa_mae_diogo_faro-teatro_helena_sa_e_costa/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "bol-a5c5cbce639c",
       "title": "Gianmarco Soresi – The Misery Loves Tour",
       "dateTime": "2027-02-17T21:30:00+00:00",
@@ -1746,8 +1735,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1801,8 +1790,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
