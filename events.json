@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:50:07.960952+00:00",
+  "updatedAt": "2026-12-23T05:14:11.942790+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -35,160 +35,6 @@
       "featured": true
     },
     {
-      "id": "bol-e6c5986674ae",
-      "title": "\"TERAPIA\" com MARCELO SERRADO",
-      "dateTime": "2026-12-22T21:00:00+00:00",
-      "venue": "Cinema São Jorge .",
-      "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz158410.jpg?v=4",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/184304-terapia_com_marcelo_serrado-cinema_sao_jorge/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-db1e0233dd8d",
-      "title": "Setra Comedy Sessions | Especial Natal [21H]",
-      "dateTime": "2026-12-22T21:00:00+00:00",
-      "venue": "SETRA",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/8c78c04c2b60c988f77d029096456e99-md.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1900618/setra-comedy-sessions-especial-natal-21h",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "ticketline-9be25633f964",
-      "title": "Natal Serrano 2026",
-      "dateTime": "2026-12-22T21:30:00+00:00",
-      "venue": "Mercado Municipal De Pampilhosa Da Serra",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110301/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/natal-serrano-2026-110301",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-35f1bee6bd67",
-      "title": "Parque Dos Sonhos 2026",
-      "dateTime": "2026-12-22T21:30:00+00:00",
-      "venue": "Parque Municipal Da Chamusca",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110314/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/parque-dos-sonhos-2026-110314",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-661a741354e5",
-      "title": "Enkantos - Onde Os Bonecos Ganham Vida",
-      "dateTime": "2026-12-22T21:30:00+00:00",
-      "venue": "Fórum Braga - Recinto Exterior",
-      "district": "Braga",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110252/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/enkantos-onde-os-bonecos-ganham-vida-110252",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-2f8a7436d447",
-      "title": "Guilherme Duarte | Testes De Stand-Up",
-      "dateTime": "2026-12-22T21:30:00+00:00",
-      "venue": "Cine Incrível - Almada, Maxime Restaurante Bar (Lisboa)",
-      "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107784/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/guilherme-duarte-testes-de-standup-107784",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-fefffd1a3688",
-      "title": "Minotauro",
-      "dateTime": "2026-12-22T21:30:00+00:00",
-      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110530/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/minotauro-110530",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "agenda cultural porto-7eb468d31b62",
-      "title": "CastleRock Comedy Sessions",
-      "dateTime": "2026-12-22T21:30:00+00:00",
-      "venue": "CastleRock Pub & Hotel",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/IMG-20261212-WA0027.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/castlerock-comedy-sessions-8/",
-      "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
-      "id": "agenda cultural porto-8114d4a86f24",
-      "title": "Comedy Sessions no CastleRock",
-      "dateTime": "2026-12-22T22:00:00+00:00",
-      "venue": "CastleRock Pub & Hotel",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/11/comedy-sessions-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/comedy-sessions-no-castlerock-2/",
-      "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
-      "id": "castlerock pub-fd543ae1f528",
-      "title": "Comedy Sessions — Noite de Comédia",
-      "dateTime": "2026-12-22T22:00:00+00:00",
-      "venue": "CastleRock Pub & Hotel",
-      "district": "Porto",
-      "imageUrl": "",
-      "ticketUrl": "https://castlerockpub.com/agenda?sessao=2026-12-22-2200",
-      "source": "CastleRock Pub",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-0701f79a180c",
-      "title": "Setra Comedy Sessions | Especial Natal [23H]",
-      "dateTime": "2026-12-22T23:00:00+00:00",
-      "venue": "SETRA",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/8c78c04c2b60c988f77d029096456e99-md.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1901395/setra-comedy-sessions-especial-natal-23h",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "eventbrite-f3259232370e",
-      "title": "FARMERS WITH A CHARMER. 23rd DECEMBER.",
-      "dateTime": "2026-12-23T00:00:00+00:00",
-      "venue": "THREE HOUSE HOTEL",
-      "district": "Madeira",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199439211%2F804704947183%2F1%2Foriginal.20261208-212539?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=60e84c2773f3e576d2421e1f6429536f",
-      "ticketUrl": "https://www.eventbrite.pt/e/farmers-with-a-charmer-23rd-december-tickets-2006226101275",
-      "source": "Eventbrite",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-92a690e24358",
-      "title": "O Gato do Chapéu",
-      "dateTime": "2026-12-23T00:00:00+00:00",
-      "venue": "Cine-Teatro Eduardo Brazão",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1900275-60fc91f9bbe872f6be90bb3bf0dea435.png",
-      "ticketUrl": "http://www.ticketline.pt/pt/evento/o-gato-do-chapeu-109081",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "eventbrite lisboa-fe82a127db6e",
-      "title": "Midweek Madness Open Mic",
-      "dateTime": "2026-12-23T00:00:00+00:00",
-      "venue": "Xafarix",
-      "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199716015%2F69073713913%2F1%2Foriginal.20261213-184055?w=356&auto=format%2Ccompress&q=75&sharp=10&s=dbd10ad2708962022b13a3794a999c70",
-      "ticketUrl": "https://www.eventbrite.com/e/midweek-madness-open-mic-tickets-2006669192573",
-      "source": "Eventbrite Lisboa",
-      "featured": false
-    },
-    {
       "id": "lisboa comedy club-5f7f56f892a0",
       "title": "Noite de Stand-Up Comedy",
       "dateTime": "2026-12-23T19:30:00+00:00",
@@ -208,6 +54,39 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
       "ticketUrl": "https://www.meetup.com/republic-comedy/events/317813189/",
       "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "ticketline-a72d5f381f6b",
+      "title": "Auchan Live | Academia Maia",
+      "dateTime": "2026-12-23T21:30:00+00:00",
+      "venue": "Academia Auchan Live | Loja Da Maia",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/98164/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/auchan-live-academia-maia-98164",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-901aaf10abf0",
+      "title": "Natal No Macam | Deixem Passar A Brincadeira",
+      "dateTime": "2026-12-23T21:30:00+00:00",
+      "venue": "Macam - Museu De Arte Contemporânea Armando Martins",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107883/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/v2-natal-no-macam-deixem-passar-a-brincadeira",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-58ee3d7e02fc",
+      "title": "A Bola Negra",
+      "dateTime": "2026-12-23T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108923/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/a-bola-negra-108923",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -310,6 +189,17 @@
       "featured": false
     },
     {
+      "id": "agenda cultural porto-38c57ca1e683",
+      "title": "A Lemonade Stand-up Comedy encerra dezembro no Pinguim Café",
+      "dateTime": "2026-12-27T21:00:00+00:00",
+      "venue": "Pinguim Café",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/nt09iYaYIU.jpg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/a-lemonade-stand-up-comedy-encerra-dezembro-no-pinguim-cafe/",
+      "source": "Agenda Cultural Porto",
+      "featured": false
+    },
+    {
       "id": "meetup porto-d2963aedf571",
       "title": "English Open Mic",
       "dateTime": "2026-12-27T21:00:00+00:00",
@@ -395,6 +285,17 @@
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198437703%2F611247669753%2F1%2Foriginal.20261121-073207?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.975&fp-y=0.509&s=0dfeb7c0959e412d59d74f60be4464fe",
       "ticketUrl": "https://www.eventbrite.pt/e/bilhetes-thirty-three-hours-to-the-end-2004643940991",
       "source": "Eventbrite",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-95fcc5b45ec4",
+      "title": "A Lemonade Stand-up Comedy leva humor em inglês à Fábrica da Picaria",
+      "dateTime": "2026-12-30T21:00:00+00:00",
+      "venue": "A Fábrica da Picaria - Craft Beer Brewpub",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/ndVOCkKpko.jpg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/a-lemonade-stand-up-comedy-leva-humor-em-ingles-a-fabrica-da-picaria/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -800,8 +701,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -867,6 +768,28 @@
       "district": "Braga",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1899220-a7ea1194845fccd3738a622475ed07ac.jpeg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1899220/autonomia-72",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-a069534a4b95",
+      "title": "Para Uma Breve História da Água",
+      "dateTime": "2027-01-15T21:30:00+00:00",
+      "venue": "Teatro Diogo Bernardes",
+      "district": "Viana do Castelo",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1901890-cdec7d719d8d9716bd6f9b9db087261f.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1901890/para-uma-breve-historia-da-agua",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-b2b6858a412f",
+      "title": "Os novos sogros do pior ﻿",
+      "dateTime": "2027-01-16T00:00:00+00:00",
+      "venue": "Centro Cultural de Macieira de Cambra",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1901681-f66c10fc673e346abe1c3381c6412e83.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1901681/os-novos-sogros-do-pior",
       "source": "Viral Agenda Comédia",
       "featured": false
     },
@@ -1735,8 +1658,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1790,8 +1713,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
