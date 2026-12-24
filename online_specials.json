@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:28:13.877808+00:00",
+  "updatedAt": "2026-12-24T19:58:05.579476+00:00",
   "specials": [
     {
       "id": "youtube-fe5e4e638764",
@@ -39,6 +39,19 @@
       "watchUrl": "https://www.youtube.com/watch?v=ikk9QFeKULI",
       "featured": true,
       "priority": 100
+    },
+    {
+      "id": "youtube-af2d35b2433a",
+      "title": "CASA (Especial de Stand-Up)",
+      "comedian": "Rúben Branco",
+      "platform": "YouTube",
+      "language": "PT",
+      "publishedDate": "2026-12-23",
+      "year": "2026",
+      "imageUrl": "https://i.ytimg.com/vi/aIEXYWUO9kY/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=aIEXYWUO9kY",
+      "featured": false,
+      "priority": 99
     },
     {
       "id": "youtube-9ffee7d5caca",
