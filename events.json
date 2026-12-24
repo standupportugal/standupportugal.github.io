@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:40:41.422673+00:00",
+  "updatedAt": "2026-12-24T05:20:36.804342+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -35,35 +35,13 @@
       "featured": true
     },
     {
-      "id": "ticketline-a72d5f381f6b",
-      "title": "Auchan Live | Academia Maia",
-      "dateTime": "2026-12-23T21:30:00+00:00",
-      "venue": "Academia Auchan Live | Loja Da Maia",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/98164/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/auchan-live-academia-maia-98164",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-901aaf10abf0",
-      "title": "Natal No Macam | Deixem Passar A Brincadeira",
-      "dateTime": "2026-12-23T21:30:00+00:00",
-      "venue": "Macam - Museu De Arte Contemporânea Armando Martins",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107883/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/v2-natal-no-macam-deixem-passar-a-brincadeira",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-58ee3d7e02fc",
-      "title": "A Bola Negra",
-      "dateTime": "2026-12-23T21:30:00+00:00",
-      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108923/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/a-bola-negra-108923",
+      "id": "ticketline-655abe16f55f",
+      "title": "Babbal Christmas Night Vol - Iii",
+      "dateTime": "2026-12-25T21:30:00+00:00",
+      "venue": "Lav - Lisboa Ao Vivo | Sala 1",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110276/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/babbal-christmas-night-vol-iii-110276",
       "source": "Ticketline",
       "featured": false
     },
@@ -241,6 +219,28 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/104663/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/secret-stuff-comedy-club-104663",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-e4a3b7598cd2",
+      "title": "Cinema | A Praga, um filme de Sarah Arnold",
+      "dateTime": "2026-12-28T21:30:00+00:00",
+      "venue": "Salão Central Eborense",
+      "district": "Évora",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1903206-23b914f950906c3840bb711551b62139.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1903206/cinema-a-praga-um-filme-de-sarah-arnold",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-f3d2df5d92f3",
+      "title": "Setra Comedy Sessions | Stand Up Comedy",
+      "dateTime": "2026-12-29T21:00:00+00:00",
+      "venue": "SETRA",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/8c78c04c2b60c988f77d029096456e99-md.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1904182/setra-comedy-sessions-stand-up-comedy",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -701,8 +701,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1669,8 +1669,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1724,8 +1724,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
