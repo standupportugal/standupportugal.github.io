@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T22:35:17.283786+00:00",
+  "updatedAt": "2026-12-26T05:01:04.800443+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -35,61 +35,6 @@
       "featured": true
     },
     {
-      "id": "ticketline-655abe16f55f",
-      "title": "Babbal Christmas Night Vol - Iii",
-      "dateTime": "2026-12-25T21:30:00+00:00",
-      "venue": "Lav - Lisboa Ao Vivo | Sala 1",
-      "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110276/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/babbal-christmas-night-vol-iii-110276",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-ddf8f1700089",
-      "title": "Enkantos - Onde Os Bonecos Ganham Vida",
-      "dateTime": "2026-12-25T21:30:00+00:00",
-      "venue": "Fórum Braga - Recinto Exterior",
-      "district": "Braga",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110252/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/enkantos-onde-os-bonecos-ganham-vida-110252",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-f281ed4cabc4",
-      "title": "Luís De Matos | Impossível Ao Vivo",
-      "dateTime": "2026-12-25T21:30:00+00:00",
-      "venue": "Teatro Tivoli Bbva, Coliseu Porto Ageas, Cae - Grande Auditório...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103082/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/luis-de-matos-impossivel-ao-vivo-103082",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-e994d603ca5a",
-      "title": "The Lingerie Show | O Cabaret À Nossa Maneira",
-      "dateTime": "2026-12-25T21:30:00+00:00",
-      "venue": "The Lingerie Restaurant",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/100615/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/the-lingerie-show-o-cabaret-a-nossa-maneira-100615",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-89451e20e476",
-      "title": "Mc Sogopira Concerto Do Ano",
-      "dateTime": "2026-12-25T21:30:00+00:00",
-      "venue": "Lav - Lisboa Ao Vivo | Sala 1",
-      "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110434/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/mc-sogopira-concerto-do-ano-110434",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "lisboa comedy club-6e53add9a9e0",
       "title": "Noite de Stand-Up Comedy (1.ª Sessão)",
       "dateTime": "2026-12-26T19:00:00+00:00",
@@ -109,6 +54,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz165073.png?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191901-rafael_jesus_friends-lisboa_comedy_club/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "ticketline-425b04cd7824",
+      "title": "Luís De Matos | Impossível Ao Vivo",
+      "dateTime": "2026-12-26T21:30:00+00:00",
+      "venue": "Teatro Tivoli Bbva, Coliseu Porto Ageas, Cae - Grande Auditório...",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103082/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/luis-de-matos-impossivel-ao-vivo-103082",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -152,6 +108,28 @@
       "district": "Lisboa",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/99603/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-99603",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-56b648cab30d",
+      "title": "Histórias Com Magia Para Dragõezinhos 2026",
+      "dateTime": "2026-12-26T21:30:00+00:00",
+      "venue": "Museu F C Porto - Auditório",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/98555/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/historias-com-magia-para-dragoezinhos-2026-98555",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-73d9c6450063",
+      "title": "O Canto Das Florestas",
+      "dateTime": "2026-12-26T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110125/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/o-canto-das-florestas-110125",
       "source": "Ticketline",
       "featured": false
     },
@@ -745,8 +723,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -1735,8 +1713,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1790,8 +1768,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
