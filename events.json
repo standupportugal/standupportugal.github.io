@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:31:06.448443+00:00",
+  "updatedAt": "2026-12-27T04:50:03.819813+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -35,127 +35,6 @@
       "featured": true
     },
     {
-      "id": "bol-7d04680018f6",
-      "title": "Rafael Jesus& Friends",
-      "dateTime": "2026-12-26T21:00:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz165073.png?v=2",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191901-rafael_jesus_friends-lisboa_comedy_club/",
-      "source": "BOL",
-      "featured": false
-    },
-    {
-      "id": "ticketline-425b04cd7824",
-      "title": "Luís De Matos | Impossível Ao Vivo",
-      "dateTime": "2026-12-26T21:30:00+00:00",
-      "venue": "Teatro Tivoli Bbva, Coliseu Porto Ageas, Cae - Grande Auditório...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103082/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/luis-de-matos-impossivel-ao-vivo-103082",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-c613fc868301",
-      "title": "Porto Comedy Room | Stand Up Comedy",
-      "dateTime": "2026-12-26T21:30:00+00:00",
-      "venue": "Hard Rock Cafe Porto, Pinguim Café | Bar/Pub, City Club, Dehouse...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-stand-up-comedy-101592",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-2e8b3cde576d",
-      "title": "Jel | Quem Te Viu E Quem Te Vê",
-      "dateTime": "2026-12-26T21:30:00+00:00",
-      "venue": "Centro Cultural Do Cartaxo, Círculo Cultural Scalabitano,...",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106380/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/jel-quem-te-viu-e-quem-te-ve-106380",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-ab6bbf99281b",
-      "title": "Especial Natal 2026 | Etc E Tal",
-      "dateTime": "2026-12-26T21:30:00+00:00",
-      "venue": "Teatro Sá Da Bandeira - Sala Principal",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108992/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/especial-natal-2026-etc-e-tal-108992",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-94b9d3ccf842",
-      "title": "Chiado Comedy Club | Humor Negro",
-      "dateTime": "2026-12-26T21:30:00+00:00",
-      "venue": "Anexxo - Sintra",
-      "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/99603/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-99603",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-56b648cab30d",
-      "title": "Histórias Com Magia Para Dragõezinhos 2026",
-      "dateTime": "2026-12-26T21:30:00+00:00",
-      "venue": "Museu F C Porto - Auditório",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/98555/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/historias-com-magia-para-dragoezinhos-2026-98555",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-73d9c6450063",
-      "title": "O Canto Das Florestas",
-      "dateTime": "2026-12-26T21:30:00+00:00",
-      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110125/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/o-canto-das-florestas-110125",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "lisboa comedy club-0bd24520b9de",
-      "title": "Noite de Stand-Up Comedy (2.ª Sessão)",
-      "dateTime": "2026-12-26T21:30:00+00:00",
-      "venue": "Lisboa Comedy Club",
-      "district": "Lisboa",
-      "imageUrl": "",
-      "ticketUrl": "https://lisboacomedyclub.pt/?sessao=2026-12-26-2130",
-      "source": "Lisboa Comedy Club",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-29c362c810e9",
-      "title": "Exibição do filme 'Noite Violenta 2'",
-      "dateTime": "2026-12-26T22:00:00+00:00",
-      "venue": "Casa das Artes de Arcos de Valdevez",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1902258-ca4b23a916ae2211939be0c7673c2d59.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1902258/exibicao-do-filme-noite-violenta-2",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "eventbrite portugal-83c75f894e41",
-      "title": "English Comedy Night",
-      "dateTime": "2026-12-27T00:00:00+00:00",
-      "venue": "Pinguim Café - Bar/Pub",
-      "district": "Porto",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199061615%2F541466589697%2F1%2Foriginal.20261202-142611?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9ecf089197599a49ee2d708185df8e38",
-      "ticketUrl": "https://www.eventbrite.co.uk/e/english-comedy-night-tickets-2005784869539",
-      "source": "Eventbrite Portugal",
-      "featured": false
-    },
-    {
       "id": "agenda cultural porto-38c57ca1e683",
       "title": "A Lemonade Stand-up Comedy encerra dezembro no Pinguim Café",
       "dateTime": "2026-12-27T21:00:00+00:00",
@@ -186,6 +65,61 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/cb73fbd1f1443c89916fb0ceb3830d9f-md.jpg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1892983/a-lemonade-stand-up-comedy",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "ticketline-7423afd8846f",
+      "title": "Luís De Matos | Impossível Ao Vivo",
+      "dateTime": "2026-12-27T21:30:00+00:00",
+      "venue": "Teatro Tivoli Bbva, Coliseu Porto Ageas, Cae - Grande Auditório...",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103082/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/luis-de-matos-impossivel-ao-vivo-103082",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-c0b313f2a6da",
+      "title": "Especial Natal 2026 | Etc E Tal",
+      "dateTime": "2026-12-27T21:30:00+00:00",
+      "venue": "Teatro Sá Da Bandeira - Sala Principal",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108992/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/especial-natal-2026-etc-e-tal-108992",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-4cf790815752",
+      "title": "Vision Board 2027",
+      "dateTime": "2026-12-27T21:30:00+00:00",
+      "venue": "Loja De Natal Auchan",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110179/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/vision-board-2027-110179",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-e35b04156836",
+      "title": "Cinderela - O Musical",
+      "dateTime": "2026-12-27T21:30:00+00:00",
+      "venue": "Academia De Santo Amaro (Lisboa)",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106744/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/cinderela-o-musical-106744",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-f311026a3389",
+      "title": "Concertos Promenade 2026",
+      "dateTime": "2026-12-27T21:30:00+00:00",
+      "venue": "Coliseu Porto Ageas",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/102284/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/concertos-promenade-2026-102284",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -406,6 +340,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317701929/",
       "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "ticketline-b9760d948875",
+      "title": "Porto Comedy Room | Stand Up Comedy",
+      "dateTime": "2027-01-07T21:30:00+00:00",
+      "venue": "Hard Rock Cafe Porto, Pinguim Café | Bar/Pub, City Club, Dehouse...",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-stand-up-comedy-101592",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -712,8 +657,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1022,6 +967,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317662797/",
       "source": "Meetup Porto",
+      "featured": false
+    },
+    {
+      "id": "ticketline-d9f639de5341",
+      "title": "Chiado Comedy Club | Humor Negro",
+      "dateTime": "2027-01-22T21:30:00+00:00",
+      "venue": "Anexxo - Sintra",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/99603/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-humor-negro-99603",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1702,8 +1658,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1757,8 +1713,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
