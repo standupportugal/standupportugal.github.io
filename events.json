@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:50:03.819813+00:00",
+  "updatedAt": "2026-12-27T12:50:22.558326+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -178,8 +178,19 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-ed88276a32ce",
+      "title": "Setra Comedy Sessions | Stand Up Comedy [19H]",
+      "dateTime": "2026-12-29T19:00:00+00:00",
+      "venue": "SETRA",
+      "district": "Portugal",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/8c78c04c2b60c988f77d029096456e99-md.png",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1904846/setra-comedy-sessions-stand-up-comedy-19h",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "viral agenda comédia-f3d2df5d92f3",
-      "title": "Setra Comedy Sessions | Stand Up Comedy",
+      "title": "Setra Comedy Sessions | Stand Up Comedy [21H]",
       "dateTime": "2026-12-29T21:00:00+00:00",
       "venue": "SETRA",
       "district": "Portugal",
@@ -262,6 +273,17 @@
       "district": "Lisboa",
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317930544/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-62aa11623112",
+      "title": "Comedy Speakeasy!",
+      "dateTime": "2027-01-02T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317975789/",
       "source": "Meetup Lisboa",
       "featured": false
     },
@@ -657,8 +679,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -1658,8 +1680,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1713,8 +1735,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
