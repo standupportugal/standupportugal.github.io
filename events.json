@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T21:58:06.911733+00:00",
+  "updatedAt": "2026-12-28T05:17:47.372687+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -35,94 +35,6 @@
       "featured": true
     },
     {
-      "id": "agenda cultural porto-38c57ca1e683",
-      "title": "A Lemonade Stand-up Comedy encerra dezembro no Pinguim Café",
-      "dateTime": "2026-12-27T21:00:00+00:00",
-      "venue": "Pinguim Café",
-      "district": "Porto",
-      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/nt09iYaYIU.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/a-lemonade-stand-up-comedy-encerra-dezembro-no-pinguim-cafe/",
-      "source": "Agenda Cultural Porto",
-      "featured": false
-    },
-    {
-      "id": "meetup porto-d2963aedf571",
-      "title": "English Open Mic",
-      "dateTime": "2026-12-27T21:00:00+00:00",
-      "venue": "Pinguim Café - Bar/Pub",
-      "district": "Porto",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-2-square.webp",
-      "ticketUrl": "https://www.meetup.com/a-lemonade-stand-up-comedy/events/317672430/",
-      "source": "Meetup Porto",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-70d8aebab46f",
-      "title": "A Lemonade Stand-up Comedy",
-      "dateTime": "2026-12-27T21:00:00+00:00",
-      "venue": "Pinguim Café",
-      "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/cb73fbd1f1443c89916fb0ceb3830d9f-md.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1892983/a-lemonade-stand-up-comedy",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "ticketline-7423afd8846f",
-      "title": "Luís De Matos | Impossível Ao Vivo",
-      "dateTime": "2026-12-27T21:30:00+00:00",
-      "venue": "Teatro Tivoli Bbva, Coliseu Porto Ageas, Cae - Grande Auditório...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103082/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/luis-de-matos-impossivel-ao-vivo-103082",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-c0b313f2a6da",
-      "title": "Especial Natal 2026 | Etc E Tal",
-      "dateTime": "2026-12-27T21:30:00+00:00",
-      "venue": "Teatro Sá Da Bandeira - Sala Principal",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108992/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/especial-natal-2026-etc-e-tal-108992",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-4cf790815752",
-      "title": "Vision Board 2027",
-      "dateTime": "2026-12-27T21:30:00+00:00",
-      "venue": "Loja De Natal Auchan",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110179/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/vision-board-2027-110179",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-e35b04156836",
-      "title": "Cinderela - O Musical",
-      "dateTime": "2026-12-27T21:30:00+00:00",
-      "venue": "Academia De Santo Amaro (Lisboa)",
-      "district": "Lisboa",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106744/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/cinderela-o-musical-106744",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-f311026a3389",
-      "title": "Concertos Promenade 2026",
-      "dateTime": "2026-12-27T21:30:00+00:00",
-      "venue": "Coliseu Porto Ageas",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/102284/cartaz.jpg?rev=20261221162505",
-      "ticketUrl": "https://www.ticketline.pt/evento/concertos-promenade-2026-102284",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
       "id": "meetup lisboa-0a077792303f",
       "title": "Republic of Comedy OPEN MIC!",
       "dateTime": "2026-12-28T20:30:00+00:00",
@@ -145,6 +57,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-e86920505a68",
+      "title": "Especial Natal 2026 | Etc E Tal",
+      "dateTime": "2026-12-28T21:30:00+00:00",
+      "venue": "Teatro Sá Da Bandeira - Sala Principal",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108992/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/especial-natal-2026-etc-e-tal-108992",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "ticketline-ab66e9c63d77",
       "title": "O Bairro Da Comédia",
       "dateTime": "2026-12-28T21:30:00+00:00",
@@ -163,6 +86,50 @@
       "district": "Porto",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/104663/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/secret-stuff-comedy-club-104663",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-2abd2f8f51f3",
+      "title": "A Bola Negra",
+      "dateTime": "2026-12-28T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108923/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/a-bola-negra-108923",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-c9558a42afde",
+      "title": "Enkantos - Onde Os Bonecos Ganham Vida",
+      "dateTime": "2026-12-28T21:30:00+00:00",
+      "venue": "Fórum Braga - Recinto Exterior",
+      "district": "Braga",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110252/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/enkantos-onde-os-bonecos-ganham-vida-110252",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-f35bab47e46b",
+      "title": "Minotauro",
+      "dateTime": "2026-12-28T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110530/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/minotauro-110530",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-16aed934aa9c",
+      "title": "Tartufo De Molière",
+      "dateTime": "2026-12-28T21:30:00+00:00",
+      "venue": "Oficina Municipal Do Teatro | O Teatrão (Coimbra)",
+      "district": "Coimbra",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109318/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/tartufo-de-moliere-109318",
       "source": "Ticketline",
       "featured": false
     },
@@ -288,6 +255,17 @@
       "featured": false
     },
     {
+      "id": "viral agenda comédia-19189136c16f",
+      "title": "Programação de janeiro e fevereiro",
+      "dateTime": "2027-01-01T22:00:00+00:00",
+      "venue": "Barcelos (cidade)",
+      "district": "Braga",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1903233-7d4d91886b262ab0c79008372d758b88.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1903233/programacao-de-janeiro-e-fevereiro",
+      "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
       "id": "meetup lisboa-62aa11623112",
       "title": "Comedy Speakeasy!",
       "dateTime": "2027-01-02T20:30:00+00:00",
@@ -307,6 +285,17 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110561/cartaz.jpg?rev=20261221162505",
       "ticketUrl": "https://www.ticketline.pt/evento/o-bairro-da-comedia-110561",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-4a1e8ce72793",
+      "title": "Comedy Sessions @CastleRock",
+      "dateTime": "2027-01-05T21:30:00+00:00",
+      "venue": "CastleRock Pub & Hotel",
+      "district": "Porto",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1904294-0bfbf77a02681aa41858b0a92ff95952.jpeg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1904294/comedy-sessions-casterock",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -690,8 +679,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -1691,8 +1680,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1746,8 +1735,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
