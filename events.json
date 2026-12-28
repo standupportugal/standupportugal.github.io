@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:17:47.372687+00:00",
+  "updatedAt": "2026-12-28T15:50:37.750921+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -453,6 +453,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-8affb7ecea2b",
+      "title": "Interdito Stand Up Comedy",
+      "dateTime": "2027-01-09T21:30:00+00:00",
+      "venue": "Várias Localidades",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109555/cartaz.jpg?rev=20261221162505",
+      "ticketUrl": "https://www.ticketline.pt/evento/v2-interdito-stand-up-comedy-442",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "viral agenda comédia-ffde09ff7604",
       "title": "O Inspector Geral | 9/JAN",
       "dateTime": "2027-01-09T21:30:00+00:00",
@@ -679,8 +690,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1680,8 +1691,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1735,8 +1746,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -2306,7 +2317,7 @@
       "dateTime": "2027-04-21T19:00:00+00:00",
       "venue": "Cons. Música de Coimbra",
       "district": "Coimbra",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163705.png?v=1",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163705.jpg?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190262-coimbra_serginho_lacerda_qual_seu_talento-cons_musica_de_coimbra/",
       "source": "BOL",
       "featured": false
@@ -2328,7 +2339,7 @@
       "dateTime": "2027-04-23T19:00:00+00:00",
       "venue": "Cons. Regional do Algarve",
       "district": "Faro",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163707.png?v=1",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163707.jpg?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190263-faro_serginho_lacerda_qual_seu_talento-cons_regional_do_algarve/",
       "source": "BOL",
       "featured": false
@@ -2350,7 +2361,7 @@
       "dateTime": "2027-04-24T15:00:00+00:00",
       "venue": "Aula Magna",
       "district": "Lisboa",
-      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163708.png?v=1",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163708.jpg?v=2",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/190265-lisboa_serginho_lacerda_qual_seu_talento-aula_magna/",
       "source": "BOL",
       "featured": false
