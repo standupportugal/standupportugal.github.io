@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T14:42:48.758003+00:00",
+  "updatedAt": "2026-12-29T23:15:02.398729+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -33,39 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-07-2100",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "viral agenda comédia-ed88276a32ce",
-      "title": "Setra Comedy Sessions | Stand Up Comedy [19H]",
-      "dateTime": "2026-12-29T19:00:00+00:00",
-      "venue": "SETRA",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/8c78c04c2b60c988f77d029096456e99-md.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1904846/setra-comedy-sessions-stand-up-comedy-19h",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
-      "id": "meetup lisboa-9a19364f2568",
-      "title": "Republic of Comedy OPEN MIC!",
-      "dateTime": "2026-12-29T20:30:00+00:00",
-      "venue": "Xafarix Bar",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317923768/",
-      "source": "Meetup Lisboa",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-f3d2df5d92f3",
-      "title": "Setra Comedy Sessions | Stand Up Comedy [21H]",
-      "dateTime": "2026-12-29T21:00:00+00:00",
-      "venue": "SETRA",
-      "district": "Portugal",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/8c78c04c2b60c988f77d029096456e99-md.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1904182/setra-comedy-sessions-stand-up-comedy",
-      "source": "Viral Agenda Comédia",
-      "featured": false
     },
     {
       "id": "ticketline-7a7963078a83",
@@ -233,14 +200,25 @@
       "featured": false
     },
     {
-      "id": "viral agenda comédia-4a1e8ce72793",
-      "title": "Comedy Sessions @CastleRock",
+      "id": "meetup lisboa-6ee22441e2b2",
+      "title": "English Comedy Showcase - The Best Comedians in Lisbon 🔥",
+      "dateTime": "2027-01-05T20:30:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317847429/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-b58e42bec80c",
+      "title": "Comedy Sessions regressa ao CastleRock para iniciar 2027",
       "dateTime": "2027-01-05T21:30:00+00:00",
       "venue": "CastleRock Pub & Hotel",
       "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1904294-0bfbf77a02681aa41858b0a92ff95952.jpeg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1904294/comedy-sessions-casterock",
-      "source": "Viral Agenda Comédia",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/1904294-0bfbf77a02681aa41858b0a92ff95952.jpeg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/comedy-sessions-regressa-ao-castlerock-para-iniciar-2027/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -497,14 +475,14 @@
       "featured": false
     },
     {
-      "id": "viral agenda comédia-8f56e9dacf26",
-      "title": "Sitio do Costume",
+      "id": "agenda cultural porto-c5935c49e1ca",
+      "title": "Sítio do Costume propõe uma noite de comédia em Vila Nova de Gaia",
       "dateTime": "2027-01-12T20:30:00+00:00",
-      "venue": "Sitio do Costume",
+      "venue": "Sítio do Costume",
       "district": "Porto",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/5d2d8bf1a2c823ca96025a64e099c134-md.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1902417/sitio-do-costume",
-      "source": "Viral Agenda Comédia",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/5d2d8bf1a2c823ca96025a64e099c134-md.png",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/sitio-do-costume-propoe-uma-noite-de-comedia-em-vila-nova-de-gaia/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -646,8 +624,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -747,6 +725,17 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1901681-f66c10fc673e346abe1c3381c6412e83.jpg",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/191300-os_novos_sogros_do_pior-c_cultural_vale_cambra/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "viral agenda comédia-301046c4504a",
+      "title": "O Cinema começa aqui",
+      "dateTime": "2027-01-16T10:30:00+00:00",
+      "venue": "Prosa - Plataforma Cultural",
+      "district": "Lisboa",
+      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1903714-8fe6523f4bf6c171d353371d1367d053.jpg",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1903714/o-cinema-comeca-aqui",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -1190,6 +1179,17 @@
       "featured": false
     },
     {
+      "id": "bol-d5b9cfda0eeb",
+      "title": "Está Tudo Sob Controle",
+      "dateTime": "2027-01-29T21:30:00+00:00",
+      "venue": "Teatro da Comuna",
+      "district": "Lisboa",
+      "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz165165.jpg?v=4",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/192036-esta_tudo_sob_controle-teatro_da_comuna/",
+      "source": "BOL",
+      "featured": false
+    },
+    {
       "id": "bol-0f63707090a6",
       "title": "Namastê",
       "dateTime": "2027-01-30T21:00:00+00:00",
@@ -1263,6 +1263,17 @@
       "district": "Lisboa",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/111278/cartaz.jpg?rev=20261228172701",
       "ticketUrl": "https://www.ticketline.pt/evento/chiado-comedy-club-gala-de-estreia-111278",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-b4e7f3ac9068",
+      "title": "Faro | Amor E Redes Sociais - Marco Pedrosa",
+      "dateTime": "2027-01-30T21:30:00+00:00",
+      "venue": "Auditorio Ipdj | Faro",
+      "district": "Faro",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/100521/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/amor-e-redes-sociais-100521",
       "source": "Ticketline",
       "featured": false
     },
@@ -1669,8 +1680,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1724,8 +1735,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
