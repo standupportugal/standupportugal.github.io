@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:29:28.529789+00:00",
+  "updatedAt": "2026-12-30T13:50:29.978947+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -119,6 +119,17 @@
       "district": "Portugal",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110055/cartaz.jpg?rev=20261228172701",
       "ticketUrl": "https://www.ticketline.pt/evento/fatherland-110055",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-a7fd99d27960",
+      "title": "Enkantos - Onde Os Bonecos Ganham Vida",
+      "dateTime": "2026-12-30T21:30:00+00:00",
+      "venue": "Fórum Braga - Recinto Exterior",
+      "district": "Braga",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110252/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/enkantos-onde-os-bonecos-ganham-vida-110252",
       "source": "Ticketline",
       "featured": false
     },
@@ -340,6 +351,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317642874/",
       "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "meetup porto-c5b9a9ec6665",
+      "title": "COMEDY NIGHT in Porto: Presented in English",
+      "dateTime": "2027-01-09T21:00:00+00:00",
+      "venue": "Look.Sharp Cafe and Event Space",
+      "district": "Porto",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
+      "ticketUrl": "https://www.meetup.com/looksharp/events/318016651/",
+      "source": "Meetup Porto",
       "featured": false
     },
     {
@@ -602,8 +624,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -1658,8 +1680,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1713,8 +1735,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
