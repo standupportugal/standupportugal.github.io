@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:23:50.519351+00:00",
+  "updatedAt": "2026-12-31T05:30:19.768365+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -35,57 +35,57 @@
       "featured": true
     },
     {
-      "id": "ticketline-a9cb01469c9f",
-      "title": "Especial Natal 2026 | Etc E Tal",
-      "dateTime": "2026-12-30T21:30:00+00:00",
-      "venue": "Teatro Sá Da Bandeira - Sala Principal",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108992/cartaz.jpg?rev=20261228172701",
-      "ticketUrl": "https://www.ticketline.pt/evento/especial-natal-2026-etc-e-tal-108992",
+      "id": "ticketline-4c466cebe94d",
+      "title": "Vale Oferta Culturgest",
+      "dateTime": "2026-12-31T21:30:00+00:00",
+      "venue": "Culturgest - Lisboa",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/47428/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/vale-oferta-culturgest-47428",
       "source": "Ticketline",
       "featured": false
     },
     {
-      "id": "ticketline-44b60686c848",
-      "title": "Natal No Macam | Oficina Das Coisas Que Brilham",
-      "dateTime": "2026-12-30T21:30:00+00:00",
-      "venue": "Macam - Museu De Arte Contemporânea Armando Martins",
+      "id": "ticketline-f865956e0518",
+      "title": "O Meu Lugar No Teatro<Br> Armando Cortez",
+      "dateTime": "2026-12-31T21:30:00+00:00",
+      "venue": "Teatro Armando Cortez (Casa Do Artista)",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/107882/cartaz.jpg?rev=20261228172701",
-      "ticketUrl": "https://www.ticketline.pt/evento/v2-natal-no-macam-oficina-das-coisas-que-brilham",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/86940/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/o-meu-lugar-no-teatro-donativo-s-contrapart-86940",
       "source": "Ticketline",
       "featured": false
     },
     {
-      "id": "ticketline-6de236c5953f",
-      "title": "Sessões Escolares - A História De João Pateta",
-      "dateTime": "2026-12-30T21:30:00+00:00",
+      "id": "ticketline-33795a2a3463",
+      "title": "Pista De Gelo, Fun Slide - Trofa",
+      "dateTime": "2026-12-31T21:30:00+00:00",
+      "venue": "Parque N. Sra Das Dores E Dr. Lima Carneiro-Trofa",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110108/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/pista-de-gelo-fun-slide-trofa-110108",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-cc6226bc444c",
+      "title": "Jardim Botânico De Lisboa",
+      "dateTime": "2026-12-31T21:30:00+00:00",
+      "venue": "Jardim Botânico De Lisboa",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/70107/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/jardim-botanico-de-lisboavalido-para-6-mese-70107",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-e770eeeb6c73",
+      "title": "Sessões Escolares - Lobo Faminto E Cap.Vermelho",
+      "dateTime": "2026-12-31T21:30:00+00:00",
       "venue": "",
       "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103221/cartaz.jpg?rev=20261228172701",
-      "ticketUrl": "https://www.ticketline.pt/evento/sessoes-escolares-a-historia-de-joao-pateta-103221",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-7b149888b6e8",
-      "title": "Fatherland",
-      "dateTime": "2026-12-30T21:30:00+00:00",
-      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110055/cartaz.jpg?rev=20261228172701",
-      "ticketUrl": "https://www.ticketline.pt/evento/fatherland-110055",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-a7fd99d27960",
-      "title": "Enkantos - Onde Os Bonecos Ganham Vida",
-      "dateTime": "2026-12-30T21:30:00+00:00",
-      "venue": "Fórum Braga - Recinto Exterior",
-      "district": "Braga",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110252/cartaz.jpg?rev=20261228172701",
-      "ticketUrl": "https://www.ticketline.pt/evento/enkantos-onde-os-bonecos-ganham-vida-110252",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103230/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/sessoes-escolares-lobo-faminto-e-cap-vermel-103230",
       "source": "Ticketline",
       "featured": false
     },
@@ -131,6 +131,17 @@
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317975789/",
       "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
+      "id": "ticketline-d6a24633d8d7",
+      "title": "Especial Natal 2026 | Etc E Tal",
+      "dateTime": "2027-01-02T21:30:00+00:00",
+      "venue": "",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108992/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/especial-natal-2026-etc-e-tal-108992",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -635,8 +646,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -1702,8 +1713,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1757,8 +1768,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -2582,8 +2593,8 @@
       "venue": "Auditório CCOP",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/COSMOS-Banner-v2-1920x1080-1.png",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/cosmos-joana-gama/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/cosmos-joana-gama-110359",
+      "source": "Ticketline",
       "featured": false
     }
   ]
