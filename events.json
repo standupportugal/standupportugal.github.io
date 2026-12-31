@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:02:50.162827+00:00",
+  "updatedAt": "2026-12-31T23:15:52.845774+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -97,6 +97,28 @@
       "district": "Portugal",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/74946/cartaz.jpg?rev=20261228172701",
       "ticketUrl": "https://www.ticketline.pt/evento/voucher-presente-ticketline-74946",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-f0bb3dda4aaa",
+      "title": "Tasting Fado",
+      "dateTime": "2026-12-31T21:30:00+00:00",
+      "venue": "Teatro Tivoli Bbva (Sótão Café-Teatro)",
+      "district": "Lisboa",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/93440/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/v2-tasting-fado",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-85061b98ca7d",
+      "title": "Passagem De Ano No Àcapela - Live Arts&Bar",
+      "dateTime": "2026-12-31T21:30:00+00:00",
+      "venue": "Macam - Museu De Arte Contemporânea Armando Martins",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109802/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/v2-passagem-de-ano-no-acapela-live-artsbar-macam",
       "source": "Ticketline",
       "featured": false
     },
@@ -629,6 +651,17 @@
       "featured": false
     },
     {
+      "id": "meetup lisboa-727e557be939",
+      "title": "Open Mic Night at Fable",
+      "dateTime": "2027-01-14T19:00:00+00:00",
+      "venue": "Fable - Cafe, Coffee, English Books",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-4-square.webp",
+      "ticketUrl": "https://www.meetup.com/fable-lisbon-bookshop-cafe-events-workshops/events/317913906/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
       "id": "meetup lisboa-3965b5266337",
       "title": "PowerPoint StandUp Comedy: Like Work But Fun",
       "dateTime": "2027-01-14T20:30:00+00:00",
@@ -679,8 +712,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -1757,8 +1790,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1812,8 +1845,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
