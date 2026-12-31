@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:30:19.768365+00:00",
+  "updatedAt": "2026-12-31T14:02:50.162827+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -90,6 +90,17 @@
       "featured": false
     },
     {
+      "id": "ticketline-0d8ef369a406",
+      "title": "Voucher Presente Ticketline",
+      "dateTime": "2026-12-31T21:30:00+00:00",
+      "venue": "O Seu Gesto Vale Um Presente",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/74946/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/voucher-presente-ticketline-74946",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "viral agenda comédia-486dae763b87",
       "title": "Grande Réveillon ‘Mil Vezes Revista’",
       "dateTime": "2026-12-31T22:00:00+00:00",
@@ -98,6 +109,17 @@
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1900181-22eec55580e3b96b61b8bfcc8c2dc3e2.jpg",
       "ticketUrl": "https://www.viralagenda.com/pt/events/1900181/grande-reveillon-mil-vezes-revista",
       "source": "Viral Agenda Comédia",
+      "featured": false
+    },
+    {
+      "id": "eventbrite lisboa-1af595dc0a24",
+      "title": "The Villain Comedy - FIRST OF 2027!",
+      "dateTime": "2027-01-01T00:00:00+00:00",
+      "venue": "Xafarix",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200306496%2F69073713913%2F1%2Foriginal.20261223-115038?w=400&auto=format%2Ccompress&q=75&sharp=10&s=83340fe8551008ca31c7842e93a2d51b",
+      "ticketUrl": "https://www.eventbrite.com/e/the-villain-comedy-first-of-2027-tickets-2007756408465",
+      "source": "Eventbrite Lisboa",
       "featured": false
     },
     {
@@ -249,7 +271,7 @@
       "dateTime": "2027-01-07T00:00:00+00:00",
       "venue": "Má Lingua",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193758198%2F187809150375%2F1%2Foriginal.20260917-153901?crop=focalpoint&fit=crop&w=355&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0bce893d704d05139462c56ef0feadc6",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193758198%2F187809150375%2F1%2Foriginal.20260917-153901?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=efa0bce250c71377a0a6308fc3edc476",
       "ticketUrl": "https://www.eventbrite.com/e/bilhetes-cheek-comedy-candleit-comedy-drinks-new-friends-in-graca-in-english-2005965684361",
       "source": "Eventbrite Portugal",
       "featured": false
@@ -326,9 +348,20 @@
       "dateTime": "2027-01-09T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185358651%2F187809150375%2F1%2Foriginal.20260525-121145?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=295d9d0cc156ed920d8aed6a19e343f0",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1185358651%2F187809150375%2F1%2Foriginal.20260525-121145?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=434278b08f0eba1742ffc312f4dddaf3",
       "ticketUrl": "https://www.eventbrite.com/e/dating-is-a-joke-a-comedy-singles-event-in-english-tickets-2005632785652",
       "source": "Eventbrite Lisboa",
+      "featured": false
+    },
+    {
+      "id": "eventbrite portugal-f3c2bf524274",
+      "title": "Parental Guidance Stand Up Comedy Show @Crafty Cellar Cascais",
+      "dateTime": "2027-01-09T00:00:00+00:00",
+      "venue": "The Crafty Cellar",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200351475%2F110437264039%2F1%2Foriginal.20261224-095937?crop=focalpoint&fit=crop&w=333&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0ebfae03ae5370e63c05dd9623cefb32",
+      "ticketUrl": "https://www.eventbrite.com/e/parental-guidance-stand-up-comedy-show-crafty-cellar-cascais-tickets-2007832726735",
+      "source": "Eventbrite Portugal",
       "featured": false
     },
     {
@@ -403,7 +436,7 @@
       "dateTime": "2027-01-10T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198551636%2F205370047150%2F1%2Foriginal.20261123-184637?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c858182ebaf78816d1f8b0c7a8d72ccb",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198551636%2F205370047150%2F1%2Foriginal.20261123-184637?crop=focalpoint&fit=crop&w=333&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b7eaa1303c4f51633e6d3284d8c0dd68",
       "ticketUrl": "https://www.eventbrite.com/e/lisbons-up-and-coming-comics-new-jokes-and-fun-prizes-english-comedy-tickets-1987674486897",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -447,7 +480,7 @@
       "dateTime": "2027-01-12T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196267714%2F205370047150%2F1%2Foriginal.20261021-113131?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0b15831b8adacedc82aa5c50da2c5d76",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196267714%2F205370047150%2F1%2Foriginal.20261021-113131?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=814ba28aba995f42ce3f296ac5dbcfcd",
       "ticketUrl": "https://www.eventbrite.com/e/stand-up-for-beginners-with-dan-burt-6-week-course-starting-january-12th-registration-2003706339600",
       "source": "Eventbrite Portugal",
       "featured": false
@@ -590,7 +623,7 @@
       "dateTime": "2027-01-14T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199669762%2F224174780255%2F1%2Foriginal.20261212-121918?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.463&s=81901b76fce77b985fcfc1864ab00371",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199669762%2F224174780255%2F1%2Foriginal.20261212-121918?crop=focalpoint&fit=crop&w=200&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.463&s=1334b24a133787edd0d2a826b42f7d7f",
       "ticketUrl": "https://www.eventbrite.com/e/powerpoint-standup-comedy-like-work-but-fun-tickets-2006615844006",
       "source": "Eventbrite Portugal",
       "featured": false
@@ -634,7 +667,7 @@
       "dateTime": "2027-01-15T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199544684%2F33871453007%2F1%2Foriginal.20261210-113010?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4c1b6ca12f793a0fcd25fdce4a01759f",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199544684%2F33871453007%2F1%2Foriginal.20261210-113010?crop=focalpoint&fit=crop&w=333&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=deb720f05c30ba50dbc16acf0b43ca7c",
       "ticketUrl": "https://www.eventbrite.com/e/dan-burt-and-friends-english-comedy-in-a-chill-cafe-tickets-2006371287531",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -646,8 +679,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1041,7 +1074,7 @@
       "dateTime": "2027-01-23T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196178975%2F205370047150%2F1%2Foriginal.20261020-115443?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.509&fp-y=0.528&s=be4bbcf447272555d1f55a19b363fdaa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196178975%2F205370047150%2F1%2Foriginal.20261020-115443?crop=focalpoint&fit=crop&w=333&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.509&fp-y=0.528&s=da96f4098f7a81ed98a40c9705a90f77",
       "ticketUrl": "https://www.eventbrite.com/e/mehdi-walker-algerian-sauce-a-standup-hour-in-english-tickets-2003656776355",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -1173,7 +1206,7 @@
       "dateTime": "2027-01-29T00:00:00+00:00",
       "venue": "Gatsby Cocktailaria",
       "district": "Setúbal",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198783928%2F224174780255%2F1%2Foriginal.20261127-131826?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5ea09a6d9a072bbe4f5ba8d9fe6c928e",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198783928%2F224174780255%2F1%2Foriginal.20261127-131826?crop=focalpoint&fit=crop&w=333&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=05dbac28963fecd810b38f9c49cb9a18",
       "ticketUrl": "https://www.eventbrite.com/e/aimas-most-wanted-a-stand-up-comedy-show-in-english-tickets-2005534120542",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -1322,14 +1355,25 @@
       "featured": false
     },
     {
-      "id": "meetup lisboa-a08deb47f766",
+      "id": "eventbrite portugal-85b1e7ac9f80",
+      "title": "Decolonized: Lisbon - StandUp Comedy in English",
+      "dateTime": "2027-02-04T00:00:00+00:00",
+      "venue": "Selva Comedy Cafe",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200179945%2F224174780255%2F1%2Foriginal.20261220-223305?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=07f46eedd2dce7e59fed836b927450dd",
+      "ticketUrl": "https://www.eventbrite.com/e/decolonized-lisbon-standup-comedy-in-english-tickets-2007537990170",
+      "source": "Eventbrite Portugal",
+      "featured": false
+    },
+    {
+      "id": "meetup porto-7bf626f0ea4d",
       "title": "Decolonized: Lisbon - StandUp Comedy in English",
       "dateTime": "2027-02-04T20:30:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
       "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
       "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317902079/",
-      "source": "Meetup Lisboa",
+      "source": "Meetup Porto",
       "featured": false
     },
     {
@@ -1575,14 +1619,14 @@
       "featured": false
     },
     {
-      "id": "eventbrite-1c861ddb802b",
+      "id": "eventbrite lisboa-3164599b4f09",
       "title": "the biggest Problem in the world  • Victor Patrascan in Lisbon",
       "dateTime": "2027-02-13T00:00:00+00:00",
       "venue": "Grande Auditório - ISCTE-IUL",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196358263%2F124277772125%2F1%2Foriginal.20261022-124700?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6429ef5513baf6271c46fb95b0236a86",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196358263%2F124277772125%2F1%2Foriginal.20261022-124700?crop=focalpoint&fit=crop&w=200&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f00ddb0f63ae749c76202dcbfb98c0bb",
       "ticketUrl": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-lisbon-tickets-2005149492108",
-      "source": "Eventbrite",
+      "source": "Eventbrite Lisboa",
       "featured": false
     },
     {
@@ -1635,7 +1679,7 @@
       "dateTime": "2027-02-14T00:00:00+00:00",
       "venue": "VidaMar Resort Hotel Madeira",
       "district": "Madeira",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196372526%2F124277772125%2F1%2Foriginal.20261022-154150?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f6e4d4d985e9e19a4bd306617b6d6b88",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196372526%2F124277772125%2F1%2Foriginal.20261022-154150?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4ca5d4bd5e1617c2b6ad3622dae2056c",
       "ticketUrl": "https://www.eventbrite.co.uk/e/the-biggest-problem-in-the-world-victor-patrascan-in-funchal-tickets-1997035264234",
       "source": "Eventbrite Portugal",
       "featured": false
@@ -1713,8 +1757,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1768,8 +1812,19 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
+      "featured": false
+    },
+    {
+      "id": "eventbrite lisboa-f1c9e7cf3fbe",
+      "title": "+Ideias '27 | Pensar Diferente, Transformar Portugal",
+      "dateTime": "2027-02-20T00:00:00+00:00",
+      "venue": "Museu do Oriente",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200467946%2F741797747813%2F1%2Foriginal.20261228-120155?crop=focalpoint&fit=crop&w=333&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8ab7efe1135e8d37a9c7c0fcdd8a0d72",
+      "ticketUrl": "https://www.eventbrite.pt/e/bilhetes-ideias-27-pensar-diferente-transformar-portugal-2008036885379",
+      "source": "Eventbrite Lisboa",
       "featured": false
     },
     {
@@ -1960,12 +2015,23 @@
       "featured": false
     },
     {
+      "id": "eventbrite lisboa-05a594e25336",
+      "title": "MAIN EVENT - European Standup Festival",
+      "dateTime": "2027-02-28T00:00:00+00:00",
+      "venue": "Capitólio",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200353893%2F2153367761783%2F1%2Foriginal.20261224-115654?w=333&auto=format%2Ccompress&q=75&sharp=10&s=551e05d809b29b12c6d044f860f214f6",
+      "ticketUrl": "https://www.eventbrite.com/e/main-event-european-standup-festival-tickets-2007869393406",
+      "source": "Eventbrite Lisboa",
+      "featured": false
+    },
+    {
       "id": "eventbrite lisboa-30d90cf4a95d",
       "title": "That Girl",
       "dateTime": "2027-03-05T00:00:00+00:00",
       "venue": "Selva Comedy Cafe",
       "district": "Lisboa",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198526169%2F348352544189%2F1%2Foriginal.20261123-120122?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e50b78800b386141ff1a30e2ef71b38b",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198526169%2F348352544189%2F1%2Foriginal.20261123-120122?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=25ef7aa67a47f8ede8022452faa7253e",
       "ticketUrl": "https://www.eventbrite.com/e/that-girl-tickets-2005270689613",
       "source": "Eventbrite Lisboa",
       "featured": false
@@ -2191,6 +2257,17 @@
       "featured": false
     },
     {
+      "id": "eventbrite portugal-ea07fb5c6307",
+      "title": "The Alien Nowhere Tour / Europe / Stand Up Comedy in English / TJ",
+      "dateTime": "2027-03-26T00:00:00+00:00",
+      "venue": "Teatro Bocage",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200355881%2F87698062101%2F1%2Foriginal.20261224-134627?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.515&fp-y=0.197&s=f6a5be045cd59b96014a23089867cb6b",
+      "ticketUrl": "https://www.eventbrite.com/e/the-alien-nowhere-tour-europe-stand-up-comedy-in-english-tj-tickets-2007872487661",
+      "source": "Eventbrite Portugal",
+      "featured": false
+    },
+    {
       "id": "ticketline-8392283841ed",
       "title": "LISBOA | EN PASSANT - CARLOS CONTENTE",
       "dateTime": "2027-03-30T21:30:00+00:00",
@@ -2254,6 +2331,17 @@
       "imageUrl": "https://img.bol.pt/producao/imagens/espectaculos/cartaz163242.png?v=3",
       "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189706-o_ceu_pode_esperar_luana_do_bem-teatro_m_antonio_pinheiro/",
       "source": "BOL",
+      "featured": false
+    },
+    {
+      "id": "eventbrite lisboa-c065d2ede732",
+      "title": "Nico Yearwood: Live in Lisbon @ Republic of Comedy",
+      "dateTime": "2027-04-10T00:00:00+00:00",
+      "venue": "Xafarix",
+      "district": "Lisboa",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200432523%2F69073713913%2F1%2Foriginal.20261227-115349?w=200&auto=format%2Ccompress&q=75&sharp=10&s=dde5ca589bb70fe75d251d8feb50997d",
+      "ticketUrl": "https://www.eventbrite.com/e/nico-yearwood-live-in-lisbon-republic-of-comedy-tickets-2007951712625",
+      "source": "Eventbrite Lisboa",
       "featured": false
     },
     {
