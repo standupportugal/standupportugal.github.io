@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:41:47.260174+00:00",
+  "updatedAt": "2027-01-01T23:22:39.202078+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -33,17 +33,6 @@
       "ticketUrl": "https://www.ticketline.pt/evento/cubinho-ao-vivo-110571?sessao=2027-04-07-2100",
       "source": "Ticketline",
       "featured": true
-    },
-    {
-      "id": "meetup lisboa-45cea94a490f",
-      "title": "The Villain Comedy - FIRST OF 2027!",
-      "dateTime": "2027-01-01T20:30:00+00:00",
-      "venue": "Xafarix Bar",
-      "district": "Lisboa",
-      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
-      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/317930544/",
-      "source": "Meetup Lisboa",
-      "featured": false
     },
     {
       "id": "ticketline-d2f9edec7c02",
@@ -145,6 +134,17 @@
       "featured": false
     },
     {
+      "id": "meetup lisboa-d47c2644882f",
+      "title": "Republic of Comedy OPEN MIC!",
+      "dateTime": "2027-01-05T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/318044310/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
       "id": "viral agenda comédia-e3a3821400f8",
       "title": "Setra Comedy Sessions | Stand Up Comedy",
       "dateTime": "2027-01-05T21:00:00+00:00",
@@ -175,6 +175,17 @@
       "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199011635%2F816374214233%2F1%2Foriginal.20261201-195329?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C3760%2C1880&s=b8c0626d3c81df5cafedbb100a65c273",
       "ticketUrl": "https://www.eventbrite.pt/e/english-stand-up-comedy-open-mic-aveiro-tickets-2004079101541",
       "source": "Eventbrite Porto",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-6e4fa5867ac1",
+      "title": "The Fabulous - standup comedy in English with women & queer comics!",
+      "dateTime": "2027-01-06T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/318044322/",
+      "source": "Meetup Lisboa",
       "featured": false
     },
     {
@@ -252,6 +263,17 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/101592/cartaz.jpg?rev=20261228172701",
       "ticketUrl": "https://www.ticketline.pt/evento/porto-comedy-room-stand-up-comedy-101592",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "meetup lisboa-0579a344125c",
+      "title": "The Villain Comedy",
+      "dateTime": "2027-01-08T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/318044335/",
+      "source": "Meetup Lisboa",
       "featured": false
     },
     {
@@ -607,6 +629,17 @@
       "featured": false
     },
     {
+      "id": "meetup lisboa-0b2ecfbf18da",
+      "title": "Ragebait - a comedy debate show on NONSENSE!",
+      "dateTime": "2027-01-14T20:30:00+00:00",
+      "venue": "Xafarix Bar",
+      "district": "Lisboa",
+      "imageUrl": "https://www.meetup.com/images/fallbacks/redesign/group-cover-1-square.webp",
+      "ticketUrl": "https://www.meetup.com/lisboncomedy/events/318045362/",
+      "source": "Meetup Lisboa",
+      "featured": false
+    },
+    {
       "id": "viral agenda comédia-e30b2a0886e0",
       "title": "CALDEIRAS COMEDY CLUB | STAND-UP COMEDY",
       "dateTime": "2027-01-14T21:00:00+00:00",
@@ -646,8 +679,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
-      "source": "BOL",
+      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
+      "source": "Viral Agenda Comédia",
       "featured": false
     },
     {
@@ -1713,8 +1746,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1768,8 +1801,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
