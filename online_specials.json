@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2027-01-01T05:52:03.723501+00:00",
+  "updatedAt": "2027-01-01T13:12:33.458412+00:00",
   "specials": [
+    {
+      "id": "youtube-d22ae8b2f49c",
+      "title": "Arraial (Solo de Stand-Up)",
+      "comedian": "Vítor Sá",
+      "platform": "YouTube",
+      "language": "PT",
+      "publishedDate": "2027-01-01",
+      "year": "2027",
+      "imageUrl": "https://i.ytimg.com/vi/I5OVe2LwSI8/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=I5OVe2LwSI8",
+      "featured": true,
+      "priority": 103
+    },
     {
       "id": "youtube-fe5e4e638764",
       "title": "Humor à Primeira Vista (Podcast)",
@@ -39,6 +52,19 @@
       "watchUrl": "https://www.youtube.com/watch?v=ikk9QFeKULI",
       "featured": true,
       "priority": 100
+    },
+    {
+      "id": "youtube-5654c45035fd",
+      "title": "Próxima Paragem (Solo de Stand-Up)",
+      "comedian": "Mónica Vale de Gato",
+      "platform": "YouTube",
+      "language": "PT",
+      "publishedDate": "2026-12-25",
+      "year": "2026",
+      "imageUrl": "https://i.ytimg.com/vi/QPgY6-oan4Q/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=QPgY6-oan4Q",
+      "featured": false,
+      "priority": 99
     },
     {
       "id": "youtube-af2d35b2433a",
