@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:22:39.202078+00:00",
+  "updatedAt": "2027-01-02T05:18:14.206981+00:00",
   "events": [
     {
       "id": "ticketline-e443170a2694",
@@ -35,61 +35,6 @@
       "featured": true
     },
     {
-      "id": "ticketline-d2f9edec7c02",
-      "title": "Concerto Ano Novo 2027",
-      "dateTime": "2027-01-01T21:30:00+00:00",
-      "venue": "Teatro Municipal Baltazar Dias",
-      "district": "Portugal",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/106749/cartaz.jpg?rev=20261228172701",
-      "ticketUrl": "https://www.ticketline.pt/evento/concerto-ano-novo-2027-106749",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-9091b8cb7d25",
-      "title": "Enkantos - Onde Os Bonecos Ganham Vida",
-      "dateTime": "2027-01-01T21:30:00+00:00",
-      "venue": "Fórum Braga - Recinto Exterior",
-      "district": "Braga",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110252/cartaz.jpg?rev=20261228172701",
-      "ticketUrl": "https://www.ticketline.pt/evento/enkantos-onde-os-bonecos-ganham-vida-110252",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-67cc333f8d67",
-      "title": "Luís De Matos | Impossível Ao Vivo",
-      "dateTime": "2027-01-01T21:30:00+00:00",
-      "venue": "Teatro Tivoli Bbva, Coliseu Porto Ageas, Cae - Grande Auditório...",
-      "district": "Porto",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103082/cartaz.jpg?rev=20261228172701",
-      "ticketUrl": "https://www.ticketline.pt/evento/luis-de-matos-impossivel-ao-vivo-103082",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "ticketline-9b0a6d31ab5b",
-      "title": "Orq. De Bandolins Da Madeira | Especial Ano Novo",
-      "dateTime": "2027-01-01T21:30:00+00:00",
-      "venue": "Salão Nobre Da Assembleia Legislativa Da Madeira",
-      "district": "Madeira",
-      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/109057/cartaz.jpg?rev=20261228172701",
-      "ticketUrl": "https://www.ticketline.pt/evento/orquestra-de-bandolins-damadeira-ano-novo-109057",
-      "source": "Ticketline",
-      "featured": false
-    },
-    {
-      "id": "viral agenda comédia-19189136c16f",
-      "title": "Programação de janeiro e fevereiro",
-      "dateTime": "2027-01-01T22:00:00+00:00",
-      "venue": "Barcelos (cidade)",
-      "district": "Braga",
-      "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1903233-7d4d91886b262ab0c79008372d758b88.jpg",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1903233/programacao-de-janeiro-e-fevereiro",
-      "source": "Viral Agenda Comédia",
-      "featured": false
-    },
-    {
       "id": "meetup lisboa-62aa11623112",
       "title": "Comedy Speakeasy!",
       "dateTime": "2027-01-02T20:30:00+00:00",
@@ -101,6 +46,28 @@
       "featured": false
     },
     {
+      "id": "ticketline-7f8a3696439b",
+      "title": "Enkantos - Onde Os Bonecos Ganham Vida",
+      "dateTime": "2027-01-02T21:30:00+00:00",
+      "venue": "Fórum Braga - Recinto Exterior",
+      "district": "Braga",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110252/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/enkantos-onde-os-bonecos-ganham-vida-110252",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-a31558329a99",
+      "title": "Luís De Matos | Impossível Ao Vivo",
+      "dateTime": "2027-01-02T21:30:00+00:00",
+      "venue": "Teatro Tivoli Bbva, Coliseu Porto Ageas, Cae - Grande Auditório...",
+      "district": "Porto",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103082/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/luis-de-matos-impossivel-ao-vivo-103082",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
       "id": "ticketline-d6a24633d8d7",
       "title": "Especial Natal 2026 | Etc E Tal",
       "dateTime": "2027-01-02T21:30:00+00:00",
@@ -108,6 +75,39 @@
       "district": "Portugal",
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/108992/cartaz.jpg?rev=20261228172701",
       "ticketUrl": "https://www.ticketline.pt/evento/especial-natal-2026-etc-e-tal-108992",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-3d7446a0b697",
+      "title": "Adeus, Mundo Cruel",
+      "dateTime": "2027-01-02T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110632/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/adeus-mundo-cruel-110632",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-4292d7aa6916",
+      "title": "Breve História De Amor",
+      "dateTime": "2027-01-02T21:30:00+00:00",
+      "venue": "Cinema Fernando Lopes - Universidade Lusófona",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/111240/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/breve-historia-de-amor-111240",
+      "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "ticketline-e91aceb163b0",
+      "title": "O Feiticeiro De Oz | Um Musical Pop",
+      "dateTime": "2027-01-02T21:30:00+00:00",
+      "venue": "Auditório Casino Estoril",
+      "district": "Portugal",
+      "imageUrl": "https://info.ticketline.pt/images/Espectaculos/103415/cartaz.jpg?rev=20261228172701",
+      "ticketUrl": "https://www.ticketline.pt/evento/feiticeiro-de-oz-um-musical-pop-103415",
       "source": "Ticketline",
       "featured": false
     },
@@ -679,8 +679,8 @@
       "venue": "CAE - Centro de Artes e Espetáculos de Vale de Cambra",
       "district": "Portugal",
       "imageUrl": "https://cdn.viralagenda.com/images/events/ext/1885866-76a4873ef6d7fe931ce02c5d93ff775d.png",
-      "ticketUrl": "https://www.viralagenda.com/pt/events/1885866/diogo-bataguas-optimista-ceptico",
-      "source": "Viral Agenda Comédia",
+      "ticketUrl": "https://www.bol.pt/Comprar/Bilhetes/189275-diogo_bataguas_optimista_ceptico-cae_vale_de_cambra/",
+      "source": "BOL",
       "featured": false
     },
     {
@@ -1154,6 +1154,17 @@
       "imageUrl": "https://info.ticketline.pt/images/Espectaculos/110013/cartaz.jpg?rev=20261228172701",
       "ticketUrl": "https://www.ticketline.pt/evento/pedro-correia-pode-ser-que-deia-110013",
       "source": "Ticketline",
+      "featured": false
+    },
+    {
+      "id": "agenda cultural porto-7ed90abbf4c4",
+      "title": "Casa da Madeira Noites de Comédia 27/JANEIRO",
+      "dateTime": "2027-01-27T21:00:00+00:00",
+      "venue": "Casa da Madeira do Norte",
+      "district": "Porto",
+      "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/12/WhatsApp-Image-2026-03-11-at-15.03.52.jpeg",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/casa-da-madeira-noites-de-comedia-27-janeiro/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
@@ -1746,8 +1757,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena/",
-      "source": "Agenda Cultural Porto",
+      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
+      "source": "Ticketline",
       "featured": false
     },
     {
@@ -1801,8 +1812,8 @@
       "venue": "Super Bock Arena - Pav. Rosa Mota",
       "district": "Porto",
       "imageUrl": "https://agendaculturalporto.org/wp-content/uploads/2026/09/ptm-amanhanaoestacerto-prtsbarena-1080x1920-1.jpg",
-      "ticketUrl": "https://www.ticketline.pt/evento/amanha-nao-esta-certo-pedro-teixeira-da-mot-107708",
-      "source": "Ticketline",
+      "ticketUrl": "https://agendaculturalporto.org/eventos/pedro-teixeira-da-mota-apresenta-amanha-nao-esta-certo-na-super-bock-arena-2/",
+      "source": "Agenda Cultural Porto",
       "featured": false
     },
     {
